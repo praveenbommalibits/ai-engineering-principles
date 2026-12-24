@@ -1,0 +1,35 @@
+# Entirely fictional data. The compact local names are evidence IDs.
+@prefix b: <https://example.org/atlas/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+b:S01 a b:Service ; rdfs:label "Mobile Proof" ; skos:altLabel "phone verification", "number check", "verification" ;
+    b:serviceOwner b:T01 ; b:previousOwner b:T06 .
+b:S02 a b:Service ; rdfs:label "Document Proof" ; skos:altLabel "ID verification", "verification" ; b:serviceOwner b:T02 .
+
+b:T01 a b:Team ; rdfs:label "Identity Platform" .
+b:T02 a b:Team ; rdfs:label "Document Services" .
+b:T03 a b:Team ; rdfs:label "Payments Experience" .
+b:T04 a b:Team ; rdfs:label "Card Servicing" .
+b:T05 a b:Team ; rdfs:label "Digital Access" .
+b:T06 a b:Team ; rdfs:label "Legacy Messaging" .
+
+b:J01 a b:PaymentJourney ; rdfs:label "Add a payee" ; skos:altLabel "register a beneficiary" ;
+    b:requires b:P01 ; b:journeyOwner b:T03 .
+b:P01 a b:Process ; rdfs:label "Confirm payee setup" ; b:uses b:S01 .
+
+b:J02 a b:CardJourney ; rdfs:label "Activate a new card" ;
+    b:requires b:P02 ; b:journeyOwner b:T04 .
+b:P02 a b:Process ; rdfs:label "Confirm card activation" ; b:uses b:S01 .
+
+b:J03 a b:AccessJourney ; rdfs:label "Register a new device" ;
+    b:requires b:P03 ; b:journeyOwner b:T05 .
+b:P03 a b:Process ; rdfs:label "Confirm device binding" ; b:uses b:S01 .
+
+b:J04 a b:CardJourney ; rdfs:label "Replace a damaged card" ;
+    b:requires b:P04 ; b:journeyOwner b:T04 .
+b:P04 a b:Process ; rdfs:label "Confirm replacement request" ; b:candidateService b:S01 .
+
+b:J05 a b:AccessJourney ; rdfs:label "Recover access with ID" ;
+    b:requires b:P05 ; b:journeyOwner b:T05 .
+b:P05 a b:Process ; rdfs:label "Validate identity document" ; b:uses b:S02 .

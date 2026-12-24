@@ -1,0 +1,18 @@
+@prefix b: <https://example.org/atlas/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+b:DemoModel a owl:Ontology ; rdfs:label "Bank Atlas fictional demonstration vocabulary" .
+b:Journey a owl:Class ; rdfs:label "Customer journey" .
+b:PaymentJourney a owl:Class ; rdfs:subClassOf b:Journey ; rdfs:label "Payments" .
+b:CardJourney a owl:Class ; rdfs:subClassOf b:Journey ; rdfs:label "Cards" .
+b:AccessJourney a owl:Class ; rdfs:subClassOf b:Journey ; rdfs:label "Digital access" .
+b:Process a owl:Class ; rdfs:label "Business process" .
+b:Service a owl:Class ; rdfs:label "Shared service" .
+b:Team a owl:Class ; rdfs:label "Team" .
+b:requires a owl:ObjectProperty ; rdfs:label "requires" ; rdfs:domain b:Journey ; rdfs:range b:Process .
+b:uses a owl:ObjectProperty ; rdfs:label "uses" ; rdfs:domain b:Process ; rdfs:range b:Service .
+b:candidateService a owl:ObjectProperty ; rdfs:label "proposed dependency" ; rdfs:domain b:Process ; rdfs:range b:Service .
+b:journeyOwner a owl:ObjectProperty ; rdfs:label "journey owner" ; rdfs:domain b:Journey ; rdfs:range b:Team .
+b:serviceOwner a owl:ObjectProperty ; rdfs:label "service owner" ; rdfs:domain b:Service ; rdfs:range b:Team .
+b:previousOwner a owl:ObjectProperty ; rdfs:label "former service owner" ; rdfs:domain b:Service ; rdfs:range b:Team .

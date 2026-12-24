@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/atlas/PaymentJourney">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/atlas/Journey"/>
+    <rdfs:label>Payments</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/AccessJourney">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/atlas/Journey"/>
+    <rdfs:label>Digital access</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/previousOwner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>former service owner</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Service"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Team"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/serviceOwner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>service owner</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Service"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Team"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/requires">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>requires</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Journey"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/Process">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Business process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/candidateService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>proposed dependency</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Process"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Service"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/Service">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Shared service</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/Journey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Customer journey</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/DemoModel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>Bank Atlas fictional demonstration vocabulary</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/uses">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>uses</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Process"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Service"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/Team">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Team</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/CardJourney">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/atlas/Journey"/>
+    <rdfs:label>Cards</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/atlas/journeyOwner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>journey owner</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/atlas/Journey"/>
+    <rdfs:range rdf:resource="https://example.org/atlas/Team"/>
+  </rdf:Description>
+</rdf:RDF>

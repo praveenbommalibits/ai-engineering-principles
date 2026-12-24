@@ -1,0 +1,65 @@
+[
+  {
+    "id":"C01","title":"ATM gave no cash","channel":"ATM · Contact centre","voice":"The ATM gave me no cash, but my app shows AED 500 gone. I’ve already explained this twice. Who is looking into it?",
+    "pain":"The customer needs one person to track the case. The screen alone cannot tell us what happened inside the ATM.",
+    "decision":"The app shows a debit. What can the adviser tell the customer?",
+    "choices":["Promise an immediate refund","Track one investigation with a named contact"],
+    "right":1,"why":"A debit and a cash dispense are different events. A person must compare the records and check for an existing adjustment before deciding the outcome.",
+    "prompt":"C01. An ATM gave no cash but the app shows an AED 500 debit. Who owns the follow-up and what evidence is missing?",
+    "owner":"Contact Centre","connection":"One withdrawal attempt links the ATM event, account entry and dispute review. Each system answers a different question.",
+    "teams":[
+      ["Contact Centre","Keep one case and agree who will give the next update.","A01","The fictional case already exists. The adviser links the repeat call to it."],
+      ["ATM Operations","Check what the machine recorded for that attempt.","A02","The dispenser recorded a failure. Cash reconciliation is still outstanding."],
+      ["Account Operations","Check the matching posting and any reversal or adjustment.","A03","The debit was posted. No matching reversal appears in the supplied extract."],
+      ["Disputes","Compare the records and identify the remaining evidence.","A04","The reviewer needs the cash reconciliation before a financial decision."]
+    ],
+    "evidence":"C01 exercise. A02 shows dispenser failure. A03 shows a debit and no reversal in the extract. Cash reconciliation is pending. Draft an update without promising a refund.",
+    "outcome":"Keep the case open. Cash reconciliation and a human decision are outstanding. No refund or posting has been made by Atlas.",
+    "reply":"We’ve linked your call to the existing case. Our ATM and account teams are checking the same withdrawal. I’ll remain your contact while the cash records are reviewed.",
+    "verify":"Close the simulation only after a reviewer records the outcome, checks the account record and confirms that the customer has been informed.",
+    "measure":"Repeat explanations and duplicate cases per withdrawal claim.",
+    "prevention":"Add a test for a posted debit with a failed dispense. Check that the case stays open while reconciliation is incomplete."
+  },
+  {
+    "id":"C02","title":"New phone, rent due","channel":"Mobile banking · Payments","voice":"I changed my phone. The app won’t finish registration, and I need to add my landlord before I can pay rent today.",
+    "pain":"A customer describes a rent payment problem, but the first blocked step is registering a device. Sending them straight to transfers may send them in circles.",
+    "decision":"Where should the team begin?",
+    "choices":["Check the first blocked step and related journeys","Assume a transfer failed and investigate settlement"],
+    "right":0,"why":"The customer describes a step before payment. Two tasks can rely on the same verification service without proving that service caused the problem.",
+    "prompt":"C02. A customer changed phones and cannot register a device or add a landlord. Trace both paths. Which team starts, and what is still unknown?",
+    "owner":"Digital Access","connection":"Register device J03 → P03 → Mobile Proof S01. Add payee J01 → P01 → S01. Card activation J02 → P02 → S01 is a comparison path, not a reported failure.",
+    "teams":[
+      ["Digital Access","Identify the first incomplete step and coordinate the case.","B01","The fictional registration attempt stopped at device confirmation P03."],
+      ["Payments Experience","Determine whether the customer reached payee setup or submitted a payment.","B02","In this exercise payee setup was never reached. No transfer appears in the exercise record."],
+      ["Identity Platform","Compare the S01 verification result with the device confirmation record.","B03","S01 recorded a completed check. Device registration still showed pending."],
+      ["Card Servicing","If useful, compare another S01 path without opening a customer card complaint.","B04","The separate card activation test completed. A bank-wide outage has not been established."]
+    ],
+    "evidence":"C02 exercise. B01 registration pending, B02 payee setup never reached, B03 verification complete, B04 card test passed. What should the team check next?",
+    "outcome":"Digital Access and Identity Platform should compare the return from verification with the device status. A shared service is a lead, not a confirmed cause.",
+    "reply":"We’ve narrowed this to the step where your new phone is registered. Our digital team will follow it through and check that you can reach the add-payee screen.",
+    "verify":"Verify that the device shows registered and that the customer can reach payee setup under the normal controls. Do not infer that rent was paid.",
+    "measure":"Time to identify the first blocked step and transfers between support queues.",
+    "prevention":"Give Beyond Green a fictional test where verification succeeds but the app remains pending. Check both the service result and the customer-visible status."
+  },
+  {
+    "id":"C03","title":"Mortgage documents requested twice","channel":"Home lending · Branch","voice":"I uploaded my salary document yesterday. Today I received the same request again. My property deadline is approaching. Do I have to start over?",
+    "pain":"The customer has proof of upload. The reviewer still sees an open task. Asking for another copy may add delay and unnecessary handling of sensitive information.",
+    "decision":"What should the relationship manager do first?",
+    "choices":["Request another copy straight away","Check receipt, application matching and the open requirement"],
+    "right":1,"why":"Uploading, matching and accepting a document are separate milestones. A reminder can be stale, or the reviewer may genuinely require something different.",
+    "prompt":"C03. A mortgage applicant got a repeat salary document request after upload. Who should check what before we ask again?",
+    "owner":"Relationship Manager","connection":"An upload receipt, a document matched to the correct application, the reviewer’s requirement and the reminder queue represent four different states.",
+    "teams":[
+      ["Relationship Manager","Keep one point of contact and record the approaching deadline.","M01","The fictional applicant has a receipt for the requested period. No document is needed in this demo."],
+      ["Document Operations","Check whether the upload was linked to the intended application and period.","M02","The fictional document index shows a match to the correct application and period."],
+      ["Mortgage Review","Confirm whether this specific requirement is satisfied or a different item is needed.","M03","The reviewer marked that one requirement satisfied. The lending decision is still open."],
+      ["Customer Communications","Compare the time the reminder was queued with the latest review status.","M04","The reminder was queued before M03 and delivered afterward. The team must check for further queued reminders."]
+    ],
+    "evidence":"C03 exercise. M02 matched the upload, M03 confirms this requirement is satisfied, M04 shows an older reminder. Draft an update without predicting a lending outcome.",
+    "outcome":"The relationship manager can explain the checked item. Communications must verify that outdated reminders stop. The mortgage decision remains separate.",
+    "reply":"We’ve confirmed the salary document for this request is on file and the reviewer has accepted that item. We’re checking why you received another reminder. Your application is still under review.",
+    "verify":"Check that the item remains satisfied, no obsolete reminder is pending and the applicant knows whether anything else is required. Do not promise approval or a date.",
+    "measure":"Repeat document requests after acceptance and time to clarify the outstanding requirement.",
+    "prevention":"Test a reminder queued before acceptance. Recheck the current task state immediately before the simulated send."
+  }
+]

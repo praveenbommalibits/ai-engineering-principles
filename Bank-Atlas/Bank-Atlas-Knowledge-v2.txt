@@ -1,0 +1,67 @@
+BANK ATLAS | FICTIONAL SNAPSHOT v2 | Training only
+Source IDs are the local identifiers in facts-v2.ttl. The snapshot is partial.
+Taxonomy and predicates come from schema.ttl. A link is a dependency, not proof of an outage.
+A proposed link is not a current dependency. An absent link means unknown.
+Fictional review R04 verified P04 uses S01. Card Servicing and Identity Platform checked the replacement flow in exercise E04.
+
+SERVICE Mobile Proof [S01]
+Aliases: number check, phone verification, verification
+Current service owner: Identity Platform [T01]
+Former service owner only: Legacy Messaging [T06]
+
+DOCUMENTED | Payments | Add a payee [J01]
+Add a payee [J01] requires Confirm payee setup [P01] which uses Mobile Proof [S01].
+Journey owner: Payments Experience [T03]
+Journey alias: register a beneficiary
+
+DOCUMENTED | Cards | Activate a new card [J02]
+Activate a new card [J02] requires Confirm card activation [P02] which uses Mobile Proof [S01].
+Journey owner: Card Servicing [T04]
+
+DOCUMENTED | Digital access | Register a new device [J03]
+Register a new device [J03] requires Confirm device binding [P03] which uses Mobile Proof [S01].
+Journey owner: Digital Access [T05]
+
+DOCUMENTED | Cards | Replace a damaged card [J04]
+Replace a damaged card [J04] requires Confirm replacement request [P04] which uses Mobile Proof [S01].
+Journey owner: Card Servicing [T04]
+
+SERVICE Document Proof [S02]
+Aliases: ID verification, verification
+Current service owner: Document Services [T02]
+
+DOCUMENTED | Digital access | Recover access with ID [J05]
+Recover access with ID [J05] requires Validate identity document [P05] which uses Document Proof [S02].
+Journey owner: Digital Access [T05]
+
+FICTIONAL CASE GUIDES | Checklists only. No findings or real procedures.
+
+C01 | ATM gave no cash
+The ATM gave me no cash, but my app shows AED 500 gone. I’ve already explained this twice. Who is looking into it?
+Follow-up coordinator: Contact Centre
+One withdrawal attempt links the ATM event, account entry and dispute review. Each system answers a different question.
+[A01] Contact Centre | Keep one case and agree who will give the next update.
+[A02] ATM Operations | Check what the machine recorded for that attempt.
+[A03] Account Operations | Check the matching posting and any reversal or adjustment.
+[A04] Disputes | Compare the records and identify the remaining evidence.
+Closure check: Close the simulation only after a reviewer records the outcome, checks the account record and confirms that the customer has been informed.
+
+C02 | New phone, rent due
+I changed my phone. The app won’t finish registration, and I need to add my landlord before I can pay rent today.
+Follow-up coordinator: Digital Access
+Register device J03 → P03 → Mobile Proof S01. Add payee J01 → P01 → S01. Card activation J02 → P02 → S01 is a comparison path, not a reported failure.
+[B01] Digital Access | Identify the first incomplete step and coordinate the case.
+[B02] Payments Experience | Determine whether the customer reached payee setup or submitted a payment.
+[B03] Identity Platform | Compare the S01 verification result with the device confirmation record.
+[B04] Card Servicing | If useful, compare another S01 path without opening a customer card complaint.
+Closure check: Verify that the device shows registered and that the customer can reach payee setup under the normal controls. Do not infer that rent was paid.
+
+C03 | Mortgage documents requested twice
+I uploaded my salary document yesterday. Today I received the same request again. My property deadline is approaching. Do I have to start over?
+Follow-up coordinator: Relationship Manager
+An upload receipt, a document matched to the correct application, the reviewer’s requirement and the reminder queue represent four different states.
+[M01] Relationship Manager | Keep one point of contact and record the approaching deadline.
+[M02] Document Operations | Check whether the upload was linked to the intended application and period.
+[M03] Mortgage Review | Confirm whether this specific requirement is satisfied or a different item is needed.
+[M04] Customer Communications | Compare the time the reminder was queued with the latest review status.
+Closure check: Check that the item remains satisfied, no obsolete reminder is pending and the applicant knows whether anything else is required. Do not promise approval or a date.
