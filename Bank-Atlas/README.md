@@ -2,6 +2,8 @@
 
 A fictional bank assistant that helps employees identify the team responsible for follow-up, the evidence each department should check and the tests that could prevent a repeat.
 
+**Building the three customer cases in Copilot?** Use the [single-upload Agent Builder guide](../Bank-Atlas-Copilot/README.md). It includes the five chat stages and one V2 knowledge file. The separate service-map exercise below uses different files. Keep the two setups separate.
+
 ## Start with a customer
 
 **Open the [interactive case walkthrough](https://github.com/praveenbommalibits/ai-engineering-principles/raw/refs/heads/main/Bank-Atlas/Demo.zip)** by downloading the ZIP, extracting it and opening **Bank-Atlas.html** locally where permitted. The ZIP also includes the three plain-text setup files. On GitHub you can [walk through the same three cases in text](Customer-stories.md). No bank data or login is needed for the simulation.

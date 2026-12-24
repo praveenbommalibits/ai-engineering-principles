@@ -1,0 +1,90 @@
+BANK ATLAS CASES | v2 | Entirely fictional employee training data
+Taxonomy levels: business area > customer task > reported problem.
+Relationship types: case has coordinator, team owns check, check has fictional finding.
+Local routing codes are training labels only. A finding is a scripted example, not a lookup.
+
+TAXONOMY INDEX
+C01 | Cash access > ATM withdrawal > No cash received | Coordinator: Contact Centre
+C02 | Digital banking > Device registration > New phone setup blocked | Coordinator: Digital Access
+C03 | Home lending > Application documents > Repeated salary document request | Coordinator: Relationship Manager
+
+=== C01 | ATM gave no cash ===
+Taxonomy: Cash access > ATM withdrawal > No cash received
+Aliases: cash missing at ATM, withdrawal debit without cash
+Local routing code: unassigned
+Case coordinator: Contact Centre
+Customer: The ATM gave me no cash, but my app shows AED 500 gone. I’ve already explained this twice. Who is looking into it?
+Decision: The app shows a debit. What can the adviser tell the customer?
+A. Promise an immediate refund
+B. Track one investigation with a named contact
+Answer key: B
+Reason: A debit and a cash dispense are different events. A person must compare the records and check for an existing adjustment before deciding the outcome.
+Connections: One withdrawal attempt links the ATM event, account entry and dispute review. Each system answers a different question.
+Checks requested:
+A01 | Contact Centre | Keep one case and agree who will give the next update.
+A02 | ATM Operations | Check what the machine recorded for that attempt.
+A03 | Account Operations | Check the matching posting and any reversal or adjustment.
+A04 | Disputes | Compare the records and identify the remaining evidence.
+Scripted findings for the Evidence stage:
+A01 | The fictional case already exists. The adviser links the repeat call to it.
+A02 | The dispenser recorded a failure. Cash reconciliation is still outstanding.
+A03 | The debit was posted. No matching reversal appears in the supplied extract.
+A04 | The reviewer needs the cash reconciliation before a financial decision.
+Open issue: Keep the case open. Cash reconciliation and a human decision are outstanding. No refund or posting has been made by Atlas.
+Closure check: Close the simulation only after a reviewer records the outcome, checks the account record and confirms that the customer has been informed.
+Prevention idea: Add a test for a posted debit with a failed dispense. Check that the case stays open while reconciliation is incomplete.
+Measure: Repeat explanations and duplicate cases per withdrawal claim.
+
+=== C02 | New phone, rent due ===
+Taxonomy: Digital banking > Device registration > New phone setup blocked
+Aliases: changed phone, device registration pending, rent due
+Local routing code: unassigned
+Case coordinator: Digital Access
+Customer: I changed my phone. The app won’t finish registration, and I need to add my landlord before I can pay rent today.
+Decision: Where should the team begin?
+A. Check the first blocked step and related journeys
+B. Assume a transfer failed and investigate settlement
+Answer key: A
+Reason: The customer describes a step before payment. Two tasks can rely on the same verification service without proving that service caused the problem.
+Connections: Register device J03 → P03 → Mobile Proof S01. Add payee J01 → P01 → S01. Card activation J02 → P02 → S01 is a comparison path, not a reported failure.
+Checks requested:
+B01 | Digital Access | Identify the first incomplete step and coordinate the case.
+B02 | Payments Experience | Determine whether the customer reached payee setup or submitted a payment.
+B03 | Identity Platform | Compare the S01 verification result with the device confirmation record.
+B04 | Card Servicing | If useful, compare another S01 path without opening a customer card complaint.
+Scripted findings for the Evidence stage:
+B01 | The fictional registration attempt stopped at device confirmation P03.
+B02 | In this exercise payee setup was never reached. No transfer appears in the exercise record.
+B03 | S01 recorded a completed check. Device registration still showed pending.
+B04 | The separate card activation test completed. A bank-wide outage has not been established.
+Open issue: Digital Access and Identity Platform should compare the return from verification with the device status. A shared service is a lead, not a confirmed cause.
+Closure check: Verify that the device shows registered and that the customer can reach payee setup under the normal controls. Do not infer that rent was paid.
+Prevention idea: Give Beyond Green a fictional test where verification succeeds but the app remains pending. Check both the service result and the customer-visible status.
+Measure: Time to identify the first blocked step and transfers between support queues.
+
+=== C03 | Mortgage documents requested twice ===
+Taxonomy: Home lending > Application documents > Repeated salary document request
+Aliases: mortgage upload reminder, salary document requested again
+Local routing code: HL-17
+Case coordinator: Relationship Manager
+Customer: I uploaded my salary document yesterday. Today I received the same request again. My property deadline is approaching. Do I have to start over?
+Decision: What should the relationship manager do first?
+A. Request another copy straight away
+B. Check receipt, application matching and the open requirement
+Answer key: B
+Reason: Uploading, matching and accepting a document are separate milestones. A reminder can be stale, or the reviewer may genuinely require something different.
+Connections: An upload receipt, a document matched to the correct application, the reviewer’s requirement and the reminder queue represent four different states.
+Checks requested:
+M01 | Relationship Manager | Keep one point of contact and record the approaching deadline.
+M02 | Document Operations | Check whether the upload was linked to the intended application and period.
+M03 | Mortgage Review | Confirm whether this specific requirement is satisfied or a different item is needed.
+M04 | Customer Communications | Compare the time the reminder was queued with the latest review status.
+Scripted findings for the Evidence stage:
+M01 | The fictional applicant has a receipt for the requested period. No document is needed in this demo.
+M02 | The fictional document index shows a match to the correct application and period.
+M03 | The reviewer marked that one requirement satisfied. The lending decision is still open.
+M04 | The reminder was queued before M03 and delivered afterward. The team must check for further queued reminders.
+Open issue: The relationship manager can explain the checked item. Communications must verify that outdated reminders stop. The mortgage decision remains separate.
+Closure check: Check that the item remains satisfied, no obsolete reminder is pending and the applicant knows whether anything else is required. Do not promise approval or a date.
+Prevention idea: Test a reminder queued before acceptance. Recheck the current task state immediately before the simulated send.
+Measure: Repeat document requests after acceptance and time to clarify the outstanding requirement.
