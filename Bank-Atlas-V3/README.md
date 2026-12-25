@@ -4,6 +4,18 @@ An employee describes a fictional problem in everyday language. Atlas suggests w
 
 **Demo headline** — Two ATM withdrawals, one credit. Which withdrawal did it correct?
 
+## Who uses the agent?
+
+**The employee asks Bank Atlas.** In the mortgage story, Rahul calls Priya, his Mortgage Relationship Manager. Priya asks the agent what to verify, arranges the relevant human check and responds to Rahul. [Follow Priya’s conversation step by step](Who-uses-Bank-Atlas.md).
+
+| Starter | Employee using Bank Atlas | Customer’s concern | Employee’s first check |
+| --- | --- | --- | --- |
+| Cash missing at an ATM | Contact Centre Executive | “I received only part of the cash. Is that credit my money back?” | Ask Account Operations which withdrawal the credit belongs to. ATM Operations checks the machine evidence. |
+| New phone, rent due | Digital Banking Support Executive | “I need to pay rent and the app is stuck.” | Locate the first unfinished step. Digital Access handles registration, Payments Experience handles payee setup, and Payment Operations reviews unresolved submitted transfers. |
+| Another salary reminder | Mortgage Relationship Manager | “I uploaded my payslip. Why are you asking again?” | Compare the application, document type, month, acceptance and reminder times. Keep the applicant informed. |
+
+**Show me the map** is an introduction any employee can select. The other three starters are customer situations.
+
 ## Preview the employee experience
 
 Open [Start-here.html](Start-here.html#agent) locally and select **Agent preview**. Start in **Employee chat**, select **Show me the map**, then choose a story, then use **Show next reply** to see the effect of new evidence and draft a handoff. For a different version, change a value in **Rehearsal** and click **Preview this case in chat**. In **Builder · Try it**, run **Test the register**. Use **Check a reply** to compare a real response yourself against the exact register rows. **Share & onboard** contains an invitation template and the [employee quick start](Employee-quick-start.md).
@@ -14,7 +26,7 @@ These are offline illustrations. Only the real Microsoft 365 agent accepts free 
 
 ## 01 Set up a separate agent
 
-**Updating V3?** Keep a copy of your current configuration. Open the agent’s **… → Edit → Configure**. Replace Description and Instructions, add the introductory starter below and keep your three case prompts. The existing V3 register is unchanged. Check that only the one V3 register is in Knowledge. Do not upload the ZIP, HTML, presenter material or handout. Test privately in **Try it** before **Update**. Use a private copy first if the existing agent is shared.
+**Updating V3?** Keep a copy of your current configuration. Open the agent’s **… → Edit → Configure**. Replace Description and Instructions, add “Show me the map” and use the employee wording below for the phone and mortgage starters. The existing V3 register is unchanged. Check that only the one V3 register is in Knowledge. Do not upload the ZIP, HTML, presenter material or handout. Test privately in **Try it** before **Update**. Use a private copy first if the existing agent is shared.
 
 Allow 15–25 minutes to configure it and 20–30 minutes to rehearse. Keep the working V2 agent as a fallback. The new configuration removes the quiz from both the instructions and the knowledge source. Use the V3 files together.
 
@@ -49,13 +61,13 @@ A caller says the ATM gave only part of the cash. They have called twice and see
 **New phone, rent due**
 
 ~~~
-I need to pay rent today. My new phone is stuck on a confirmation screen. Help the adviser find the blocker.
+I work in digital banking support. A caller needs to pay rent today but is stuck on a confirmation screen on a new phone. What should I check first?
 ~~~
 
 **Another salary reminder**
 
 ~~~
-I uploaded my payslip, but my mortgage adviser is asking again. The property deadline is close. What can I say?
+I’m the Mortgage Relationship Manager. My customer uploaded a payslip and received another reminder. The property deadline is close. What should I check before replying?
 ~~~
 
 7. Open **Try it → New chat**. Ask the source check below. Compare the response with the actual file. Expect W07, D03 and M04 to show a conditional offset, a service dependency and a conditional document match respectively. Never treat a convincing answer alone as proof of retrieval.

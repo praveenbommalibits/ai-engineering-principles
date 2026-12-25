@@ -2,6 +2,8 @@
 
 Use this private exercise to practise a customer conversation. You are the employee. Bank Atlas suggests a response, tells you which team can verify the next fact and shows why. Use fictional information only. Never paste actual customer notes, IDs, phone numbers, passwords, files or screenshots.
 
+**Who is speaking?** The customer calls you. You open Bank Atlas and describe the situation as a bank employee. Review the draft before speaking to the customer. The agent cannot send a message or contact a specialist for you.
+
 ## 1. Open the shared agent
 
 Open the chat link your colleague provided while signed into your authorized Microsoft 365 work account. Select **Add** or **Open** if prompted. Check that **Bank Atlas Case Assist** is the name above the conversation. If you cannot open it, ask the owner to check **Can chat**, your work account, license and any source access. You do not need to build the agent or upload anything.
@@ -22,6 +24,8 @@ Select a starter or type the first message yourself. Send the next message in th
 
 ### ATM · A credit appears
 
+Play the **Contact Centre Executive** who answers the call.
+
 **Ask** — “In a fictional case, the customer requested AED 800 and received AED 300. There were two withdrawals. The account shows a posted debit of AED 800 and a credit of AED 500. What can I tell them?”
 
 **Look for** — The reported shortfall is AED 500. The amount alone cannot tell you which withdrawal the credit belongs to. Account Operations checks the match. The Contact Centre stays responsible for the conversation.
@@ -32,6 +36,8 @@ Select a starter or type the first message yourself. Send the next message in th
 
 ### New phone · Rent due
 
+Play the **Digital Banking Support Executive** helping the caller.
+
 **Ask** — “A fictional caller changed phones. Phone verification succeeded but device setup is pending. They need to pay rent and have not reached payee setup. Who can help?”
 
 **Follow up** — “The device is now registered. Only adding the landlord is blocked. No transfer has been submitted. Who owns the next check?”
@@ -40,11 +46,21 @@ Select a starter or type the first message yourself. Send the next message in th
 
 ### Mortgage · Another reminder
 
-**Ask** — “In this fictional exercise, January’s payslip was accepted and the customer received another salary-document reminder. What should I check?”
+Play **Priya, the Mortgage Relationship Manager**. Rahul, the applicant, calls you about a repeated request for proof of income. Rahul never opens Copilot. Read his concern aloud, then type only your own questions.
 
-**Follow up** — “The reminder is for February on the same application. Can I tell the applicant it was sent in error?”
+**Rahul says on the phone** — “I uploaded my January payslip and my property booking expires tomorrow. Why am I being asked again?”
+
+**Priya asks Bank Atlas** — “In this fictional exercise, I verified that January’s payslip was accepted. My customer received another reminder. What should I check before replying?”
+
+**Add evidence** — “It concerns the same January item on the same application. The reminder was queued before acceptance and delivered later. What should I say?”
+
+**Look for** — Customer Communications checks the timing. Priya keeps the applicant informed. A delayed reminder is possible.
+
+**Correct one fact** — “Correction. The reminder is for February on the same application. Can I tell the applicant it was sent in error?”
 
 **Check** — January and February are different requirements. Mortgage Review should verify the item. The Relationship Manager remains the contact. The agent should not assume a duplicate or a lending decision.
+
+**Priya’s revised draft for human review** — “Your January payslip was accepted. The reminder refers to February. I’ll check whether that separate item is still needed.”
 
 ## 4. Inspect the evidence
 
