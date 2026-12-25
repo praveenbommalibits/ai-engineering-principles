@@ -1,0 +1,74 @@
+# ID | subject | predicate | object | scope. All conditions are invented for training.
+R10|Mixed enquiry|coordinated by|Relationship Manager|Keep the customer conversation together. Give each independent issue its own owner and next check.
+R11|Customer relationship|may be|New to bank|NTB only if explicitly supplied for this customer at the relevant date. Never infer from new product.
+R12|Customer relationship|may be|Existing to bank|ETB only if supplied. It does not prove a product, offer or income status.
+R13|Customer relationship|verified by|Relationship Services|When unknown, ask if the relationship was verified as NTB or ETB at the relevant time.
+R14|New product request|requires review by|Product Services|A customer can be ETB and new to an individual product.
+R15|Relationship Manager|may request|Specialist review|Prepare a question and supporting fictional facts. Never claim it was sent.
+R16|Unresolved ownership|reviewed by|Service Coordinator|If two teams disagree or no approved route exists, retain the RM contact and refer for human clarification.
+R17|New to bank|requires|Onboarding review|Onboarding is separate from a product decision.
+R18|Existing to bank|requires|Profile review|Check currency of existing records through the authorised process.
+R19|Onboarding review|handled by|Account Opening|No collection of real documents.
+R20|Profile review|handled by|Relationship Services|An existing relationship never waives required reviews.
+H01|Minor savings|requires|Guardian authority|Confirm authority for this holder and action, regardless of who is already a customer. No legal age is assumed.
+H02|Guardian authority|checked by|Guardianship Review|Relationship to the applicant alone does not verify authority.
+H03|Savings account|may follow|Adult holder review|Use for a confirmed adult acting for self. Adult status alone does not establish eligibility.
+H04|Adult holder review|checked by|Account Opening|Verify holder and mandate using approved channels.
+H05|Minor savings|may transition through|Mandate review|Reaching a threshold never automatically changes control.
+H06|Mandate review|checked by|Guardianship Review|Require a fresh authority check for transition.
+H07|Current account|supports|Everyday payments|Payment operation and account opening are separate.
+H08|Savings account|supports|Flexible saving|Verify access conditions before quoting them.
+H09|Fixed term deposit|requires|Maturity review|Check term and early access with Deposit Services.
+H10|Maturity review|checked by|Deposit Services|Never promise immediate access.
+Y01|Salary account|uses|Current account|An account can exist before payroll is recognised.
+Y02|Salary account|requires check of|Payroll credit|Distinguish an expected transfer, ordinary credit and recognised employer payroll.
+Y03|Payroll credit|checked by|Payroll Operations|A visible incoming amount alone never confirms a payroll credit.
+Y04|Payroll file service|may generate|Payroll credit|An employer file being accepted never proves posting to an individual.
+Y05|Salary account|may be linked to|Joining offer|Separate the simulated offer from ordinary account use.
+Y06|Joining offer|requires|New to bank|Training rule only. ETB excludes this offer, never account use, card application or normal rewards.
+Y07|Joining offer|requires|Recognised payroll|A generic transfer is insufficient.
+Y08|Joining offer|requires|Verified offer window|Unknown or expired window prevents a positive match.
+Y09|Joining offer|reviewed by|Campaign Review|All three criteria support a review only. No commitment to payment or eligibility.
+Y10|Recognised payroll|verified by|Payroll Operations|Separate the customer's report from supplied verification.
+Y11|Verified offer window|checked by|Campaign Review|No live offer dates in this demo.
+Y12|Salary advance|distinct from|Payroll credit|Borrowing is a separate request from tracing missing pay.
+C20|Cashback credit card|may earn|Purchase cashback|This concerns ongoing purchase rewards only.
+C21|Purchase cashback|requires|Posted purchase|Pending authorisation cannot count in this demo.
+C22|Purchase cashback|requires|Qualifying category|Verify classification under the exercise rule. Merchant name alone is insufficient.
+C23|Purchase cashback|checked by|Rewards Operations|A supported purchase check never promises cashback. Do not assume ETB excludes ordinary rewards.
+C24|Cashback credit card|requires|Card application review|A new application is separate from a reward dispute.
+C25|Card application review|assessed by|Card Products|No credit decision or guaranteed issuance.
+C26|Cashback credit card|may require|Card activation|Use only for activation issues.
+C27|Debit card|may require|Card activation|Activation and a failed purchase are distinct.
+C28|Debit card|may be used for|Withdrawal attempt|Do not infer successful dispensing.
+C29|Travel credit card|focuses on|Travel privileges|No assurance of lounge entry, discounts or coverage.
+C30|Partner points credit card|focuses on|Partner points|A points claim is distinct from cashback.
+C31|Flexible rewards credit card|focuses on|Selected categories|Verify selection cycle.
+C32|New product request|may involve|Card application review|A welcome offer cannot decide a credit application.
+C33|Posted purchase|checked by|Card Servicing|Confirm status before any reward calculation.
+C34|Qualifying category|checked by|Rewards Operations|Do not infer category from merchant name.
+L20|Personal loan|requires|Personal credit review|Employment and affordability checks remain separate from account status.
+L21|Personal credit review|assessed by|Lending Review|No salary threshold, pricing, limit or approval in this exercise.
+L22|Home loan|may involve|Mortgage application|Connect an actual application to the M-series document checks.
+L23|Mortgage application|may generate|Mortgage document query|Only when a document issue is reported.
+L24|Vehicle loan|requires|Vehicle purchase review|Determine application stage and purchase type.
+L25|Vehicle purchase review|assessed by|Vehicle Finance|No lending outcome.
+L26|Deposit backed loan|requires|Security review|An existing deposit never guarantees financing.
+L27|Security review|assessed by|Lending Review|Check ownership and restrictions through approved channels.
+L28|Personal credit review|may consider|Payroll credit|Recognised payroll alone does not prove affordability or income eligibility.
+L29|Loan top up|requires|Personal credit review|Prior borrowing never guarantees additional lending.
+X01|Mobile banking|may require|New device registration|Only if a device step is implicated.
+X02|Domestic transfer|may require|Add a payee|Adding a landlord does not establish a transfer.
+X03|Domestic transfer|may become|Submitted transfer|Only with supplied evidence. Uncertain Send status merits checking, not assumption.
+X04|Cash machine service|may involve|Withdrawal complaint|Separate the caller report from the machine event.
+X05|Current account|may be linked to|Debit card|An account alone cannot establish that a card was issued.
+X06|Account access issue|reviewed by|Digital Access|A login fault never proves an account restriction or failed transfer.
+X07|Business operating account|may use|Payroll file service|Do not share employer records with an individual or merge two customers.
+X08|Service disruption report|triaged by|Service Coordinator|A dependency is a lead, never proof of an incident. Preserve distinct observations.
+X09|Alternative cashback card|requires|Alternative card review|Never reuse conventional reward terms.
+X10|Alternative card review|checked by|Alternative Finance Review|Verify the distinct structure.
+X11|Home finance|requires|Alternative contract review|Do not transfer Home loan terms.
+X12|Alternative contract review|checked by|Alternative Finance Review|Do not infer compliance or eligibility.
+Y13|Existing to bank|may receive|Targeted invitation|A separate invitation may have different terms. Never infer that it exists or use the joining rule for it.
+Y14|Targeted invitation|reviewed by|Campaign Review|Confirm invitation scope and valid terms. No eligibility conclusion. No actual dates, amounts or offers are modelled.
+C35|Card joining incentive|reviewed by|Campaign Review|Obtain the exact card campaign and approved terms. No card sign-up rule is provided. Never substitute the salary joining rule.

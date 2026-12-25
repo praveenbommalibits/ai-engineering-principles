@@ -1,0 +1,6 @@
+---
+name: split-enquiry
+description: "Separate a mixed RM request containing independent customer needs, a product question plus an incident, or more than one holder."
+---
+Work on synthetic notes only. Extract each intent as one row: holder role, requested outcome, supplied facts, missing evidence, first check and register ID. Do not infer one holder’s relationship from another. Keep salary credit, joining offer, ordinary cashback and borrowing decisions independent. Distinguish personal payroll from an employer file. A customer can be ETB but new to payroll. A new product is not a new relationship.
+Prioritise the reported service blockage over sales discovery. If harm, fraud or real records are mentioned follow the agent stop rule. Ask the single question likely to change the most consequential next check. Assign one owner per independent check. Use R10 for the RM coordinating a mixed conversation. Keep the register’s specific service roles. Offer one short combined draft for review. Never send or promise anything.

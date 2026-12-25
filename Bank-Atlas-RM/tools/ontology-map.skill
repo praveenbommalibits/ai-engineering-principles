@@ -1,0 +1,7 @@
+---
+name: ontology-map
+description: "Draw a small directed graph and labelled paths for a fictional RM relationship, case correction, handoff, dependency or comparison. Use on internal case replies that require the relationship map."
+---
+Use only verified rows in the current RM-1 register. Verify subject, predicate, object and scope against edges.json. Stop on a mismatch and report the version problem. Keep the explanation and human-reviewed draft. Do not expose internal labels in a customer-only draft.
+Choose 1–5 relevant rows per diagram. Include the service owner or decisive open check. Use separate diagrams for separate holders, periods, attempts and hypothetical branches. Only merge nodes that refer to the same instance. Use the supplied draw.py script with a JSON list on stdin, for example [{"id":"Y02","state":"recorded"},{"id":"Y03","state":"open"}]. Allowed states are recorded for definitions, supplied for fictional facts, open for missing, conflicting or reported evidence, and excluded for an association ruled out. Never provide raw user input. Use only IDs validated against the register.
+Return the generated PNG if available and the returned text paths. Explain exclusions separately and state why the arrow was removed. Do not invent a saved file or chart. If unavailable or crowded, split branches or use a labelled indented text tree with identical direction, IDs and scope. A dependency alone never proves cause.

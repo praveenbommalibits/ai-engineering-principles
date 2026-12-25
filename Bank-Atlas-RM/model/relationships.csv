@@ -1,0 +1,379 @@
+id,subject,relationship,object,scope
+W01,Withdrawal complaint,coordinated by,Contact Centre,"One customer follow-up, including repeat calls. Does not decide a dispute."
+W02,Withdrawal complaint,concerns,Withdrawal attempt,"Separate multiple attempts, even on the same day for equal amounts."
+W03,Withdrawal attempt,may have,Dispense record,"Machine event, separate from the person's report of cash received."
+W04,Dispense record,checked by,ATM Operations,Reviews the event and machine cash reconciliation. A machine status alone does not settle what the customer received.
+W05,Withdrawal attempt,may have,Debit posting,"Posted, pending and app display are distinct. A debit does not establish cash delivery."
+W06,Debit posting,checked by,Account Operations,"Compares posting status, corrections and link to the relevant attempt."
+W07,Reversal,offsets,Debit posting,Only a confirmed posted reversal explicitly tied to that same posting counts. Amount and timing alone cannot establish the link.
+W08,Reversal,matched by,Account Operations,"The match can be unknown, confirmed, disputed or excluded. Another attempt is excluded."
+W09,Withdrawal complaint,may require review by,Disputes,"Conflicting machine, customer and posting evidence or unsettled discrepancies require human review."
+W10,Dispute review,considers,Cash reconciliation,Reconcile machine events with the matching account entries. No automatic outcome.
+W11,Cash reconciliation,prepared by,ATM Operations,"Evidence about the machine, not proof of an account correction."
+D01,New device registration,coordinated by,Digital Access,Owns the device journey when device setup is blocked.
+D02,New device registration,requires,Device confirmation,The app can still be pending after a check completes.
+D03,Device confirmation,uses,Mobile Proof,"Phone verification service, also called S01."
+D04,Add a payee,requires,Payee confirmation,Before a transfer to a new beneficiary in this fictional flow.
+D05,Payee confirmation,uses,Mobile Proof,"Same service as device confirmation, different operation."
+D06,Mobile Proof,owned by,Identity Platform,Compares verification outcome and return to the calling journey. A successful check alone says nothing about app completion.
+D07,Add a payee,coordinated by,Payments Experience,Primary when device setup is complete and payee setup is the first blocked step.
+D08,Submitted transfer,reviewed by,Payment Operations,Only relevant with evidence of submission or an unresolved submission status after a send attempt. A wish to pay rent is not a transfer.
+D09,Card activation,uses,Mobile Proof,A separate comparison if requested. Not evidence of a card issue.
+D10,Card activation,owned by,Card Servicing,Involve only for a reported card symptom or explicit comparison.
+M01,Mortgage document query,coordinated by,Relationship Manager,"Single contact. Any deadline is a reported concern, not a commitment."
+M02,Upload receipt,records,File submission,"Does not establish a match, usable content or acceptance."
+M03,File submission,matched by,Document Operations,"Checks application, document type and exact requested period."
+M04,File submission,may satisfy,Document requirement,"Only for the matching application, document type and period with explicit acceptance. A different month is a different item."
+M05,Document requirement,assessed by,Mortgage Review,"Verifies the precise item, outstanding conditions and any request for a different item."
+M06,Reminder,refers to,Document requirement,"A stale reminder is a possibility only when it concerns the very same requirement. Compare queue, acceptance and delivery order."
+M07,Reminder,checked by,Customer Communications,"Checks timing, stale status and pending duplicate notifications. Does not assess loan eligibility."
+M08,Mortgage application,contains,Document requirement,One accepted item never implies a lending decision.
+R10,Mixed enquiry,coordinated by,Relationship Manager,Keep the customer conversation together. Give each independent issue its own owner and next check.
+R11,Customer relationship,may be,New to bank,NTB only if explicitly supplied for this customer at the relevant date. Never infer from new product.
+R12,Customer relationship,may be,Existing to bank,"ETB only if supplied. It does not prove a product, offer or income status."
+R13,Customer relationship,verified by,Relationship Services,"When unknown, ask if the relationship was verified as NTB or ETB at the relevant time."
+R14,New product request,requires review by,Product Services,A customer can be ETB and new to an individual product.
+R15,Relationship Manager,may request,Specialist review,Prepare a question and supporting fictional facts. Never claim it was sent.
+R16,Unresolved ownership,reviewed by,Service Coordinator,"If two teams disagree or no approved route exists, retain the RM contact and refer for human clarification."
+R17,New to bank,requires,Onboarding review,Onboarding is separate from a product decision.
+R18,Existing to bank,requires,Profile review,Check currency of existing records through the authorised process.
+R19,Onboarding review,handled by,Account Opening,No collection of real documents.
+R20,Profile review,handled by,Relationship Services,An existing relationship never waives required reviews.
+H01,Minor savings,requires,Guardian authority,"Confirm authority for this holder and action, regardless of who is already a customer. No legal age is assumed."
+H02,Guardian authority,checked by,Guardianship Review,Relationship to the applicant alone does not verify authority.
+H03,Savings account,may follow,Adult holder review,Use for a confirmed adult acting for self. Adult status alone does not establish eligibility.
+H04,Adult holder review,checked by,Account Opening,Verify holder and mandate using approved channels.
+H05,Minor savings,may transition through,Mandate review,Reaching a threshold never automatically changes control.
+H06,Mandate review,checked by,Guardianship Review,Require a fresh authority check for transition.
+H07,Current account,supports,Everyday payments,Payment operation and account opening are separate.
+H08,Savings account,supports,Flexible saving,Verify access conditions before quoting them.
+H09,Fixed term deposit,requires,Maturity review,Check term and early access with Deposit Services.
+H10,Maturity review,checked by,Deposit Services,Never promise immediate access.
+Y01,Salary account,uses,Current account,An account can exist before payroll is recognised.
+Y02,Salary account,requires check of,Payroll credit,"Distinguish an expected transfer, ordinary credit and recognised employer payroll."
+Y03,Payroll credit,checked by,Payroll Operations,A visible incoming amount alone never confirms a payroll credit.
+Y04,Payroll file service,may generate,Payroll credit,An employer file being accepted never proves posting to an individual.
+Y05,Salary account,may be linked to,Joining offer,Separate the simulated offer from ordinary account use.
+Y06,Joining offer,requires,New to bank,"Training rule only. ETB excludes this offer, never account use, card application or normal rewards."
+Y07,Joining offer,requires,Recognised payroll,A generic transfer is insufficient.
+Y08,Joining offer,requires,Verified offer window,Unknown or expired window prevents a positive match.
+Y09,Joining offer,reviewed by,Campaign Review,All three criteria support a review only. No commitment to payment or eligibility.
+Y10,Recognised payroll,verified by,Payroll Operations,Separate the customer's report from supplied verification.
+Y11,Verified offer window,checked by,Campaign Review,No live offer dates in this demo.
+Y12,Salary advance,distinct from,Payroll credit,Borrowing is a separate request from tracing missing pay.
+C20,Cashback credit card,may earn,Purchase cashback,This concerns ongoing purchase rewards only.
+C21,Purchase cashback,requires,Posted purchase,Pending authorisation cannot count in this demo.
+C22,Purchase cashback,requires,Qualifying category,Verify classification under the exercise rule. Merchant name alone is insufficient.
+C23,Purchase cashback,checked by,Rewards Operations,A supported purchase check never promises cashback. Do not assume ETB excludes ordinary rewards.
+C24,Cashback credit card,requires,Card application review,A new application is separate from a reward dispute.
+C25,Card application review,assessed by,Card Products,No credit decision or guaranteed issuance.
+C26,Cashback credit card,may require,Card activation,Use only for activation issues.
+C27,Debit card,may require,Card activation,Activation and a failed purchase are distinct.
+C28,Debit card,may be used for,Withdrawal attempt,Do not infer successful dispensing.
+C29,Travel credit card,focuses on,Travel privileges,"No assurance of lounge entry, discounts or coverage."
+C30,Partner points credit card,focuses on,Partner points,A points claim is distinct from cashback.
+C31,Flexible rewards credit card,focuses on,Selected categories,Verify selection cycle.
+C32,New product request,may involve,Card application review,A welcome offer cannot decide a credit application.
+C33,Posted purchase,checked by,Card Servicing,Confirm status before any reward calculation.
+C34,Qualifying category,checked by,Rewards Operations,Do not infer category from merchant name.
+L20,Personal loan,requires,Personal credit review,Employment and affordability checks remain separate from account status.
+L21,Personal credit review,assessed by,Lending Review,"No salary threshold, pricing, limit or approval in this exercise."
+L22,Home loan,may involve,Mortgage application,Connect an actual application to the M-series document checks.
+L23,Mortgage application,may generate,Mortgage document query,Only when a document issue is reported.
+L24,Vehicle loan,requires,Vehicle purchase review,Determine application stage and purchase type.
+L25,Vehicle purchase review,assessed by,Vehicle Finance,No lending outcome.
+L26,Deposit backed loan,requires,Security review,An existing deposit never guarantees financing.
+L27,Security review,assessed by,Lending Review,Check ownership and restrictions through approved channels.
+L28,Personal credit review,may consider,Payroll credit,Recognised payroll alone does not prove affordability or income eligibility.
+L29,Loan top up,requires,Personal credit review,Prior borrowing never guarantees additional lending.
+X01,Mobile banking,may require,New device registration,Only if a device step is implicated.
+X02,Domestic transfer,may require,Add a payee,Adding a landlord does not establish a transfer.
+X03,Domestic transfer,may become,Submitted transfer,"Only with supplied evidence. Uncertain Send status merits checking, not assumption."
+X04,Cash machine service,may involve,Withdrawal complaint,Separate the caller report from the machine event.
+X05,Current account,may be linked to,Debit card,An account alone cannot establish that a card was issued.
+X06,Account access issue,reviewed by,Digital Access,A login fault never proves an account restriction or failed transfer.
+X07,Business operating account,may use,Payroll file service,Do not share employer records with an individual or merge two customers.
+X08,Service disruption report,triaged by,Service Coordinator,"A dependency is a lead, never proof of an incident. Preserve distinct observations."
+X09,Alternative cashback card,requires,Alternative card review,Never reuse conventional reward terms.
+X10,Alternative card review,checked by,Alternative Finance Review,Verify the distinct structure.
+X11,Home finance,requires,Alternative contract review,Do not transfer Home loan terms.
+X12,Alternative contract review,checked by,Alternative Finance Review,Do not infer compliance or eligibility.
+Y13,Existing to bank,may receive,Targeted invitation,A separate invitation may have different terms. Never infer that it exists or use the joining rule for it.
+Y14,Targeted invitation,reviewed by,Campaign Review,"Confirm invitation scope and valid terms. No eligibility conclusion. No actual dates, amounts or offers are modelled."
+C35,Card joining incentive,reviewed by,Campaign Review,Obtain the exact card campaign and approved terms. No card sign-up rule is provided. Never substitute the salary joining rule.
+F01,Personal / Accounts,serves,Personal,Catalogue segment only. No eligibility inference.
+A01.T,Current account,classified under,Personal / Accounts,Day-to-day payments and incoming credits
+A01.O,Current account,enquiry routed to,Account Opening,Is the request about opening an account or recognising payroll?
+A02.T,Savings account,classified under,Personal / Accounts,Flexible saving with access to funds
+A02.O,Savings account,enquiry routed to,Account Opening,Who will own and operate the account?
+A03.T,Salary account,classified under,Personal / Accounts,A current account used to receive pay
+A03.O,Salary account,enquiry routed to,Payroll Operations,Has the employer payroll credit actually been recognised?
+A04.T,Minor savings,classified under,Personal / Accounts,A guardian-led enquiry for a young holder
+A04.O,Minor savings,enquiry routed to,Guardianship Review,Has authority been verified for this specific holder and action?
+A05.T,Foreign currency account,classified under,Personal / Accounts,Hold balances in another currency
+A05.O,Foreign currency account,enquiry routed to,Account Opening,Which currency and intended transaction type need review?
+A06.T,Precious metal account,classified under,Personal / Accounts,Metal-denominated holdings enquiry
+A06.O,Precious metal account,enquiry routed to,Wealth Services,Clarify holding versus conversion. Refer for risk review.
+F02,Personal / Deposits,serves,Personal,Catalogue segment only. No eligibility inference.
+DP01.T,Sustainable savings,classified under,Personal / Deposits,Sustainability-linked savings enquiry
+DP01.O,Sustainable savings,enquiry routed to,Deposit Services,Verify current product mandate before any sustainability claim.
+DP02.T,Fixed term deposit,classified under,Personal / Deposits,Place a balance for a defined term
+DP02.O,Fixed term deposit,enquiry routed to,Deposit Services,"Check term, access before maturity and treatment on early exit."
+DP03.T,Stepped deposit,classified under,Personal / Deposits,Review a return structure with stages
+DP03.O,Stepped deposit,enquiry routed to,Deposit Services,"Check term, access before maturity and treatment on early exit."
+DP04.T,Priority stepped deposit,classified under,Personal / Deposits,A staged deposit associated with a service tier
+DP04.O,Priority stepped deposit,enquiry routed to,Deposit Services,Verify tier and term independently.
+DP05.T,Recurring deposit,classified under,Personal / Deposits,Regular instalments toward a savings goal
+DP05.O,Recurring deposit,enquiry routed to,Deposit Services,Check deposit schedule and missed instalment treatment.
+DP06.T,Bonus term deposit,classified under,Personal / Deposits,Saving with a conditional bonus
+DP06.O,Bonus term deposit,enquiry routed to,Deposit Services,Verify which conditions apply before quoting a bonus.
+DP07.T,Divisible term deposit,classified under,Personal / Deposits,Access individual deposit units
+DP07.O,Divisible term deposit,enquiry routed to,Deposit Services,Check unit and early-withdrawal rules.
+F03,Personal / Cards,serves,Personal,Catalogue segment only. No eligibility inference.
+C01.T,Cashback credit card,classified under,Personal / Cards,Everyday spend with category-based rewards
+C01.O,Cashback credit card,enquiry routed to,Card Products,"Is this a new application, an ongoing reward or a joining incentive?"
+C02.T,Travel credit card,classified under,Personal / Cards,Travel privileges and premium services
+C02.O,Travel credit card,enquiry routed to,Card Products,"Check the relevant trip, benefit conditions and access requirements."
+C03.T,Flexible rewards credit card,classified under,Personal / Cards,A choice of reward categories
+C03.O,Flexible rewards credit card,enquiry routed to,Card Products,Which benefit and selection period are relevant?
+C04.T,Partner points credit card,classified under,Personal / Cards,Earn points in a partner loyalty programme
+C04.O,Partner points credit card,enquiry routed to,Card Products,Verify correct loyalty linkage and posting period.
+C05.T,Debit card,classified under,Personal / Cards,Spend from a linked account or withdraw cash
+C05.O,Debit card,enquiry routed to,Card Servicing,"Is the issue activation, access, a purchase or a withdrawal?"
+C06.T,Priority debit card,classified under,Personal / Cards,Tier-linked debit services
+C06.O,Priority debit card,enquiry routed to,Card Servicing,"Confirm account, tier and card status."
+C07.T,Additional card,classified under,Personal / Cards,Another holder on an existing facility
+C07.O,Additional card,enquiry routed to,Card Products,Verify holder authority and product scope.
+C08.T,Card instalment plan,classified under,Personal / Cards,Convert a qualifying purchase to instalments
+C08.O,Card instalment plan,enquiry routed to,Card Servicing,Is the original purchase posted and what terms were offered?
+C09.T,Card balance transfer,classified under,Personal / Cards,Review transfer of an existing card balance
+C09.O,Card balance transfer,enquiry routed to,Card Products,Distinguish the facility enquiry from a payment transfer.
+C10.T,Card cash facility,classified under,Personal / Cards,A card-linked funding enquiry
+C10.O,Card cash facility,enquiry routed to,Card Products,Check the specific facility and disclosures before quoting costs.
+F04,Personal / Borrowing,serves,Personal,Catalogue segment only. No eligibility inference.
+L01.T,Personal loan,classified under,Personal / Borrowing,General personal borrowing enquiry
+L01.O,Personal loan,enquiry routed to,Lending Review,"Clarify new borrowing, refinancing or a top-up. Income evidence alone cannot decide a loan."
+L02.T,Short term loan,classified under,Personal / Borrowing,A shorter borrowing horizon
+L02.O,Short term loan,enquiry routed to,Lending Review,"Verify purpose, term and applicable review route."
+L03.T,Deposit backed loan,classified under,Personal / Borrowing,Borrowing secured against a deposit
+L03.O,Deposit backed loan,enquiry routed to,Lending Review,"Verify deposit ownership, restrictions and security review."
+L04.T,Special programme loan,classified under,Personal / Borrowing,A designated lending programme
+L04.O,Special programme loan,enquiry routed to,Lending Review,Refer to the authorised programme reviewer for scope.
+L05.T,Vehicle loan,classified under,Personal / Borrowing,New or used vehicle finance
+L05.O,Vehicle loan,enquiry routed to,Vehicle Finance,Identify purchase type and application stage.
+L06.T,Home loan,classified under,Personal / Borrowing,Property purchase or mortgage application
+L06.O,Home loan,enquiry routed to,Mortgage Review,Is this a new enquiry or a document request on an existing application?
+L07.T,Loan refinancing,classified under,Personal / Borrowing,Transfer or replace borrowing
+L07.O,Loan refinancing,enquiry routed to,Lending Review,Check which facility is being refinanced.
+L08.T,Loan top up,classified under,Personal / Borrowing,Additional funds on an existing loan
+L08.O,Loan top up,enquiry routed to,Lending Review,An existing loan is not approval for extra borrowing.
+L09.T,Salary advance,classified under,Personal / Borrowing,Short-term access related to earned pay
+L09.O,Salary advance,enquiry routed to,Lending Review,Separate a borrowing request from a missing salary credit.
+F05,Personal / Transfers,serves,Personal,Catalogue segment only. No eligibility inference.
+T01.T,Domestic transfer,classified under,Personal / Transfers,Local account payment
+T01.O,Domestic transfer,enquiry routed to,Payments Experience,"Check destination, first blocked step and whether Send was attempted."
+T02.T,Instant remittance,classified under,Personal / Transfers,Fast cross-border payment enquiry
+T02.O,Instant remittance,enquiry routed to,Payments Experience,"Check destination, first blocked step and whether Send was attempted."
+T03.T,International transfer,classified under,Personal / Transfers,Cross-border bank transfer
+T03.O,International transfer,enquiry routed to,Payments Experience,"Check destination, first blocked step and whether Send was attempted."
+T04.T,Recurring payment,classified under,Personal / Transfers,Scheduled payment or standing instruction
+T04.O,Recurring payment,enquiry routed to,Payments Experience,Check schedule versus a particular submitted payment.
+F06,Personal / Investments,serves,Personal,Catalogue segment only. No eligibility inference.
+I01.T,Digital investment portfolio,classified under,Personal / Investments,Managed portfolio enquiry
+I01.O,Digital investment portfolio,enquiry routed to,Wealth Services,Refer for suitability and risk review. Do not recommend an investment.
+I02.T,Securities dealing,classified under,Personal / Investments,Trading service enquiry
+I02.O,Securities dealing,enquiry routed to,Wealth Services,Refer for suitability and risk review. Do not recommend an investment.
+I03.T,Investment funds,classified under,Personal / Investments,Pooled investment enquiry
+I03.O,Investment funds,enquiry routed to,Wealth Services,Refer for suitability and risk review. Do not recommend an investment.
+I04.T,Bonds and certificates,classified under,Personal / Investments,Fixed income or certificate enquiry
+I04.O,Bonds and certificates,enquiry routed to,Wealth Services,Refer for suitability and risk review. Do not recommend an investment.
+F07,Personal / Protection,serves,Personal,Catalogue segment only. No eligibility inference.
+P01.T,Travel cover,classified under,Personal / Protection,Travel-related protection
+P01.O,Travel cover,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P02.T,Regular premium plan,classified under,Personal / Protection,Longer term protection with recurring contributions
+P02.O,Regular premium plan,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P03.T,Single premium plan,classified under,Personal / Protection,Protection with one contribution
+P03.O,Single premium plan,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P04.T,Term life cover,classified under,Personal / Protection,Protection for a specified period
+P04.O,Term life cover,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P05.T,Education plan,classified under,Personal / Protection,Longer term education funding
+P05.O,Education plan,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P06.T,Pension plan,classified under,Personal / Protection,Retirement provision enquiry
+P06.O,Pension plan,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+P07.T,Endowment plan,classified under,Personal / Protection,Maturity-linked protection enquiry
+P07.O,Endowment plan,enquiry routed to,Protection Services,"Clarify policy type, provider, coverage question and whether a claim is involved."
+F08,Personal / Service tiers,serves,Personal,Catalogue segment only. No eligibility inference.
+R01.T,Priority relationship,classified under,Personal / Service tiers,Enhanced service tier enquiry
+R01.O,Priority relationship,enquiry routed to,Relationship Services,Check current tier and approved criteria. Tier is distinct from ETB status.
+R02.T,Private relationship,classified under,Personal / Service tiers,Specialist relationship management enquiry
+R02.O,Private relationship,enquiry routed to,Relationship Services,Check current tier and approved criteria. Tier is distinct from ETB status.
+F09,Personal / Service channels,serves,Personal,Catalogue segment only. No eligibility inference.
+U01.T,Mobile banking,classified under,Personal / Service channels,Phone registration and digital access
+U01.O,Mobile banking,enquiry routed to,Digital Access,Identify the exact channel and first incomplete step.
+U02.T,Online banking,classified under,Personal / Service channels,Browser banking access
+U02.O,Online banking,enquiry routed to,Digital Access,Identify the exact channel and first incomplete step.
+U03.T,Telephone banking,classified under,Personal / Service channels,Remote servicing and support
+U03.O,Telephone banking,enquiry routed to,Contact Centre,Identify the service request without collecting authentication data.
+U04.T,Cash machine service,classified under,Personal / Service channels,Withdrawal and dispensing complaints
+U04.O,Cash machine service,enquiry routed to,Contact Centre,Separate machine evidence from ledger evidence.
+U05.T,Open finance consent,classified under,Personal / Service channels,Data sharing and consent enquiry
+U05.O,Open finance consent,enquiry routed to,Consent Support,Check the scope and status through the approved process.
+U06.T,Repayment support,classified under,Personal / Service channels,Difficulty meeting obligations
+U06.O,Repayment support,enquiry routed to,Customer Support,Route sensitively for human support without suggesting a new loan.
+F10,Islamic retail / Accounts and deposits,serves,Islamic retail,Catalogue segment only. No eligibility inference.
+IA01.T,Alternative current account,classified under,Islamic retail / Accounts and deposits,Day-to-day account enquiry
+IA01.O,Alternative current account,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA02.T,Alternative currency account,classified under,Islamic retail / Accounts and deposits,Foreign currency holding
+IA02.O,Alternative currency account,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA03.T,Alternative savings account,classified under,Islamic retail / Accounts and deposits,Flexible saving
+IA03.O,Alternative savings account,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA04.T,Alternative sustainable savings,classified under,Islamic retail / Accounts and deposits,Sustainability-oriented enquiry
+IA04.O,Alternative sustainable savings,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA05.T,Profit sharing deposit,classified under,Islamic retail / Accounts and deposits,A deposit with a profit-sharing structure
+IA05.O,Profit sharing deposit,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA06.T,Agency investment deposit,classified under,Islamic retail / Accounts and deposits,A deposit with an agency structure
+IA06.O,Agency investment deposit,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA07.T,Alternative recurring deposit,classified under,Islamic retail / Accounts and deposits,Scheduled saving
+IA07.O,Alternative recurring deposit,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA08.T,Alternative bonus deposit,classified under,Islamic retail / Accounts and deposits,Conditional deposit benefit
+IA08.O,Alternative bonus deposit,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA09.T,Alternative stepped deposit,classified under,Islamic retail / Accounts and deposits,Staged deposit structure
+IA09.O,Alternative stepped deposit,enquiry routed to,Alternative Account Services,Confirm the selected structure and its own terms. Never transfer conventional terms.
+F11,Islamic retail / Cards and finance,serves,Islamic retail,Catalogue segment only. No eligibility inference.
+IC01.T,Alternative cashback card,classified under,Islamic retail / Cards and finance,Category rewards enquiry under a distinct card structure
+IC01.O,Alternative cashback card,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+IC02.T,Alternative debit card,classified under,Islamic retail / Cards and finance,Linked account spending
+IC02.O,Alternative debit card,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+IL01.T,Personal finance,classified under,Islamic retail / Cards and finance,Personal funding enquiry
+IL01.O,Personal finance,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+IL02.T,Asset purchase finance,classified under,Islamic retail / Cards and finance,Vehicle purchase enquiry
+IL02.O,Asset purchase finance,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+IL03.T,Deposit secured finance,classified under,Islamic retail / Cards and finance,Funding against an eligible deposit
+IL03.O,Deposit secured finance,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+IL04.T,Home finance,classified under,Islamic retail / Cards and finance,Property finance enquiry
+IL04.O,Home finance,enquiry routed to,Alternative Finance Review,Identify the specific contractual structure and route to its own reviewer.
+F12,Business / Operating accounts,serves,Business,Catalogue segment only. No eligibility inference.
+B01.T,Business operating account,classified under,Business / Operating accounts,Core company banking
+B01.O,Business operating account,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B02.T,Enhanced business package,classified under,Business / Operating accounts,Higher-service company account
+B02.O,Enhanced business package,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B03.T,Digital business account,classified under,Business / Operating accounts,Digital onboarding for a business
+B03.O,Digital business account,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B04.T,Business savings and deposits,classified under,Business / Operating accounts,Business surplus balances
+B04.O,Business savings and deposits,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B05.T,Business agency deposit,classified under,Business / Operating accounts,Company agency investment deposit
+B05.O,Business agency deposit,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B06.T,Business credit card,classified under,Business / Operating accounts,Company expense facility
+B06.O,Business credit card,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+B07.T,Business debit card,classified under,Business / Operating accounts,Spending from company funds
+B07.O,Business debit card,enquiry routed to,Business Onboarding,"Check entity type, signatory authority and transactional needs."
+F13,Business / Commercial lending,serves,Business,Catalogue segment only. No eligibility inference.
+B08.T,Business instalment lending,classified under,Business / Commercial lending,Scheduled business borrowing
+B08.O,Business instalment lending,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B09.T,Goods finance,classified under,Business / Commercial lending,Inventory procurement
+B09.O,Goods finance,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B10.T,Merchant receipts loan,classified under,Business / Commercial lending,Borrowing linked to merchant turnover
+B10.O,Merchant receipts loan,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B11.T,Fixed asset finance,classified under,Business / Commercial lending,Equipment or fixed asset purchase
+B11.O,Fixed asset finance,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B12.T,Fleet finance,classified under,Business / Commercial lending,Multiple business vehicles
+B12.O,Fleet finance,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B13.T,Commercial property finance,classified under,Business / Commercial lending,Operating premises enquiry
+B13.O,Commercial property finance,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B14.T,Working capital loan,classified under,Business / Commercial lending,Operating cycle funding
+B14.O,Working capital loan,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B15.T,Cheque discounting,classified under,Business / Commercial lending,Liquidity against eligible instruments
+B15.O,Cheque discounting,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+B16.T,Business overdraft,classified under,Business / Commercial lending,Short-term account liquidity
+B16.O,Business overdraft,enquiry routed to,Commercial Credit,"Clarify the funding purpose, business structure and existing facilities."
+F14,Business / Cash management,serves,Business,Catalogue segment only. No eligibility inference.
+B17.T,Payables management,classified under,Business / Cash management,Supplier payment processing
+B17.O,Payables management,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B18.T,Receivables management,classified under,Business / Cash management,Collection and reconciliation
+B18.O,Receivables management,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B19.T,Liquidity management,classified under,Business / Cash management,Company cash positioning
+B19.O,Liquidity management,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B20.T,Public sector collections,classified under,Business / Cash management,Government payment and collection services
+B20.O,Public sector collections,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B21.T,Commercial escrow,classified under,Business / Cash management,Controlled commercial settlement
+B21.O,Commercial escrow,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B22.T,Insurance escrow,classified under,Business / Cash management,Segregated insurance-related settlement
+B22.O,Insurance escrow,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+B23.T,Payroll file service,classified under,Business / Cash management,Employer batch salary payments
+B23.O,Payroll file service,enquiry routed to,Payroll Operations,Separate employer file acceptance from an individual salary posting.
+B24.T,Merchant acquiring,classified under,Business / Cash management,Point of sale and electronic commerce acceptance
+B24.O,Merchant acquiring,enquiry routed to,Transaction Services,"Clarify payment type, entity authority and the process stage."
+F15,Business / Trade services,serves,Business,Catalogue segment only. No eligibility inference.
+B25.T,Trade guarantee,classified under,Business / Trade services,Guarantee issuance or servicing
+B25.O,Trade guarantee,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+B26.T,Commodity finance,classified under,Business / Trade services,Funding commodity transactions
+B26.O,Commodity finance,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+B27.T,Import services,classified under,Business / Trade services,Trade instruments for purchases
+B27.O,Import services,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+B28.T,Export services,classified under,Business / Trade services,Export collections and instruments
+B28.O,Export services,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+B29.T,Receivables finance,classified under,Business / Trade services,Funding against invoices
+B29.O,Receivables finance,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+B30.T,Supply chain finance,classified under,Business / Trade services,Buyer and supplier funding programme
+B30.O,Supply chain finance,enquiry routed to,Trade Services,Identify trade instrument and document stage. Make no undertaking.
+F16,Business / Treasury,serves,Business,Catalogue segment only. No eligibility inference.
+B31.T,Foreign exchange,classified under,Business / Treasury,Corporate currency needs
+B31.O,Foreign exchange,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+B32.T,Treasury deposits,classified under,Business / Treasury,Place surplus liquidity
+B32.O,Treasury deposits,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+B33.T,Interest rate hedging,classified under,Business / Treasury,Interest exposure review
+B33.O,Interest rate hedging,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+B34.T,Commodity hedging,classified under,Business / Treasury,Commodity exposure review
+B34.O,Commodity hedging,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+B35.T,Fixed income services,classified under,Business / Treasury,Bond and certificate access
+B35.O,Fixed income services,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+B36.T,Treasury investments,classified under,Business / Treasury,Investment service enquiry
+B36.O,Treasury investments,enquiry routed to,Treasury Desk,Refer for specialist scope and risk review. No pricing or transaction advice.
+F17,Corporate / Institutional services,serves,Corporate,Catalogue segment only. No eligibility inference.
+K01.T,Syndicated lending,classified under,Corporate / Institutional services,Multi-lender facility
+K01.O,Syndicated lending,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K02.T,Debt capital markets,classified under,Corporate / Institutional services,Debt issuance services
+K02.O,Debt capital markets,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K03.T,Institutional coverage,classified under,Corporate / Institutional services,Financial institution services
+K03.O,Institutional coverage,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K04.T,Corporate purchase card,classified under,Corporate / Institutional services,Procurement expense controls
+K04.O,Corporate purchase card,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K05.T,Electronic banking channels,classified under,Corporate / Institutional services,Corporate access and reporting
+K05.O,Electronic banking channels,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K06.T,Institutional equities,classified under,Corporate / Institutional services,Institutional investment services
+K06.O,Institutional equities,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K07.T,Corporate advisory,classified under,Corporate / Institutional services,Funding strategy enquiry
+K07.O,Corporate advisory,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K08.T,Project finance,classified under,Corporate / Institutional services,Project-based facilities
+K08.O,Project finance,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K09.T,Acquisition finance,classified under,Corporate / Institutional services,Acquisition funding
+K09.O,Acquisition finance,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K10.T,Real estate development escrow,classified under,Corporate / Institutional services,Controlled development receipts
+K10.O,Real estate development escrow,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+K11.T,Association escrow,classified under,Corporate / Institutional services,Community association balances
+K11.O,Association escrow,enquiry routed to,Institutional Coverage,Identify institutional mandate and authorised contact. Refer to a specialist.
+F18,Islamic business / Commercial finance,serves,Islamic business,Catalogue segment only. No eligibility inference.
+IB01.T,Alternative operating account,classified under,Islamic business / Commercial finance,Company operating balances
+IB01.O,Alternative operating account,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB02.T,Alternative business deposit,classified under,Islamic business / Commercial finance,Company savings and investment deposits
+IB02.O,Alternative business deposit,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB03.T,Alternative instalment finance,classified under,Islamic business / Commercial finance,Business instalment funding
+IB03.O,Alternative instalment finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB04.T,Alternative merchant finance,classified under,Islamic business / Commercial finance,Funding against merchant receipts
+IB04.O,Alternative merchant finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB05.T,Alternative project finance,classified under,Islamic business / Commercial finance,Project facility enquiry
+IB05.O,Alternative project finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB06.T,Alternative real estate finance,classified under,Islamic business / Commercial finance,Property facility enquiry
+IB06.O,Alternative real estate finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB07.T,Alternative acquisition finance,classified under,Islamic business / Commercial finance,Purchase of a business
+IB07.O,Alternative acquisition finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB08.T,Asset backed finance,classified under,Islamic business / Commercial finance,Asset-secured borrowing enquiry
+IB08.O,Asset backed finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB09.T,Cost plus goods finance,classified under,Islamic business / Commercial finance,Financing a goods purchase
+IB09.O,Cost plus goods finance,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB10.T,Alternative working capital,classified under,Islamic business / Commercial finance,Operating cycle finance
+IB10.O,Alternative working capital,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB11.T,Profit rate management,classified under,Islamic business / Commercial finance,Profit rate exposure review
+IB11.O,Profit rate management,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.
+IB12.T,Investment certificates,classified under,Islamic business / Commercial finance,Certificate issuance or investment enquiry
+IB12.O,Investment certificates,enquiry routed to,Alternative Business Review,Verify the entity mandate and precise structure with the designated specialist.

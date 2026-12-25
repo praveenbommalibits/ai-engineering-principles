@@ -1,0 +1,3908 @@
+@prefix atlas: <urn:atlas:rm:> .
+@prefix ns1: <urn:atlas:rm:rel/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<urn:atlas:rm> a owl:Ontology .
+
+<urn:atlas:rm:edge/A01.O> a rdf:Statement ;
+    rdfs:label "A01.O" ;
+    rdf:object atlas:Account%20Opening ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Current%20account ;
+    rdfs:comment "Is the request about opening an account or recognising payroll?" .
+
+<urn:atlas:rm:edge/A01.T> a rdf:Statement ;
+    rdfs:label "A01.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Current%20account ;
+    rdfs:comment "Day-to-day payments and incoming credits" .
+
+<urn:atlas:rm:edge/A02.O> a rdf:Statement ;
+    rdfs:label "A02.O" ;
+    rdf:object atlas:Account%20Opening ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Savings%20account ;
+    rdfs:comment "Who will own and operate the account?" .
+
+<urn:atlas:rm:edge/A02.T> a rdf:Statement ;
+    rdfs:label "A02.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Savings%20account ;
+    rdfs:comment "Flexible saving with access to funds" .
+
+<urn:atlas:rm:edge/A03.O> a rdf:Statement ;
+    rdfs:label "A03.O" ;
+    rdf:object atlas:Payroll%20Operations ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Salary%20account ;
+    rdfs:comment "Has the employer payroll credit actually been recognised?" .
+
+<urn:atlas:rm:edge/A03.T> a rdf:Statement ;
+    rdfs:label "A03.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Salary%20account ;
+    rdfs:comment "A current account used to receive pay" .
+
+<urn:atlas:rm:edge/A04.O> a rdf:Statement ;
+    rdfs:label "A04.O" ;
+    rdf:object atlas:Guardianship%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Minor%20savings ;
+    rdfs:comment "Has authority been verified for this specific holder and action?" .
+
+<urn:atlas:rm:edge/A04.T> a rdf:Statement ;
+    rdfs:label "A04.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Minor%20savings ;
+    rdfs:comment "A guardian-led enquiry for a young holder" .
+
+<urn:atlas:rm:edge/A05.O> a rdf:Statement ;
+    rdfs:label "A05.O" ;
+    rdf:object atlas:Account%20Opening ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Foreign%20currency%20account ;
+    rdfs:comment "Which currency and intended transaction type need review?" .
+
+<urn:atlas:rm:edge/A05.T> a rdf:Statement ;
+    rdfs:label "A05.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Foreign%20currency%20account ;
+    rdfs:comment "Hold balances in another currency" .
+
+<urn:atlas:rm:edge/A06.O> a rdf:Statement ;
+    rdfs:label "A06.O" ;
+    rdf:object atlas:Wealth%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Precious%20metal%20account ;
+    rdfs:comment "Clarify holding versus conversion. Refer for risk review." .
+
+<urn:atlas:rm:edge/A06.T> a rdf:Statement ;
+    rdfs:label "A06.T" ;
+    rdf:object atlas:Personal%20%2F%20Accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Precious%20metal%20account ;
+    rdfs:comment "Metal-denominated holdings enquiry" .
+
+<urn:atlas:rm:edge/B01.O> a rdf:Statement ;
+    rdfs:label "B01.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20operating%20account ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B01.T> a rdf:Statement ;
+    rdfs:label "B01.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20operating%20account ;
+    rdfs:comment "Core company banking" .
+
+<urn:atlas:rm:edge/B02.O> a rdf:Statement ;
+    rdfs:label "B02.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Enhanced%20business%20package ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B02.T> a rdf:Statement ;
+    rdfs:label "B02.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Enhanced%20business%20package ;
+    rdfs:comment "Higher-service company account" .
+
+<urn:atlas:rm:edge/B03.O> a rdf:Statement ;
+    rdfs:label "B03.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Digital%20business%20account ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B03.T> a rdf:Statement ;
+    rdfs:label "B03.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Digital%20business%20account ;
+    rdfs:comment "Digital onboarding for a business" .
+
+<urn:atlas:rm:edge/B04.O> a rdf:Statement ;
+    rdfs:label "B04.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20savings%20and%20deposits ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B04.T> a rdf:Statement ;
+    rdfs:label "B04.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20savings%20and%20deposits ;
+    rdfs:comment "Business surplus balances" .
+
+<urn:atlas:rm:edge/B05.O> a rdf:Statement ;
+    rdfs:label "B05.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20agency%20deposit ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B05.T> a rdf:Statement ;
+    rdfs:label "B05.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20agency%20deposit ;
+    rdfs:comment "Company agency investment deposit" .
+
+<urn:atlas:rm:edge/B06.O> a rdf:Statement ;
+    rdfs:label "B06.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20credit%20card ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B06.T> a rdf:Statement ;
+    rdfs:label "B06.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20credit%20card ;
+    rdfs:comment "Company expense facility" .
+
+<urn:atlas:rm:edge/B07.O> a rdf:Statement ;
+    rdfs:label "B07.O" ;
+    rdf:object atlas:Business%20Onboarding ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20debit%20card ;
+    rdfs:comment "Check entity type, signatory authority and transactional needs." .
+
+<urn:atlas:rm:edge/B07.T> a rdf:Statement ;
+    rdfs:label "B07.T" ;
+    rdf:object atlas:Business%20%2F%20Operating%20accounts ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20debit%20card ;
+    rdfs:comment "Spending from company funds" .
+
+<urn:atlas:rm:edge/B08.O> a rdf:Statement ;
+    rdfs:label "B08.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20instalment%20lending ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B08.T> a rdf:Statement ;
+    rdfs:label "B08.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20instalment%20lending ;
+    rdfs:comment "Scheduled business borrowing" .
+
+<urn:atlas:rm:edge/B09.O> a rdf:Statement ;
+    rdfs:label "B09.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Goods%20finance ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B09.T> a rdf:Statement ;
+    rdfs:label "B09.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Goods%20finance ;
+    rdfs:comment "Inventory procurement" .
+
+<urn:atlas:rm:edge/B10.O> a rdf:Statement ;
+    rdfs:label "B10.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Merchant%20receipts%20loan ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B10.T> a rdf:Statement ;
+    rdfs:label "B10.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Merchant%20receipts%20loan ;
+    rdfs:comment "Borrowing linked to merchant turnover" .
+
+<urn:atlas:rm:edge/B11.O> a rdf:Statement ;
+    rdfs:label "B11.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Fixed%20asset%20finance ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B11.T> a rdf:Statement ;
+    rdfs:label "B11.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Fixed%20asset%20finance ;
+    rdfs:comment "Equipment or fixed asset purchase" .
+
+<urn:atlas:rm:edge/B12.O> a rdf:Statement ;
+    rdfs:label "B12.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Fleet%20finance ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B12.T> a rdf:Statement ;
+    rdfs:label "B12.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Fleet%20finance ;
+    rdfs:comment "Multiple business vehicles" .
+
+<urn:atlas:rm:edge/B13.O> a rdf:Statement ;
+    rdfs:label "B13.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Commercial%20property%20finance ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B13.T> a rdf:Statement ;
+    rdfs:label "B13.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Commercial%20property%20finance ;
+    rdfs:comment "Operating premises enquiry" .
+
+<urn:atlas:rm:edge/B14.O> a rdf:Statement ;
+    rdfs:label "B14.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Working%20capital%20loan ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B14.T> a rdf:Statement ;
+    rdfs:label "B14.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Working%20capital%20loan ;
+    rdfs:comment "Operating cycle funding" .
+
+<urn:atlas:rm:edge/B15.O> a rdf:Statement ;
+    rdfs:label "B15.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Cheque%20discounting ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B15.T> a rdf:Statement ;
+    rdfs:label "B15.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Cheque%20discounting ;
+    rdfs:comment "Liquidity against eligible instruments" .
+
+<urn:atlas:rm:edge/B16.O> a rdf:Statement ;
+    rdfs:label "B16.O" ;
+    rdf:object atlas:Commercial%20Credit ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Business%20overdraft ;
+    rdfs:comment "Clarify the funding purpose, business structure and existing facilities." .
+
+<urn:atlas:rm:edge/B16.T> a rdf:Statement ;
+    rdfs:label "B16.T" ;
+    rdf:object atlas:Business%20%2F%20Commercial%20lending ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Business%20overdraft ;
+    rdfs:comment "Short-term account liquidity" .
+
+<urn:atlas:rm:edge/B17.O> a rdf:Statement ;
+    rdfs:label "B17.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Payables%20management ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B17.T> a rdf:Statement ;
+    rdfs:label "B17.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Payables%20management ;
+    rdfs:comment "Supplier payment processing" .
+
+<urn:atlas:rm:edge/B18.O> a rdf:Statement ;
+    rdfs:label "B18.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Receivables%20management ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B18.T> a rdf:Statement ;
+    rdfs:label "B18.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Receivables%20management ;
+    rdfs:comment "Collection and reconciliation" .
+
+<urn:atlas:rm:edge/B19.O> a rdf:Statement ;
+    rdfs:label "B19.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Liquidity%20management ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B19.T> a rdf:Statement ;
+    rdfs:label "B19.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Liquidity%20management ;
+    rdfs:comment "Company cash positioning" .
+
+<urn:atlas:rm:edge/B20.O> a rdf:Statement ;
+    rdfs:label "B20.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Public%20sector%20collections ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B20.T> a rdf:Statement ;
+    rdfs:label "B20.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Public%20sector%20collections ;
+    rdfs:comment "Government payment and collection services" .
+
+<urn:atlas:rm:edge/B21.O> a rdf:Statement ;
+    rdfs:label "B21.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Commercial%20escrow ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B21.T> a rdf:Statement ;
+    rdfs:label "B21.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Commercial%20escrow ;
+    rdfs:comment "Controlled commercial settlement" .
+
+<urn:atlas:rm:edge/B22.O> a rdf:Statement ;
+    rdfs:label "B22.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Insurance%20escrow ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B22.T> a rdf:Statement ;
+    rdfs:label "B22.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Insurance%20escrow ;
+    rdfs:comment "Segregated insurance-related settlement" .
+
+<urn:atlas:rm:edge/B23.O> a rdf:Statement ;
+    rdfs:label "B23.O" ;
+    rdf:object atlas:Payroll%20Operations ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Payroll%20file%20service ;
+    rdfs:comment "Separate employer file acceptance from an individual salary posting." .
+
+<urn:atlas:rm:edge/B23.T> a rdf:Statement ;
+    rdfs:label "B23.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Payroll%20file%20service ;
+    rdfs:comment "Employer batch salary payments" .
+
+<urn:atlas:rm:edge/B24.O> a rdf:Statement ;
+    rdfs:label "B24.O" ;
+    rdf:object atlas:Transaction%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Merchant%20acquiring ;
+    rdfs:comment "Clarify payment type, entity authority and the process stage." .
+
+<urn:atlas:rm:edge/B24.T> a rdf:Statement ;
+    rdfs:label "B24.T" ;
+    rdf:object atlas:Business%20%2F%20Cash%20management ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Merchant%20acquiring ;
+    rdfs:comment "Point of sale and electronic commerce acceptance" .
+
+<urn:atlas:rm:edge/B25.O> a rdf:Statement ;
+    rdfs:label "B25.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Trade%20guarantee ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B25.T> a rdf:Statement ;
+    rdfs:label "B25.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Trade%20guarantee ;
+    rdfs:comment "Guarantee issuance or servicing" .
+
+<urn:atlas:rm:edge/B26.O> a rdf:Statement ;
+    rdfs:label "B26.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Commodity%20finance ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B26.T> a rdf:Statement ;
+    rdfs:label "B26.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Commodity%20finance ;
+    rdfs:comment "Funding commodity transactions" .
+
+<urn:atlas:rm:edge/B27.O> a rdf:Statement ;
+    rdfs:label "B27.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Import%20services ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B27.T> a rdf:Statement ;
+    rdfs:label "B27.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Import%20services ;
+    rdfs:comment "Trade instruments for purchases" .
+
+<urn:atlas:rm:edge/B28.O> a rdf:Statement ;
+    rdfs:label "B28.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Export%20services ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B28.T> a rdf:Statement ;
+    rdfs:label "B28.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Export%20services ;
+    rdfs:comment "Export collections and instruments" .
+
+<urn:atlas:rm:edge/B29.O> a rdf:Statement ;
+    rdfs:label "B29.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Receivables%20finance ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B29.T> a rdf:Statement ;
+    rdfs:label "B29.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Receivables%20finance ;
+    rdfs:comment "Funding against invoices" .
+
+<urn:atlas:rm:edge/B30.O> a rdf:Statement ;
+    rdfs:label "B30.O" ;
+    rdf:object atlas:Trade%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Supply%20chain%20finance ;
+    rdfs:comment "Identify trade instrument and document stage. Make no undertaking." .
+
+<urn:atlas:rm:edge/B30.T> a rdf:Statement ;
+    rdfs:label "B30.T" ;
+    rdf:object atlas:Business%20%2F%20Trade%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Supply%20chain%20finance ;
+    rdfs:comment "Buyer and supplier funding programme" .
+
+<urn:atlas:rm:edge/B31.O> a rdf:Statement ;
+    rdfs:label "B31.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Foreign%20exchange ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B31.T> a rdf:Statement ;
+    rdfs:label "B31.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Foreign%20exchange ;
+    rdfs:comment "Corporate currency needs" .
+
+<urn:atlas:rm:edge/B32.O> a rdf:Statement ;
+    rdfs:label "B32.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Treasury%20deposits ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B32.T> a rdf:Statement ;
+    rdfs:label "B32.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Treasury%20deposits ;
+    rdfs:comment "Place surplus liquidity" .
+
+<urn:atlas:rm:edge/B33.O> a rdf:Statement ;
+    rdfs:label "B33.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Interest%20rate%20hedging ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B33.T> a rdf:Statement ;
+    rdfs:label "B33.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Interest%20rate%20hedging ;
+    rdfs:comment "Interest exposure review" .
+
+<urn:atlas:rm:edge/B34.O> a rdf:Statement ;
+    rdfs:label "B34.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Commodity%20hedging ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B34.T> a rdf:Statement ;
+    rdfs:label "B34.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Commodity%20hedging ;
+    rdfs:comment "Commodity exposure review" .
+
+<urn:atlas:rm:edge/B35.O> a rdf:Statement ;
+    rdfs:label "B35.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Fixed%20income%20services ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B35.T> a rdf:Statement ;
+    rdfs:label "B35.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Fixed%20income%20services ;
+    rdfs:comment "Bond and certificate access" .
+
+<urn:atlas:rm:edge/B36.O> a rdf:Statement ;
+    rdfs:label "B36.O" ;
+    rdf:object atlas:Treasury%20Desk ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Treasury%20investments ;
+    rdfs:comment "Refer for specialist scope and risk review. No pricing or transaction advice." .
+
+<urn:atlas:rm:edge/B36.T> a rdf:Statement ;
+    rdfs:label "B36.T" ;
+    rdf:object atlas:Business%20%2F%20Treasury ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Treasury%20investments ;
+    rdfs:comment "Investment service enquiry" .
+
+<urn:atlas:rm:edge/C01.O> a rdf:Statement ;
+    rdfs:label "C01.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Cashback%20credit%20card ;
+    rdfs:comment "Is this a new application, an ongoing reward or a joining incentive?" .
+
+<urn:atlas:rm:edge/C01.T> a rdf:Statement ;
+    rdfs:label "C01.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Cashback%20credit%20card ;
+    rdfs:comment "Everyday spend with category-based rewards" .
+
+<urn:atlas:rm:edge/C02.O> a rdf:Statement ;
+    rdfs:label "C02.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Travel%20credit%20card ;
+    rdfs:comment "Check the relevant trip, benefit conditions and access requirements." .
+
+<urn:atlas:rm:edge/C02.T> a rdf:Statement ;
+    rdfs:label "C02.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Travel%20credit%20card ;
+    rdfs:comment "Travel privileges and premium services" .
+
+<urn:atlas:rm:edge/C03.O> a rdf:Statement ;
+    rdfs:label "C03.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Flexible%20rewards%20credit%20card ;
+    rdfs:comment "Which benefit and selection period are relevant?" .
+
+<urn:atlas:rm:edge/C03.T> a rdf:Statement ;
+    rdfs:label "C03.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Flexible%20rewards%20credit%20card ;
+    rdfs:comment "A choice of reward categories" .
+
+<urn:atlas:rm:edge/C04.O> a rdf:Statement ;
+    rdfs:label "C04.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Partner%20points%20credit%20card ;
+    rdfs:comment "Verify correct loyalty linkage and posting period." .
+
+<urn:atlas:rm:edge/C04.T> a rdf:Statement ;
+    rdfs:label "C04.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Partner%20points%20credit%20card ;
+    rdfs:comment "Earn points in a partner loyalty programme" .
+
+<urn:atlas:rm:edge/C05.O> a rdf:Statement ;
+    rdfs:label "C05.O" ;
+    rdf:object atlas:Card%20Servicing ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Debit%20card ;
+    rdfs:comment "Is the issue activation, access, a purchase or a withdrawal?" .
+
+<urn:atlas:rm:edge/C05.T> a rdf:Statement ;
+    rdfs:label "C05.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Debit%20card ;
+    rdfs:comment "Spend from a linked account or withdraw cash" .
+
+<urn:atlas:rm:edge/C06.O> a rdf:Statement ;
+    rdfs:label "C06.O" ;
+    rdf:object atlas:Card%20Servicing ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Priority%20debit%20card ;
+    rdfs:comment "Confirm account, tier and card status." .
+
+<urn:atlas:rm:edge/C06.T> a rdf:Statement ;
+    rdfs:label "C06.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Priority%20debit%20card ;
+    rdfs:comment "Tier-linked debit services" .
+
+<urn:atlas:rm:edge/C07.O> a rdf:Statement ;
+    rdfs:label "C07.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Additional%20card ;
+    rdfs:comment "Verify holder authority and product scope." .
+
+<urn:atlas:rm:edge/C07.T> a rdf:Statement ;
+    rdfs:label "C07.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Additional%20card ;
+    rdfs:comment "Another holder on an existing facility" .
+
+<urn:atlas:rm:edge/C08.O> a rdf:Statement ;
+    rdfs:label "C08.O" ;
+    rdf:object atlas:Card%20Servicing ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Card%20instalment%20plan ;
+    rdfs:comment "Is the original purchase posted and what terms were offered?" .
+
+<urn:atlas:rm:edge/C08.T> a rdf:Statement ;
+    rdfs:label "C08.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Card%20instalment%20plan ;
+    rdfs:comment "Convert a qualifying purchase to instalments" .
+
+<urn:atlas:rm:edge/C09.O> a rdf:Statement ;
+    rdfs:label "C09.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Card%20balance%20transfer ;
+    rdfs:comment "Distinguish the facility enquiry from a payment transfer." .
+
+<urn:atlas:rm:edge/C09.T> a rdf:Statement ;
+    rdfs:label "C09.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Card%20balance%20transfer ;
+    rdfs:comment "Review transfer of an existing card balance" .
+
+<urn:atlas:rm:edge/C10.O> a rdf:Statement ;
+    rdfs:label "C10.O" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Card%20cash%20facility ;
+    rdfs:comment "Check the specific facility and disclosures before quoting costs." .
+
+<urn:atlas:rm:edge/C10.T> a rdf:Statement ;
+    rdfs:label "C10.T" ;
+    rdf:object atlas:Personal%20%2F%20Cards ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Card%20cash%20facility ;
+    rdfs:comment "A card-linked funding enquiry" .
+
+<urn:atlas:rm:edge/C20> a rdf:Statement ;
+    rdfs:label "C20" ;
+    rdf:object atlas:Purchase%20cashback ;
+    rdf:predicate ns1:may%20earn ;
+    rdf:subject atlas:Cashback%20credit%20card ;
+    rdfs:comment "This concerns ongoing purchase rewards only." .
+
+<urn:atlas:rm:edge/C21> a rdf:Statement ;
+    rdfs:label "C21" ;
+    rdf:object atlas:Posted%20purchase ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Purchase%20cashback ;
+    rdfs:comment "Pending authorisation cannot count in this demo." .
+
+<urn:atlas:rm:edge/C22> a rdf:Statement ;
+    rdfs:label "C22" ;
+    rdf:object atlas:Qualifying%20category ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Purchase%20cashback ;
+    rdfs:comment "Verify classification under the exercise rule. Merchant name alone is insufficient." .
+
+<urn:atlas:rm:edge/C23> a rdf:Statement ;
+    rdfs:label "C23" ;
+    rdf:object atlas:Rewards%20Operations ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Purchase%20cashback ;
+    rdfs:comment "A supported purchase check never promises cashback. Do not assume ETB excludes ordinary rewards." .
+
+<urn:atlas:rm:edge/C24> a rdf:Statement ;
+    rdfs:label "C24" ;
+    rdf:object atlas:Card%20application%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Cashback%20credit%20card ;
+    rdfs:comment "A new application is separate from a reward dispute." .
+
+<urn:atlas:rm:edge/C25> a rdf:Statement ;
+    rdfs:label "C25" ;
+    rdf:object atlas:Card%20Products ;
+    rdf:predicate ns1:assessed%20by ;
+    rdf:subject atlas:Card%20application%20review ;
+    rdfs:comment "No credit decision or guaranteed issuance." .
+
+<urn:atlas:rm:edge/C26> a rdf:Statement ;
+    rdfs:label "C26" ;
+    rdf:object atlas:Card%20activation ;
+    rdf:predicate ns1:may%20require ;
+    rdf:subject atlas:Cashback%20credit%20card ;
+    rdfs:comment "Use only for activation issues." .
+
+<urn:atlas:rm:edge/C27> a rdf:Statement ;
+    rdfs:label "C27" ;
+    rdf:object atlas:Card%20activation ;
+    rdf:predicate ns1:may%20require ;
+    rdf:subject atlas:Debit%20card ;
+    rdfs:comment "Activation and a failed purchase are distinct." .
+
+<urn:atlas:rm:edge/C28> a rdf:Statement ;
+    rdfs:label "C28" ;
+    rdf:object atlas:Withdrawal%20attempt ;
+    rdf:predicate ns1:may%20be%20used%20for ;
+    rdf:subject atlas:Debit%20card ;
+    rdfs:comment "Do not infer successful dispensing." .
+
+<urn:atlas:rm:edge/C29> a rdf:Statement ;
+    rdfs:label "C29" ;
+    rdf:object atlas:Travel%20privileges ;
+    rdf:predicate ns1:focuses%20on ;
+    rdf:subject atlas:Travel%20credit%20card ;
+    rdfs:comment "No assurance of lounge entry, discounts or coverage." .
+
+<urn:atlas:rm:edge/C30> a rdf:Statement ;
+    rdfs:label "C30" ;
+    rdf:object atlas:Partner%20points ;
+    rdf:predicate ns1:focuses%20on ;
+    rdf:subject atlas:Partner%20points%20credit%20card ;
+    rdfs:comment "A points claim is distinct from cashback." .
+
+<urn:atlas:rm:edge/C31> a rdf:Statement ;
+    rdfs:label "C31" ;
+    rdf:object atlas:Selected%20categories ;
+    rdf:predicate ns1:focuses%20on ;
+    rdf:subject atlas:Flexible%20rewards%20credit%20card ;
+    rdfs:comment "Verify selection cycle." .
+
+<urn:atlas:rm:edge/C32> a rdf:Statement ;
+    rdfs:label "C32" ;
+    rdf:object atlas:Card%20application%20review ;
+    rdf:predicate ns1:may%20involve ;
+    rdf:subject atlas:New%20product%20request ;
+    rdfs:comment "A welcome offer cannot decide a credit application." .
+
+<urn:atlas:rm:edge/C33> a rdf:Statement ;
+    rdfs:label "C33" ;
+    rdf:object atlas:Card%20Servicing ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Posted%20purchase ;
+    rdfs:comment "Confirm status before any reward calculation." .
+
+<urn:atlas:rm:edge/C34> a rdf:Statement ;
+    rdfs:label "C34" ;
+    rdf:object atlas:Rewards%20Operations ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Qualifying%20category ;
+    rdfs:comment "Do not infer category from merchant name." .
+
+<urn:atlas:rm:edge/C35> a rdf:Statement ;
+    rdfs:label "C35" ;
+    rdf:object atlas:Campaign%20Review ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Card%20joining%20incentive ;
+    rdfs:comment "Obtain the exact card campaign and approved terms. No card sign-up rule is provided. Never substitute the salary joining rule." .
+
+<urn:atlas:rm:edge/D01> a rdf:Statement ;
+    rdfs:label "D01" ;
+    rdf:object atlas:Digital%20Access ;
+    rdf:predicate ns1:coordinated%20by ;
+    rdf:subject atlas:New%20device%20registration ;
+    rdfs:comment "Owns the device journey when device setup is blocked." .
+
+<urn:atlas:rm:edge/D02> a rdf:Statement ;
+    rdfs:label "D02" ;
+    rdf:object atlas:Device%20confirmation ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:New%20device%20registration ;
+    rdfs:comment "The app can still be pending after a check completes." .
+
+<urn:atlas:rm:edge/D03> a rdf:Statement ;
+    rdfs:label "D03" ;
+    rdf:object atlas:Mobile%20Proof ;
+    rdf:predicate ns1:uses ;
+    rdf:subject atlas:Device%20confirmation ;
+    rdfs:comment "Phone verification service, also called S01." .
+
+<urn:atlas:rm:edge/D04> a rdf:Statement ;
+    rdfs:label "D04" ;
+    rdf:object atlas:Payee%20confirmation ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Add%20a%20payee ;
+    rdfs:comment "Before a transfer to a new beneficiary in this fictional flow." .
+
+<urn:atlas:rm:edge/D05> a rdf:Statement ;
+    rdfs:label "D05" ;
+    rdf:object atlas:Mobile%20Proof ;
+    rdf:predicate ns1:uses ;
+    rdf:subject atlas:Payee%20confirmation ;
+    rdfs:comment "Same service as device confirmation, different operation." .
+
+<urn:atlas:rm:edge/D06> a rdf:Statement ;
+    rdfs:label "D06" ;
+    rdf:object atlas:Identity%20Platform ;
+    rdf:predicate ns1:owned%20by ;
+    rdf:subject atlas:Mobile%20Proof ;
+    rdfs:comment "Compares verification outcome and return to the calling journey. A successful check alone says nothing about app completion." .
+
+<urn:atlas:rm:edge/D07> a rdf:Statement ;
+    rdfs:label "D07" ;
+    rdf:object atlas:Payments%20Experience ;
+    rdf:predicate ns1:coordinated%20by ;
+    rdf:subject atlas:Add%20a%20payee ;
+    rdfs:comment "Primary when device setup is complete and payee setup is the first blocked step." .
+
+<urn:atlas:rm:edge/D08> a rdf:Statement ;
+    rdfs:label "D08" ;
+    rdf:object atlas:Payment%20Operations ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Submitted%20transfer ;
+    rdfs:comment "Only relevant with evidence of submission or an unresolved submission status after a send attempt. A wish to pay rent is not a transfer." .
+
+<urn:atlas:rm:edge/D09> a rdf:Statement ;
+    rdfs:label "D09" ;
+    rdf:object atlas:Mobile%20Proof ;
+    rdf:predicate ns1:uses ;
+    rdf:subject atlas:Card%20activation ;
+    rdfs:comment "A separate comparison if requested. Not evidence of a card issue." .
+
+<urn:atlas:rm:edge/D10> a rdf:Statement ;
+    rdfs:label "D10" ;
+    rdf:object atlas:Card%20Servicing ;
+    rdf:predicate ns1:owned%20by ;
+    rdf:subject atlas:Card%20activation ;
+    rdfs:comment "Involve only for a reported card symptom or explicit comparison." .
+
+<urn:atlas:rm:edge/DP01.O> a rdf:Statement ;
+    rdfs:label "DP01.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Sustainable%20savings ;
+    rdfs:comment "Verify current product mandate before any sustainability claim." .
+
+<urn:atlas:rm:edge/DP01.T> a rdf:Statement ;
+    rdfs:label "DP01.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Sustainable%20savings ;
+    rdfs:comment "Sustainability-linked savings enquiry" .
+
+<urn:atlas:rm:edge/DP02.O> a rdf:Statement ;
+    rdfs:label "DP02.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Fixed%20term%20deposit ;
+    rdfs:comment "Check term, access before maturity and treatment on early exit." .
+
+<urn:atlas:rm:edge/DP02.T> a rdf:Statement ;
+    rdfs:label "DP02.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Fixed%20term%20deposit ;
+    rdfs:comment "Place a balance for a defined term" .
+
+<urn:atlas:rm:edge/DP03.O> a rdf:Statement ;
+    rdfs:label "DP03.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Stepped%20deposit ;
+    rdfs:comment "Check term, access before maturity and treatment on early exit." .
+
+<urn:atlas:rm:edge/DP03.T> a rdf:Statement ;
+    rdfs:label "DP03.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Stepped%20deposit ;
+    rdfs:comment "Review a return structure with stages" .
+
+<urn:atlas:rm:edge/DP04.O> a rdf:Statement ;
+    rdfs:label "DP04.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Priority%20stepped%20deposit ;
+    rdfs:comment "Verify tier and term independently." .
+
+<urn:atlas:rm:edge/DP04.T> a rdf:Statement ;
+    rdfs:label "DP04.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Priority%20stepped%20deposit ;
+    rdfs:comment "A staged deposit associated with a service tier" .
+
+<urn:atlas:rm:edge/DP05.O> a rdf:Statement ;
+    rdfs:label "DP05.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Recurring%20deposit ;
+    rdfs:comment "Check deposit schedule and missed instalment treatment." .
+
+<urn:atlas:rm:edge/DP05.T> a rdf:Statement ;
+    rdfs:label "DP05.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Recurring%20deposit ;
+    rdfs:comment "Regular instalments toward a savings goal" .
+
+<urn:atlas:rm:edge/DP06.O> a rdf:Statement ;
+    rdfs:label "DP06.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Bonus%20term%20deposit ;
+    rdfs:comment "Verify which conditions apply before quoting a bonus." .
+
+<urn:atlas:rm:edge/DP06.T> a rdf:Statement ;
+    rdfs:label "DP06.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Bonus%20term%20deposit ;
+    rdfs:comment "Saving with a conditional bonus" .
+
+<urn:atlas:rm:edge/DP07.O> a rdf:Statement ;
+    rdfs:label "DP07.O" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Divisible%20term%20deposit ;
+    rdfs:comment "Check unit and early-withdrawal rules." .
+
+<urn:atlas:rm:edge/DP07.T> a rdf:Statement ;
+    rdfs:label "DP07.T" ;
+    rdf:object atlas:Personal%20%2F%20Deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Divisible%20term%20deposit ;
+    rdfs:comment "Access individual deposit units" .
+
+<urn:atlas:rm:edge/F01> a rdf:Statement ;
+    rdfs:label "F01" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Accounts ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F02> a rdf:Statement ;
+    rdfs:label "F02" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Deposits ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F03> a rdf:Statement ;
+    rdfs:label "F03" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Cards ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F04> a rdf:Statement ;
+    rdfs:label "F04" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Borrowing ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F05> a rdf:Statement ;
+    rdfs:label "F05" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Transfers ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F06> a rdf:Statement ;
+    rdfs:label "F06" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Investments ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F07> a rdf:Statement ;
+    rdfs:label "F07" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Protection ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F08> a rdf:Statement ;
+    rdfs:label "F08" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Service%20tiers ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F09> a rdf:Statement ;
+    rdfs:label "F09" ;
+    rdf:object atlas:Personal ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Personal%20%2F%20Service%20channels ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F10> a rdf:Statement ;
+    rdfs:label "F10" ;
+    rdf:object atlas:Islamic%20retail ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F11> a rdf:Statement ;
+    rdfs:label "F11" ;
+    rdf:object atlas:Islamic%20retail ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F12> a rdf:Statement ;
+    rdfs:label "F12" ;
+    rdf:object atlas:Business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Business%20%2F%20Operating%20accounts ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F13> a rdf:Statement ;
+    rdfs:label "F13" ;
+    rdf:object atlas:Business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Business%20%2F%20Commercial%20lending ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F14> a rdf:Statement ;
+    rdfs:label "F14" ;
+    rdf:object atlas:Business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Business%20%2F%20Cash%20management ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F15> a rdf:Statement ;
+    rdfs:label "F15" ;
+    rdf:object atlas:Business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Business%20%2F%20Trade%20services ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F16> a rdf:Statement ;
+    rdfs:label "F16" ;
+    rdf:object atlas:Business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Business%20%2F%20Treasury ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F17> a rdf:Statement ;
+    rdfs:label "F17" ;
+    rdf:object atlas:Corporate ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Corporate%20%2F%20Institutional%20services ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/F18> a rdf:Statement ;
+    rdfs:label "F18" ;
+    rdf:object atlas:Islamic%20business ;
+    rdf:predicate ns1:serves ;
+    rdf:subject atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdfs:comment "Catalogue segment only. No eligibility inference." .
+
+<urn:atlas:rm:edge/H01> a rdf:Statement ;
+    rdfs:label "H01" ;
+    rdf:object atlas:Guardian%20authority ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Minor%20savings ;
+    rdfs:comment "Confirm authority for this holder and action, regardless of who is already a customer. No legal age is assumed." .
+
+<urn:atlas:rm:edge/H02> a rdf:Statement ;
+    rdfs:label "H02" ;
+    rdf:object atlas:Guardianship%20Review ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Guardian%20authority ;
+    rdfs:comment "Relationship to the applicant alone does not verify authority." .
+
+<urn:atlas:rm:edge/H03> a rdf:Statement ;
+    rdfs:label "H03" ;
+    rdf:object atlas:Adult%20holder%20review ;
+    rdf:predicate ns1:may%20follow ;
+    rdf:subject atlas:Savings%20account ;
+    rdfs:comment "Use for a confirmed adult acting for self. Adult status alone does not establish eligibility." .
+
+<urn:atlas:rm:edge/H04> a rdf:Statement ;
+    rdfs:label "H04" ;
+    rdf:object atlas:Account%20Opening ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Adult%20holder%20review ;
+    rdfs:comment "Verify holder and mandate using approved channels." .
+
+<urn:atlas:rm:edge/H05> a rdf:Statement ;
+    rdfs:label "H05" ;
+    rdf:object atlas:Mandate%20review ;
+    rdf:predicate ns1:may%20transition%20through ;
+    rdf:subject atlas:Minor%20savings ;
+    rdfs:comment "Reaching a threshold never automatically changes control." .
+
+<urn:atlas:rm:edge/H06> a rdf:Statement ;
+    rdfs:label "H06" ;
+    rdf:object atlas:Guardianship%20Review ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Mandate%20review ;
+    rdfs:comment "Require a fresh authority check for transition." .
+
+<urn:atlas:rm:edge/H07> a rdf:Statement ;
+    rdfs:label "H07" ;
+    rdf:object atlas:Everyday%20payments ;
+    rdf:predicate ns1:supports ;
+    rdf:subject atlas:Current%20account ;
+    rdfs:comment "Payment operation and account opening are separate." .
+
+<urn:atlas:rm:edge/H08> a rdf:Statement ;
+    rdfs:label "H08" ;
+    rdf:object atlas:Flexible%20saving ;
+    rdf:predicate ns1:supports ;
+    rdf:subject atlas:Savings%20account ;
+    rdfs:comment "Verify access conditions before quoting them." .
+
+<urn:atlas:rm:edge/H09> a rdf:Statement ;
+    rdfs:label "H09" ;
+    rdf:object atlas:Maturity%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Fixed%20term%20deposit ;
+    rdfs:comment "Check term and early access with Deposit Services." .
+
+<urn:atlas:rm:edge/H10> a rdf:Statement ;
+    rdfs:label "H10" ;
+    rdf:object atlas:Deposit%20Services ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Maturity%20review ;
+    rdfs:comment "Never promise immediate access." .
+
+<urn:atlas:rm:edge/I01.O> a rdf:Statement ;
+    rdfs:label "I01.O" ;
+    rdf:object atlas:Wealth%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Digital%20investment%20portfolio ;
+    rdfs:comment "Refer for suitability and risk review. Do not recommend an investment." .
+
+<urn:atlas:rm:edge/I01.T> a rdf:Statement ;
+    rdfs:label "I01.T" ;
+    rdf:object atlas:Personal%20%2F%20Investments ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Digital%20investment%20portfolio ;
+    rdfs:comment "Managed portfolio enquiry" .
+
+<urn:atlas:rm:edge/I02.O> a rdf:Statement ;
+    rdfs:label "I02.O" ;
+    rdf:object atlas:Wealth%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Securities%20dealing ;
+    rdfs:comment "Refer for suitability and risk review. Do not recommend an investment." .
+
+<urn:atlas:rm:edge/I02.T> a rdf:Statement ;
+    rdfs:label "I02.T" ;
+    rdf:object atlas:Personal%20%2F%20Investments ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Securities%20dealing ;
+    rdfs:comment "Trading service enquiry" .
+
+<urn:atlas:rm:edge/I03.O> a rdf:Statement ;
+    rdfs:label "I03.O" ;
+    rdf:object atlas:Wealth%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Investment%20funds ;
+    rdfs:comment "Refer for suitability and risk review. Do not recommend an investment." .
+
+<urn:atlas:rm:edge/I03.T> a rdf:Statement ;
+    rdfs:label "I03.T" ;
+    rdf:object atlas:Personal%20%2F%20Investments ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Investment%20funds ;
+    rdfs:comment "Pooled investment enquiry" .
+
+<urn:atlas:rm:edge/I04.O> a rdf:Statement ;
+    rdfs:label "I04.O" ;
+    rdf:object atlas:Wealth%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Bonds%20and%20certificates ;
+    rdfs:comment "Refer for suitability and risk review. Do not recommend an investment." .
+
+<urn:atlas:rm:edge/I04.T> a rdf:Statement ;
+    rdfs:label "I04.T" ;
+    rdf:object atlas:Personal%20%2F%20Investments ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Bonds%20and%20certificates ;
+    rdfs:comment "Fixed income or certificate enquiry" .
+
+<urn:atlas:rm:edge/IA01.O> a rdf:Statement ;
+    rdfs:label "IA01.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20current%20account ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA01.T> a rdf:Statement ;
+    rdfs:label "IA01.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20current%20account ;
+    rdfs:comment "Day-to-day account enquiry" .
+
+<urn:atlas:rm:edge/IA02.O> a rdf:Statement ;
+    rdfs:label "IA02.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20currency%20account ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA02.T> a rdf:Statement ;
+    rdfs:label "IA02.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20currency%20account ;
+    rdfs:comment "Foreign currency holding" .
+
+<urn:atlas:rm:edge/IA03.O> a rdf:Statement ;
+    rdfs:label "IA03.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20savings%20account ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA03.T> a rdf:Statement ;
+    rdfs:label "IA03.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20savings%20account ;
+    rdfs:comment "Flexible saving" .
+
+<urn:atlas:rm:edge/IA04.O> a rdf:Statement ;
+    rdfs:label "IA04.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20sustainable%20savings ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA04.T> a rdf:Statement ;
+    rdfs:label "IA04.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20sustainable%20savings ;
+    rdfs:comment "Sustainability-oriented enquiry" .
+
+<urn:atlas:rm:edge/IA05.O> a rdf:Statement ;
+    rdfs:label "IA05.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Profit%20sharing%20deposit ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA05.T> a rdf:Statement ;
+    rdfs:label "IA05.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Profit%20sharing%20deposit ;
+    rdfs:comment "A deposit with a profit-sharing structure" .
+
+<urn:atlas:rm:edge/IA06.O> a rdf:Statement ;
+    rdfs:label "IA06.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Agency%20investment%20deposit ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA06.T> a rdf:Statement ;
+    rdfs:label "IA06.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Agency%20investment%20deposit ;
+    rdfs:comment "A deposit with an agency structure" .
+
+<urn:atlas:rm:edge/IA07.O> a rdf:Statement ;
+    rdfs:label "IA07.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20recurring%20deposit ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA07.T> a rdf:Statement ;
+    rdfs:label "IA07.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20recurring%20deposit ;
+    rdfs:comment "Scheduled saving" .
+
+<urn:atlas:rm:edge/IA08.O> a rdf:Statement ;
+    rdfs:label "IA08.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20bonus%20deposit ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA08.T> a rdf:Statement ;
+    rdfs:label "IA08.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20bonus%20deposit ;
+    rdfs:comment "Conditional deposit benefit" .
+
+<urn:atlas:rm:edge/IA09.O> a rdf:Statement ;
+    rdfs:label "IA09.O" ;
+    rdf:object atlas:Alternative%20Account%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20stepped%20deposit ;
+    rdfs:comment "Confirm the selected structure and its own terms. Never transfer conventional terms." .
+
+<urn:atlas:rm:edge/IA09.T> a rdf:Statement ;
+    rdfs:label "IA09.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20stepped%20deposit ;
+    rdfs:comment "Staged deposit structure" .
+
+<urn:atlas:rm:edge/IB01.O> a rdf:Statement ;
+    rdfs:label "IB01.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20operating%20account ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB01.T> a rdf:Statement ;
+    rdfs:label "IB01.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20operating%20account ;
+    rdfs:comment "Company operating balances" .
+
+<urn:atlas:rm:edge/IB02.O> a rdf:Statement ;
+    rdfs:label "IB02.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20business%20deposit ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB02.T> a rdf:Statement ;
+    rdfs:label "IB02.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20business%20deposit ;
+    rdfs:comment "Company savings and investment deposits" .
+
+<urn:atlas:rm:edge/IB03.O> a rdf:Statement ;
+    rdfs:label "IB03.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20instalment%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB03.T> a rdf:Statement ;
+    rdfs:label "IB03.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20instalment%20finance ;
+    rdfs:comment "Business instalment funding" .
+
+<urn:atlas:rm:edge/IB04.O> a rdf:Statement ;
+    rdfs:label "IB04.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20merchant%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB04.T> a rdf:Statement ;
+    rdfs:label "IB04.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20merchant%20finance ;
+    rdfs:comment "Funding against merchant receipts" .
+
+<urn:atlas:rm:edge/IB05.O> a rdf:Statement ;
+    rdfs:label "IB05.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20project%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB05.T> a rdf:Statement ;
+    rdfs:label "IB05.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20project%20finance ;
+    rdfs:comment "Project facility enquiry" .
+
+<urn:atlas:rm:edge/IB06.O> a rdf:Statement ;
+    rdfs:label "IB06.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20real%20estate%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB06.T> a rdf:Statement ;
+    rdfs:label "IB06.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20real%20estate%20finance ;
+    rdfs:comment "Property facility enquiry" .
+
+<urn:atlas:rm:edge/IB07.O> a rdf:Statement ;
+    rdfs:label "IB07.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20acquisition%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB07.T> a rdf:Statement ;
+    rdfs:label "IB07.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20acquisition%20finance ;
+    rdfs:comment "Purchase of a business" .
+
+<urn:atlas:rm:edge/IB08.O> a rdf:Statement ;
+    rdfs:label "IB08.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Asset%20backed%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB08.T> a rdf:Statement ;
+    rdfs:label "IB08.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Asset%20backed%20finance ;
+    rdfs:comment "Asset-secured borrowing enquiry" .
+
+<urn:atlas:rm:edge/IB09.O> a rdf:Statement ;
+    rdfs:label "IB09.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Cost%20plus%20goods%20finance ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB09.T> a rdf:Statement ;
+    rdfs:label "IB09.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Cost%20plus%20goods%20finance ;
+    rdfs:comment "Financing a goods purchase" .
+
+<urn:atlas:rm:edge/IB10.O> a rdf:Statement ;
+    rdfs:label "IB10.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20working%20capital ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB10.T> a rdf:Statement ;
+    rdfs:label "IB10.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20working%20capital ;
+    rdfs:comment "Operating cycle finance" .
+
+<urn:atlas:rm:edge/IB11.O> a rdf:Statement ;
+    rdfs:label "IB11.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Profit%20rate%20management ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB11.T> a rdf:Statement ;
+    rdfs:label "IB11.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Profit%20rate%20management ;
+    rdfs:comment "Profit rate exposure review" .
+
+<urn:atlas:rm:edge/IB12.O> a rdf:Statement ;
+    rdfs:label "IB12.O" ;
+    rdf:object atlas:Alternative%20Business%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Investment%20certificates ;
+    rdfs:comment "Verify the entity mandate and precise structure with the designated specialist." .
+
+<urn:atlas:rm:edge/IB12.T> a rdf:Statement ;
+    rdfs:label "IB12.T" ;
+    rdf:object atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Investment%20certificates ;
+    rdfs:comment "Certificate issuance or investment enquiry" .
+
+<urn:atlas:rm:edge/IC01.O> a rdf:Statement ;
+    rdfs:label "IC01.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20cashback%20card ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IC01.T> a rdf:Statement ;
+    rdfs:label "IC01.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20cashback%20card ;
+    rdfs:comment "Category rewards enquiry under a distinct card structure" .
+
+<urn:atlas:rm:edge/IC02.O> a rdf:Statement ;
+    rdfs:label "IC02.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Alternative%20debit%20card ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IC02.T> a rdf:Statement ;
+    rdfs:label "IC02.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Alternative%20debit%20card ;
+    rdfs:comment "Linked account spending" .
+
+<urn:atlas:rm:edge/IL01.O> a rdf:Statement ;
+    rdfs:label "IL01.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Personal%20finance ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IL01.T> a rdf:Statement ;
+    rdfs:label "IL01.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Personal%20finance ;
+    rdfs:comment "Personal funding enquiry" .
+
+<urn:atlas:rm:edge/IL02.O> a rdf:Statement ;
+    rdfs:label "IL02.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Asset%20purchase%20finance ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IL02.T> a rdf:Statement ;
+    rdfs:label "IL02.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Asset%20purchase%20finance ;
+    rdfs:comment "Vehicle purchase enquiry" .
+
+<urn:atlas:rm:edge/IL03.O> a rdf:Statement ;
+    rdfs:label "IL03.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Deposit%20secured%20finance ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IL03.T> a rdf:Statement ;
+    rdfs:label "IL03.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Deposit%20secured%20finance ;
+    rdfs:comment "Funding against an eligible deposit" .
+
+<urn:atlas:rm:edge/IL04.O> a rdf:Statement ;
+    rdfs:label "IL04.O" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Home%20finance ;
+    rdfs:comment "Identify the specific contractual structure and route to its own reviewer." .
+
+<urn:atlas:rm:edge/IL04.T> a rdf:Statement ;
+    rdfs:label "IL04.T" ;
+    rdf:object atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Home%20finance ;
+    rdfs:comment "Property finance enquiry" .
+
+<urn:atlas:rm:edge/K01.O> a rdf:Statement ;
+    rdfs:label "K01.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Syndicated%20lending ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K01.T> a rdf:Statement ;
+    rdfs:label "K01.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Syndicated%20lending ;
+    rdfs:comment "Multi-lender facility" .
+
+<urn:atlas:rm:edge/K02.O> a rdf:Statement ;
+    rdfs:label "K02.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Debt%20capital%20markets ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K02.T> a rdf:Statement ;
+    rdfs:label "K02.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Debt%20capital%20markets ;
+    rdfs:comment "Debt issuance services" .
+
+<urn:atlas:rm:edge/K03.O> a rdf:Statement ;
+    rdfs:label "K03.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Institutional%20coverage ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K03.T> a rdf:Statement ;
+    rdfs:label "K03.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Institutional%20coverage ;
+    rdfs:comment "Financial institution services" .
+
+<urn:atlas:rm:edge/K04.O> a rdf:Statement ;
+    rdfs:label "K04.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Corporate%20purchase%20card ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K04.T> a rdf:Statement ;
+    rdfs:label "K04.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Corporate%20purchase%20card ;
+    rdfs:comment "Procurement expense controls" .
+
+<urn:atlas:rm:edge/K05.O> a rdf:Statement ;
+    rdfs:label "K05.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Electronic%20banking%20channels ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K05.T> a rdf:Statement ;
+    rdfs:label "K05.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Electronic%20banking%20channels ;
+    rdfs:comment "Corporate access and reporting" .
+
+<urn:atlas:rm:edge/K06.O> a rdf:Statement ;
+    rdfs:label "K06.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Institutional%20equities ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K06.T> a rdf:Statement ;
+    rdfs:label "K06.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Institutional%20equities ;
+    rdfs:comment "Institutional investment services" .
+
+<urn:atlas:rm:edge/K07.O> a rdf:Statement ;
+    rdfs:label "K07.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Corporate%20advisory ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K07.T> a rdf:Statement ;
+    rdfs:label "K07.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Corporate%20advisory ;
+    rdfs:comment "Funding strategy enquiry" .
+
+<urn:atlas:rm:edge/K08.O> a rdf:Statement ;
+    rdfs:label "K08.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Project%20finance ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K08.T> a rdf:Statement ;
+    rdfs:label "K08.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Project%20finance ;
+    rdfs:comment "Project-based facilities" .
+
+<urn:atlas:rm:edge/K09.O> a rdf:Statement ;
+    rdfs:label "K09.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Acquisition%20finance ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K09.T> a rdf:Statement ;
+    rdfs:label "K09.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Acquisition%20finance ;
+    rdfs:comment "Acquisition funding" .
+
+<urn:atlas:rm:edge/K10.O> a rdf:Statement ;
+    rdfs:label "K10.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Real%20estate%20development%20escrow ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K10.T> a rdf:Statement ;
+    rdfs:label "K10.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Real%20estate%20development%20escrow ;
+    rdfs:comment "Controlled development receipts" .
+
+<urn:atlas:rm:edge/K11.O> a rdf:Statement ;
+    rdfs:label "K11.O" ;
+    rdf:object atlas:Institutional%20Coverage ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Association%20escrow ;
+    rdfs:comment "Identify institutional mandate and authorised contact. Refer to a specialist." .
+
+<urn:atlas:rm:edge/K11.T> a rdf:Statement ;
+    rdfs:label "K11.T" ;
+    rdf:object atlas:Corporate%20%2F%20Institutional%20services ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Association%20escrow ;
+    rdfs:comment "Community association balances" .
+
+<urn:atlas:rm:edge/L01.O> a rdf:Statement ;
+    rdfs:label "L01.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Personal%20loan ;
+    rdfs:comment "Clarify new borrowing, refinancing or a top-up. Income evidence alone cannot decide a loan." .
+
+<urn:atlas:rm:edge/L01.T> a rdf:Statement ;
+    rdfs:label "L01.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Personal%20loan ;
+    rdfs:comment "General personal borrowing enquiry" .
+
+<urn:atlas:rm:edge/L02.O> a rdf:Statement ;
+    rdfs:label "L02.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Short%20term%20loan ;
+    rdfs:comment "Verify purpose, term and applicable review route." .
+
+<urn:atlas:rm:edge/L02.T> a rdf:Statement ;
+    rdfs:label "L02.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Short%20term%20loan ;
+    rdfs:comment "A shorter borrowing horizon" .
+
+<urn:atlas:rm:edge/L03.O> a rdf:Statement ;
+    rdfs:label "L03.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Deposit%20backed%20loan ;
+    rdfs:comment "Verify deposit ownership, restrictions and security review." .
+
+<urn:atlas:rm:edge/L03.T> a rdf:Statement ;
+    rdfs:label "L03.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Deposit%20backed%20loan ;
+    rdfs:comment "Borrowing secured against a deposit" .
+
+<urn:atlas:rm:edge/L04.O> a rdf:Statement ;
+    rdfs:label "L04.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Special%20programme%20loan ;
+    rdfs:comment "Refer to the authorised programme reviewer for scope." .
+
+<urn:atlas:rm:edge/L04.T> a rdf:Statement ;
+    rdfs:label "L04.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Special%20programme%20loan ;
+    rdfs:comment "A designated lending programme" .
+
+<urn:atlas:rm:edge/L05.O> a rdf:Statement ;
+    rdfs:label "L05.O" ;
+    rdf:object atlas:Vehicle%20Finance ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Vehicle%20loan ;
+    rdfs:comment "Identify purchase type and application stage." .
+
+<urn:atlas:rm:edge/L05.T> a rdf:Statement ;
+    rdfs:label "L05.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Vehicle%20loan ;
+    rdfs:comment "New or used vehicle finance" .
+
+<urn:atlas:rm:edge/L06.O> a rdf:Statement ;
+    rdfs:label "L06.O" ;
+    rdf:object atlas:Mortgage%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Home%20loan ;
+    rdfs:comment "Is this a new enquiry or a document request on an existing application?" .
+
+<urn:atlas:rm:edge/L06.T> a rdf:Statement ;
+    rdfs:label "L06.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Home%20loan ;
+    rdfs:comment "Property purchase or mortgage application" .
+
+<urn:atlas:rm:edge/L07.O> a rdf:Statement ;
+    rdfs:label "L07.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Loan%20refinancing ;
+    rdfs:comment "Check which facility is being refinanced." .
+
+<urn:atlas:rm:edge/L07.T> a rdf:Statement ;
+    rdfs:label "L07.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Loan%20refinancing ;
+    rdfs:comment "Transfer or replace borrowing" .
+
+<urn:atlas:rm:edge/L08.O> a rdf:Statement ;
+    rdfs:label "L08.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Loan%20top%20up ;
+    rdfs:comment "An existing loan is not approval for extra borrowing." .
+
+<urn:atlas:rm:edge/L08.T> a rdf:Statement ;
+    rdfs:label "L08.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Loan%20top%20up ;
+    rdfs:comment "Additional funds on an existing loan" .
+
+<urn:atlas:rm:edge/L09.O> a rdf:Statement ;
+    rdfs:label "L09.O" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Salary%20advance ;
+    rdfs:comment "Separate a borrowing request from a missing salary credit." .
+
+<urn:atlas:rm:edge/L09.T> a rdf:Statement ;
+    rdfs:label "L09.T" ;
+    rdf:object atlas:Personal%20%2F%20Borrowing ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Salary%20advance ;
+    rdfs:comment "Short-term access related to earned pay" .
+
+<urn:atlas:rm:edge/L20> a rdf:Statement ;
+    rdfs:label "L20" ;
+    rdf:object atlas:Personal%20credit%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Personal%20loan ;
+    rdfs:comment "Employment and affordability checks remain separate from account status." .
+
+<urn:atlas:rm:edge/L21> a rdf:Statement ;
+    rdfs:label "L21" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:assessed%20by ;
+    rdf:subject atlas:Personal%20credit%20review ;
+    rdfs:comment "No salary threshold, pricing, limit or approval in this exercise." .
+
+<urn:atlas:rm:edge/L22> a rdf:Statement ;
+    rdfs:label "L22" ;
+    rdf:object atlas:Mortgage%20application ;
+    rdf:predicate ns1:may%20involve ;
+    rdf:subject atlas:Home%20loan ;
+    rdfs:comment "Connect an actual application to the M-series document checks." .
+
+<urn:atlas:rm:edge/L23> a rdf:Statement ;
+    rdfs:label "L23" ;
+    rdf:object atlas:Mortgage%20document%20query ;
+    rdf:predicate ns1:may%20generate ;
+    rdf:subject atlas:Mortgage%20application ;
+    rdfs:comment "Only when a document issue is reported." .
+
+<urn:atlas:rm:edge/L24> a rdf:Statement ;
+    rdfs:label "L24" ;
+    rdf:object atlas:Vehicle%20purchase%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Vehicle%20loan ;
+    rdfs:comment "Determine application stage and purchase type." .
+
+<urn:atlas:rm:edge/L25> a rdf:Statement ;
+    rdfs:label "L25" ;
+    rdf:object atlas:Vehicle%20Finance ;
+    rdf:predicate ns1:assessed%20by ;
+    rdf:subject atlas:Vehicle%20purchase%20review ;
+    rdfs:comment "No lending outcome." .
+
+<urn:atlas:rm:edge/L26> a rdf:Statement ;
+    rdfs:label "L26" ;
+    rdf:object atlas:Security%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Deposit%20backed%20loan ;
+    rdfs:comment "An existing deposit never guarantees financing." .
+
+<urn:atlas:rm:edge/L27> a rdf:Statement ;
+    rdfs:label "L27" ;
+    rdf:object atlas:Lending%20Review ;
+    rdf:predicate ns1:assessed%20by ;
+    rdf:subject atlas:Security%20review ;
+    rdfs:comment "Check ownership and restrictions through approved channels." .
+
+<urn:atlas:rm:edge/L28> a rdf:Statement ;
+    rdfs:label "L28" ;
+    rdf:object atlas:Payroll%20credit ;
+    rdf:predicate ns1:may%20consider ;
+    rdf:subject atlas:Personal%20credit%20review ;
+    rdfs:comment "Recognised payroll alone does not prove affordability or income eligibility." .
+
+<urn:atlas:rm:edge/L29> a rdf:Statement ;
+    rdfs:label "L29" ;
+    rdf:object atlas:Personal%20credit%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Loan%20top%20up ;
+    rdfs:comment "Prior borrowing never guarantees additional lending." .
+
+<urn:atlas:rm:edge/M01> a rdf:Statement ;
+    rdfs:label "M01" ;
+    rdf:object atlas:Relationship%20Manager ;
+    rdf:predicate ns1:coordinated%20by ;
+    rdf:subject atlas:Mortgage%20document%20query ;
+    rdfs:comment "Single contact. Any deadline is a reported concern, not a commitment." .
+
+<urn:atlas:rm:edge/M02> a rdf:Statement ;
+    rdfs:label "M02" ;
+    rdf:object atlas:File%20submission ;
+    rdf:predicate ns1:records ;
+    rdf:subject atlas:Upload%20receipt ;
+    rdfs:comment "Does not establish a match, usable content or acceptance." .
+
+<urn:atlas:rm:edge/M03> a rdf:Statement ;
+    rdfs:label "M03" ;
+    rdf:object atlas:Document%20Operations ;
+    rdf:predicate ns1:matched%20by ;
+    rdf:subject atlas:File%20submission ;
+    rdfs:comment "Checks application, document type and exact requested period." .
+
+<urn:atlas:rm:edge/M04> a rdf:Statement ;
+    rdfs:label "M04" ;
+    rdf:object atlas:Document%20requirement ;
+    rdf:predicate ns1:may%20satisfy ;
+    rdf:subject atlas:File%20submission ;
+    rdfs:comment "Only for the matching application, document type and period with explicit acceptance. A different month is a different item." .
+
+<urn:atlas:rm:edge/M05> a rdf:Statement ;
+    rdfs:label "M05" ;
+    rdf:object atlas:Mortgage%20Review ;
+    rdf:predicate ns1:assessed%20by ;
+    rdf:subject atlas:Document%20requirement ;
+    rdfs:comment "Verifies the precise item, outstanding conditions and any request for a different item." .
+
+<urn:atlas:rm:edge/M06> a rdf:Statement ;
+    rdfs:label "M06" ;
+    rdf:object atlas:Document%20requirement ;
+    rdf:predicate ns1:refers%20to ;
+    rdf:subject atlas:Reminder ;
+    rdfs:comment "A stale reminder is a possibility only when it concerns the very same requirement. Compare queue, acceptance and delivery order." .
+
+<urn:atlas:rm:edge/M07> a rdf:Statement ;
+    rdfs:label "M07" ;
+    rdf:object atlas:Customer%20Communications ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Reminder ;
+    rdfs:comment "Checks timing, stale status and pending duplicate notifications. Does not assess loan eligibility." .
+
+<urn:atlas:rm:edge/M08> a rdf:Statement ;
+    rdfs:label "M08" ;
+    rdf:object atlas:Document%20requirement ;
+    rdf:predicate ns1:contains ;
+    rdf:subject atlas:Mortgage%20application ;
+    rdfs:comment "One accepted item never implies a lending decision." .
+
+<urn:atlas:rm:edge/P01.O> a rdf:Statement ;
+    rdfs:label "P01.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Travel%20cover ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P01.T> a rdf:Statement ;
+    rdfs:label "P01.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Travel%20cover ;
+    rdfs:comment "Travel-related protection" .
+
+<urn:atlas:rm:edge/P02.O> a rdf:Statement ;
+    rdfs:label "P02.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Regular%20premium%20plan ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P02.T> a rdf:Statement ;
+    rdfs:label "P02.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Regular%20premium%20plan ;
+    rdfs:comment "Longer term protection with recurring contributions" .
+
+<urn:atlas:rm:edge/P03.O> a rdf:Statement ;
+    rdfs:label "P03.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Single%20premium%20plan ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P03.T> a rdf:Statement ;
+    rdfs:label "P03.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Single%20premium%20plan ;
+    rdfs:comment "Protection with one contribution" .
+
+<urn:atlas:rm:edge/P04.O> a rdf:Statement ;
+    rdfs:label "P04.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Term%20life%20cover ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P04.T> a rdf:Statement ;
+    rdfs:label "P04.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Term%20life%20cover ;
+    rdfs:comment "Protection for a specified period" .
+
+<urn:atlas:rm:edge/P05.O> a rdf:Statement ;
+    rdfs:label "P05.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Education%20plan ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P05.T> a rdf:Statement ;
+    rdfs:label "P05.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Education%20plan ;
+    rdfs:comment "Longer term education funding" .
+
+<urn:atlas:rm:edge/P06.O> a rdf:Statement ;
+    rdfs:label "P06.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Pension%20plan ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P06.T> a rdf:Statement ;
+    rdfs:label "P06.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Pension%20plan ;
+    rdfs:comment "Retirement provision enquiry" .
+
+<urn:atlas:rm:edge/P07.O> a rdf:Statement ;
+    rdfs:label "P07.O" ;
+    rdf:object atlas:Protection%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Endowment%20plan ;
+    rdfs:comment "Clarify policy type, provider, coverage question and whether a claim is involved." .
+
+<urn:atlas:rm:edge/P07.T> a rdf:Statement ;
+    rdfs:label "P07.T" ;
+    rdf:object atlas:Personal%20%2F%20Protection ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Endowment%20plan ;
+    rdfs:comment "Maturity-linked protection enquiry" .
+
+<urn:atlas:rm:edge/R01.O> a rdf:Statement ;
+    rdfs:label "R01.O" ;
+    rdf:object atlas:Relationship%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Priority%20relationship ;
+    rdfs:comment "Check current tier and approved criteria. Tier is distinct from ETB status." .
+
+<urn:atlas:rm:edge/R01.T> a rdf:Statement ;
+    rdfs:label "R01.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20tiers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Priority%20relationship ;
+    rdfs:comment "Enhanced service tier enquiry" .
+
+<urn:atlas:rm:edge/R02.O> a rdf:Statement ;
+    rdfs:label "R02.O" ;
+    rdf:object atlas:Relationship%20Services ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Private%20relationship ;
+    rdfs:comment "Check current tier and approved criteria. Tier is distinct from ETB status." .
+
+<urn:atlas:rm:edge/R02.T> a rdf:Statement ;
+    rdfs:label "R02.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20tiers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Private%20relationship ;
+    rdfs:comment "Specialist relationship management enquiry" .
+
+<urn:atlas:rm:edge/R10> a rdf:Statement ;
+    rdfs:label "R10" ;
+    rdf:object atlas:Relationship%20Manager ;
+    rdf:predicate ns1:coordinated%20by ;
+    rdf:subject atlas:Mixed%20enquiry ;
+    rdfs:comment "Keep the customer conversation together. Give each independent issue its own owner and next check." .
+
+<urn:atlas:rm:edge/R11> a rdf:Statement ;
+    rdfs:label "R11" ;
+    rdf:object atlas:New%20to%20bank ;
+    rdf:predicate ns1:may%20be ;
+    rdf:subject atlas:Customer%20relationship ;
+    rdfs:comment "NTB only if explicitly supplied for this customer at the relevant date. Never infer from new product." .
+
+<urn:atlas:rm:edge/R12> a rdf:Statement ;
+    rdfs:label "R12" ;
+    rdf:object atlas:Existing%20to%20bank ;
+    rdf:predicate ns1:may%20be ;
+    rdf:subject atlas:Customer%20relationship ;
+    rdfs:comment "ETB only if supplied. It does not prove a product, offer or income status." .
+
+<urn:atlas:rm:edge/R13> a rdf:Statement ;
+    rdfs:label "R13" ;
+    rdf:object atlas:Relationship%20Services ;
+    rdf:predicate ns1:verified%20by ;
+    rdf:subject atlas:Customer%20relationship ;
+    rdfs:comment "When unknown, ask if the relationship was verified as NTB or ETB at the relevant time." .
+
+<urn:atlas:rm:edge/R14> a rdf:Statement ;
+    rdfs:label "R14" ;
+    rdf:object atlas:Product%20Services ;
+    rdf:predicate ns1:requires%20review%20by ;
+    rdf:subject atlas:New%20product%20request ;
+    rdfs:comment "A customer can be ETB and new to an individual product." .
+
+<urn:atlas:rm:edge/R15> a rdf:Statement ;
+    rdfs:label "R15" ;
+    rdf:object atlas:Specialist%20review ;
+    rdf:predicate ns1:may%20request ;
+    rdf:subject atlas:Relationship%20Manager ;
+    rdfs:comment "Prepare a question and supporting fictional facts. Never claim it was sent." .
+
+<urn:atlas:rm:edge/R16> a rdf:Statement ;
+    rdfs:label "R16" ;
+    rdf:object atlas:Service%20Coordinator ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Unresolved%20ownership ;
+    rdfs:comment "If two teams disagree or no approved route exists, retain the RM contact and refer for human clarification." .
+
+<urn:atlas:rm:edge/R17> a rdf:Statement ;
+    rdfs:label "R17" ;
+    rdf:object atlas:Onboarding%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:New%20to%20bank ;
+    rdfs:comment "Onboarding is separate from a product decision." .
+
+<urn:atlas:rm:edge/R18> a rdf:Statement ;
+    rdfs:label "R18" ;
+    rdf:object atlas:Profile%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Existing%20to%20bank ;
+    rdfs:comment "Check currency of existing records through the authorised process." .
+
+<urn:atlas:rm:edge/R19> a rdf:Statement ;
+    rdfs:label "R19" ;
+    rdf:object atlas:Account%20Opening ;
+    rdf:predicate ns1:handled%20by ;
+    rdf:subject atlas:Onboarding%20review ;
+    rdfs:comment "No collection of real documents." .
+
+<urn:atlas:rm:edge/R20> a rdf:Statement ;
+    rdfs:label "R20" ;
+    rdf:object atlas:Relationship%20Services ;
+    rdf:predicate ns1:handled%20by ;
+    rdf:subject atlas:Profile%20review ;
+    rdfs:comment "An existing relationship never waives required reviews." .
+
+<urn:atlas:rm:edge/T01.O> a rdf:Statement ;
+    rdfs:label "T01.O" ;
+    rdf:object atlas:Payments%20Experience ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Domestic%20transfer ;
+    rdfs:comment "Check destination, first blocked step and whether Send was attempted." .
+
+<urn:atlas:rm:edge/T01.T> a rdf:Statement ;
+    rdfs:label "T01.T" ;
+    rdf:object atlas:Personal%20%2F%20Transfers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Domestic%20transfer ;
+    rdfs:comment "Local account payment" .
+
+<urn:atlas:rm:edge/T02.O> a rdf:Statement ;
+    rdfs:label "T02.O" ;
+    rdf:object atlas:Payments%20Experience ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Instant%20remittance ;
+    rdfs:comment "Check destination, first blocked step and whether Send was attempted." .
+
+<urn:atlas:rm:edge/T02.T> a rdf:Statement ;
+    rdfs:label "T02.T" ;
+    rdf:object atlas:Personal%20%2F%20Transfers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Instant%20remittance ;
+    rdfs:comment "Fast cross-border payment enquiry" .
+
+<urn:atlas:rm:edge/T03.O> a rdf:Statement ;
+    rdfs:label "T03.O" ;
+    rdf:object atlas:Payments%20Experience ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:International%20transfer ;
+    rdfs:comment "Check destination, first blocked step and whether Send was attempted." .
+
+<urn:atlas:rm:edge/T03.T> a rdf:Statement ;
+    rdfs:label "T03.T" ;
+    rdf:object atlas:Personal%20%2F%20Transfers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:International%20transfer ;
+    rdfs:comment "Cross-border bank transfer" .
+
+<urn:atlas:rm:edge/T04.O> a rdf:Statement ;
+    rdfs:label "T04.O" ;
+    rdf:object atlas:Payments%20Experience ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Recurring%20payment ;
+    rdfs:comment "Check schedule versus a particular submitted payment." .
+
+<urn:atlas:rm:edge/T04.T> a rdf:Statement ;
+    rdfs:label "T04.T" ;
+    rdf:object atlas:Personal%20%2F%20Transfers ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Recurring%20payment ;
+    rdfs:comment "Scheduled payment or standing instruction" .
+
+<urn:atlas:rm:edge/U01.O> a rdf:Statement ;
+    rdfs:label "U01.O" ;
+    rdf:object atlas:Digital%20Access ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Mobile%20banking ;
+    rdfs:comment "Identify the exact channel and first incomplete step." .
+
+<urn:atlas:rm:edge/U01.T> a rdf:Statement ;
+    rdfs:label "U01.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Mobile%20banking ;
+    rdfs:comment "Phone registration and digital access" .
+
+<urn:atlas:rm:edge/U02.O> a rdf:Statement ;
+    rdfs:label "U02.O" ;
+    rdf:object atlas:Digital%20Access ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Online%20banking ;
+    rdfs:comment "Identify the exact channel and first incomplete step." .
+
+<urn:atlas:rm:edge/U02.T> a rdf:Statement ;
+    rdfs:label "U02.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Online%20banking ;
+    rdfs:comment "Browser banking access" .
+
+<urn:atlas:rm:edge/U03.O> a rdf:Statement ;
+    rdfs:label "U03.O" ;
+    rdf:object atlas:Contact%20Centre ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Telephone%20banking ;
+    rdfs:comment "Identify the service request without collecting authentication data." .
+
+<urn:atlas:rm:edge/U03.T> a rdf:Statement ;
+    rdfs:label "U03.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Telephone%20banking ;
+    rdfs:comment "Remote servicing and support" .
+
+<urn:atlas:rm:edge/U04.O> a rdf:Statement ;
+    rdfs:label "U04.O" ;
+    rdf:object atlas:Contact%20Centre ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Cash%20machine%20service ;
+    rdfs:comment "Separate machine evidence from ledger evidence." .
+
+<urn:atlas:rm:edge/U04.T> a rdf:Statement ;
+    rdfs:label "U04.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Cash%20machine%20service ;
+    rdfs:comment "Withdrawal and dispensing complaints" .
+
+<urn:atlas:rm:edge/U05.O> a rdf:Statement ;
+    rdfs:label "U05.O" ;
+    rdf:object atlas:Consent%20Support ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Open%20finance%20consent ;
+    rdfs:comment "Check the scope and status through the approved process." .
+
+<urn:atlas:rm:edge/U05.T> a rdf:Statement ;
+    rdfs:label "U05.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Open%20finance%20consent ;
+    rdfs:comment "Data sharing and consent enquiry" .
+
+<urn:atlas:rm:edge/U06.O> a rdf:Statement ;
+    rdfs:label "U06.O" ;
+    rdf:object atlas:Customer%20Support ;
+    rdf:predicate ns1:enquiry%20routed%20to ;
+    rdf:subject atlas:Repayment%20support ;
+    rdfs:comment "Route sensitively for human support without suggesting a new loan." .
+
+<urn:atlas:rm:edge/U06.T> a rdf:Statement ;
+    rdfs:label "U06.T" ;
+    rdf:object atlas:Personal%20%2F%20Service%20channels ;
+    rdf:predicate ns1:classified%20under ;
+    rdf:subject atlas:Repayment%20support ;
+    rdfs:comment "Difficulty meeting obligations" .
+
+<urn:atlas:rm:edge/W01> a rdf:Statement ;
+    rdfs:label "W01" ;
+    rdf:object atlas:Contact%20Centre ;
+    rdf:predicate ns1:coordinated%20by ;
+    rdf:subject atlas:Withdrawal%20complaint ;
+    rdfs:comment "One customer follow-up, including repeat calls. Does not decide a dispute." .
+
+<urn:atlas:rm:edge/W02> a rdf:Statement ;
+    rdfs:label "W02" ;
+    rdf:object atlas:Withdrawal%20attempt ;
+    rdf:predicate ns1:concerns ;
+    rdf:subject atlas:Withdrawal%20complaint ;
+    rdfs:comment "Separate multiple attempts, even on the same day for equal amounts." .
+
+<urn:atlas:rm:edge/W03> a rdf:Statement ;
+    rdfs:label "W03" ;
+    rdf:object atlas:Dispense%20record ;
+    rdf:predicate ns1:may%20have ;
+    rdf:subject atlas:Withdrawal%20attempt ;
+    rdfs:comment "Machine event, separate from the person's report of cash received." .
+
+<urn:atlas:rm:edge/W04> a rdf:Statement ;
+    rdfs:label "W04" ;
+    rdf:object atlas:ATM%20Operations ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Dispense%20record ;
+    rdfs:comment "Reviews the event and machine cash reconciliation. A machine status alone does not settle what the customer received." .
+
+<urn:atlas:rm:edge/W05> a rdf:Statement ;
+    rdfs:label "W05" ;
+    rdf:object atlas:Debit%20posting ;
+    rdf:predicate ns1:may%20have ;
+    rdf:subject atlas:Withdrawal%20attempt ;
+    rdfs:comment "Posted, pending and app display are distinct. A debit does not establish cash delivery." .
+
+<urn:atlas:rm:edge/W06> a rdf:Statement ;
+    rdfs:label "W06" ;
+    rdf:object atlas:Account%20Operations ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Debit%20posting ;
+    rdfs:comment "Compares posting status, corrections and link to the relevant attempt." .
+
+<urn:atlas:rm:edge/W07> a rdf:Statement ;
+    rdfs:label "W07" ;
+    rdf:object atlas:Debit%20posting ;
+    rdf:predicate ns1:offsets ;
+    rdf:subject atlas:Reversal ;
+    rdfs:comment "Only a confirmed posted reversal explicitly tied to that same posting counts. Amount and timing alone cannot establish the link." .
+
+<urn:atlas:rm:edge/W08> a rdf:Statement ;
+    rdfs:label "W08" ;
+    rdf:object atlas:Account%20Operations ;
+    rdf:predicate ns1:matched%20by ;
+    rdf:subject atlas:Reversal ;
+    rdfs:comment "The match can be unknown, confirmed, disputed or excluded. Another attempt is excluded." .
+
+<urn:atlas:rm:edge/W09> a rdf:Statement ;
+    rdfs:label "W09" ;
+    rdf:object atlas:Disputes ;
+    rdf:predicate ns1:may%20require%20review%20by ;
+    rdf:subject atlas:Withdrawal%20complaint ;
+    rdfs:comment "Conflicting machine, customer and posting evidence or unsettled discrepancies require human review." .
+
+<urn:atlas:rm:edge/W10> a rdf:Statement ;
+    rdfs:label "W10" ;
+    rdf:object atlas:Cash%20reconciliation ;
+    rdf:predicate ns1:considers ;
+    rdf:subject atlas:Dispute%20review ;
+    rdfs:comment "Reconcile machine events with the matching account entries. No automatic outcome." .
+
+<urn:atlas:rm:edge/W11> a rdf:Statement ;
+    rdfs:label "W11" ;
+    rdf:object atlas:ATM%20Operations ;
+    rdf:predicate ns1:prepared%20by ;
+    rdf:subject atlas:Cash%20reconciliation ;
+    rdfs:comment "Evidence about the machine, not proof of an account correction." .
+
+<urn:atlas:rm:edge/X01> a rdf:Statement ;
+    rdfs:label "X01" ;
+    rdf:object atlas:New%20device%20registration ;
+    rdf:predicate ns1:may%20require ;
+    rdf:subject atlas:Mobile%20banking ;
+    rdfs:comment "Only if a device step is implicated." .
+
+<urn:atlas:rm:edge/X02> a rdf:Statement ;
+    rdfs:label "X02" ;
+    rdf:object atlas:Add%20a%20payee ;
+    rdf:predicate ns1:may%20require ;
+    rdf:subject atlas:Domestic%20transfer ;
+    rdfs:comment "Adding a landlord does not establish a transfer." .
+
+<urn:atlas:rm:edge/X03> a rdf:Statement ;
+    rdfs:label "X03" ;
+    rdf:object atlas:Submitted%20transfer ;
+    rdf:predicate ns1:may%20become ;
+    rdf:subject atlas:Domestic%20transfer ;
+    rdfs:comment "Only with supplied evidence. Uncertain Send status merits checking, not assumption." .
+
+<urn:atlas:rm:edge/X04> a rdf:Statement ;
+    rdfs:label "X04" ;
+    rdf:object atlas:Withdrawal%20complaint ;
+    rdf:predicate ns1:may%20involve ;
+    rdf:subject atlas:Cash%20machine%20service ;
+    rdfs:comment "Separate the caller report from the machine event." .
+
+<urn:atlas:rm:edge/X05> a rdf:Statement ;
+    rdfs:label "X05" ;
+    rdf:object atlas:Debit%20card ;
+    rdf:predicate ns1:may%20be%20linked%20to ;
+    rdf:subject atlas:Current%20account ;
+    rdfs:comment "An account alone cannot establish that a card was issued." .
+
+<urn:atlas:rm:edge/X06> a rdf:Statement ;
+    rdfs:label "X06" ;
+    rdf:object atlas:Digital%20Access ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Account%20access%20issue ;
+    rdfs:comment "A login fault never proves an account restriction or failed transfer." .
+
+<urn:atlas:rm:edge/X07> a rdf:Statement ;
+    rdfs:label "X07" ;
+    rdf:object atlas:Payroll%20file%20service ;
+    rdf:predicate ns1:may%20use ;
+    rdf:subject atlas:Business%20operating%20account ;
+    rdfs:comment "Do not share employer records with an individual or merge two customers." .
+
+<urn:atlas:rm:edge/X08> a rdf:Statement ;
+    rdfs:label "X08" ;
+    rdf:object atlas:Service%20Coordinator ;
+    rdf:predicate ns1:triaged%20by ;
+    rdf:subject atlas:Service%20disruption%20report ;
+    rdfs:comment "A dependency is a lead, never proof of an incident. Preserve distinct observations." .
+
+<urn:atlas:rm:edge/X09> a rdf:Statement ;
+    rdfs:label "X09" ;
+    rdf:object atlas:Alternative%20card%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Alternative%20cashback%20card ;
+    rdfs:comment "Never reuse conventional reward terms." .
+
+<urn:atlas:rm:edge/X10> a rdf:Statement ;
+    rdfs:label "X10" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Alternative%20card%20review ;
+    rdfs:comment "Verify the distinct structure." .
+
+<urn:atlas:rm:edge/X11> a rdf:Statement ;
+    rdfs:label "X11" ;
+    rdf:object atlas:Alternative%20contract%20review ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Home%20finance ;
+    rdfs:comment "Do not transfer Home loan terms." .
+
+<urn:atlas:rm:edge/X12> a rdf:Statement ;
+    rdfs:label "X12" ;
+    rdf:object atlas:Alternative%20Finance%20Review ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Alternative%20contract%20review ;
+    rdfs:comment "Do not infer compliance or eligibility." .
+
+<urn:atlas:rm:edge/Y01> a rdf:Statement ;
+    rdfs:label "Y01" ;
+    rdf:object atlas:Current%20account ;
+    rdf:predicate ns1:uses ;
+    rdf:subject atlas:Salary%20account ;
+    rdfs:comment "An account can exist before payroll is recognised." .
+
+<urn:atlas:rm:edge/Y02> a rdf:Statement ;
+    rdfs:label "Y02" ;
+    rdf:object atlas:Payroll%20credit ;
+    rdf:predicate ns1:requires%20check%20of ;
+    rdf:subject atlas:Salary%20account ;
+    rdfs:comment "Distinguish an expected transfer, ordinary credit and recognised employer payroll." .
+
+<urn:atlas:rm:edge/Y03> a rdf:Statement ;
+    rdfs:label "Y03" ;
+    rdf:object atlas:Payroll%20Operations ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Payroll%20credit ;
+    rdfs:comment "A visible incoming amount alone never confirms a payroll credit." .
+
+<urn:atlas:rm:edge/Y04> a rdf:Statement ;
+    rdfs:label "Y04" ;
+    rdf:object atlas:Payroll%20credit ;
+    rdf:predicate ns1:may%20generate ;
+    rdf:subject atlas:Payroll%20file%20service ;
+    rdfs:comment "An employer file being accepted never proves posting to an individual." .
+
+<urn:atlas:rm:edge/Y05> a rdf:Statement ;
+    rdfs:label "Y05" ;
+    rdf:object atlas:Joining%20offer ;
+    rdf:predicate ns1:may%20be%20linked%20to ;
+    rdf:subject atlas:Salary%20account ;
+    rdfs:comment "Separate the simulated offer from ordinary account use." .
+
+<urn:atlas:rm:edge/Y06> a rdf:Statement ;
+    rdfs:label "Y06" ;
+    rdf:object atlas:New%20to%20bank ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Joining%20offer ;
+    rdfs:comment "Training rule only. ETB excludes this offer, never account use, card application or normal rewards." .
+
+<urn:atlas:rm:edge/Y07> a rdf:Statement ;
+    rdfs:label "Y07" ;
+    rdf:object atlas:Recognised%20payroll ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Joining%20offer ;
+    rdfs:comment "A generic transfer is insufficient." .
+
+<urn:atlas:rm:edge/Y08> a rdf:Statement ;
+    rdfs:label "Y08" ;
+    rdf:object atlas:Verified%20offer%20window ;
+    rdf:predicate ns1:requires ;
+    rdf:subject atlas:Joining%20offer ;
+    rdfs:comment "Unknown or expired window prevents a positive match." .
+
+<urn:atlas:rm:edge/Y09> a rdf:Statement ;
+    rdfs:label "Y09" ;
+    rdf:object atlas:Campaign%20Review ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Joining%20offer ;
+    rdfs:comment "All three criteria support a review only. No commitment to payment or eligibility." .
+
+<urn:atlas:rm:edge/Y10> a rdf:Statement ;
+    rdfs:label "Y10" ;
+    rdf:object atlas:Payroll%20Operations ;
+    rdf:predicate ns1:verified%20by ;
+    rdf:subject atlas:Recognised%20payroll ;
+    rdfs:comment "Separate the customer's report from supplied verification." .
+
+<urn:atlas:rm:edge/Y11> a rdf:Statement ;
+    rdfs:label "Y11" ;
+    rdf:object atlas:Campaign%20Review ;
+    rdf:predicate ns1:checked%20by ;
+    rdf:subject atlas:Verified%20offer%20window ;
+    rdfs:comment "No live offer dates in this demo." .
+
+<urn:atlas:rm:edge/Y12> a rdf:Statement ;
+    rdfs:label "Y12" ;
+    rdf:object atlas:Payroll%20credit ;
+    rdf:predicate ns1:distinct%20from ;
+    rdf:subject atlas:Salary%20advance ;
+    rdfs:comment "Borrowing is a separate request from tracing missing pay." .
+
+<urn:atlas:rm:edge/Y13> a rdf:Statement ;
+    rdfs:label "Y13" ;
+    rdf:object atlas:Targeted%20invitation ;
+    rdf:predicate ns1:may%20receive ;
+    rdf:subject atlas:Existing%20to%20bank ;
+    rdfs:comment "A separate invitation may have different terms. Never infer that it exists or use the joining rule for it." .
+
+<urn:atlas:rm:edge/Y14> a rdf:Statement ;
+    rdfs:label "Y14" ;
+    rdf:object atlas:Campaign%20Review ;
+    rdf:predicate ns1:reviewed%20by ;
+    rdf:subject atlas:Targeted%20invitation ;
+    rdfs:comment "Confirm invitation scope and valid terms. No eligibility conclusion. No actual dates, amounts or offers are modelled." .
+
+atlas:Account%20access%20issue a atlas:Concept ;
+    rdfs:label "Account access issue" ;
+    ns1:reviewed%20by atlas:Digital%20Access .
+
+atlas:Card%20joining%20incentive a atlas:Concept ;
+    rdfs:label "Card joining incentive" ;
+    ns1:reviewed%20by atlas:Campaign%20Review .
+
+atlas:Dispute%20review a atlas:Concept ;
+    rdfs:label "Dispute review" ;
+    ns1:considers atlas:Cash%20reconciliation .
+
+atlas:Mixed%20enquiry a atlas:Concept ;
+    rdfs:label "Mixed enquiry" ;
+    ns1:coordinated%20by atlas:Relationship%20Manager .
+
+atlas:Service%20disruption%20report a atlas:Concept ;
+    rdfs:label "Service disruption report" ;
+    ns1:triaged%20by atlas:Service%20Coordinator .
+
+atlas:Unresolved%20ownership a atlas:Concept ;
+    rdfs:label "Unresolved ownership" ;
+    ns1:reviewed%20by atlas:Service%20Coordinator .
+
+atlas:Upload%20receipt a atlas:Concept ;
+    rdfs:label "Upload receipt" ;
+    ns1:records atlas:File%20submission .
+
+ns1:concerns a owl:ObjectProperty ;
+    rdfs:label "concerns" .
+
+ns1:considers a owl:ObjectProperty ;
+    rdfs:label "considers" .
+
+ns1:contains a owl:ObjectProperty ;
+    rdfs:label "contains" .
+
+ns1:distinct%20from a owl:ObjectProperty ;
+    rdfs:label "distinct from" .
+
+ns1:may%20be%20used%20for a owl:ObjectProperty ;
+    rdfs:label "may be used for" .
+
+ns1:may%20become a owl:ObjectProperty ;
+    rdfs:label "may become" .
+
+ns1:may%20consider a owl:ObjectProperty ;
+    rdfs:label "may consider" .
+
+ns1:may%20earn a owl:ObjectProperty ;
+    rdfs:label "may earn" .
+
+ns1:may%20follow a owl:ObjectProperty ;
+    rdfs:label "may follow" .
+
+ns1:may%20receive a owl:ObjectProperty ;
+    rdfs:label "may receive" .
+
+ns1:may%20request a owl:ObjectProperty ;
+    rdfs:label "may request" .
+
+ns1:may%20require%20review%20by a owl:ObjectProperty ;
+    rdfs:label "may require review by" .
+
+ns1:may%20satisfy a owl:ObjectProperty ;
+    rdfs:label "may satisfy" .
+
+ns1:may%20transition%20through a owl:ObjectProperty ;
+    rdfs:label "may transition through" .
+
+ns1:may%20use a owl:ObjectProperty ;
+    rdfs:label "may use" .
+
+ns1:offsets a owl:ObjectProperty ;
+    rdfs:label "offsets" .
+
+ns1:prepared%20by a owl:ObjectProperty ;
+    rdfs:label "prepared by" .
+
+ns1:records a owl:ObjectProperty ;
+    rdfs:label "records" .
+
+ns1:refers%20to a owl:ObjectProperty ;
+    rdfs:label "refers to" .
+
+ns1:requires%20check%20of a owl:ObjectProperty ;
+    rdfs:label "requires check of" .
+
+ns1:requires%20review%20by a owl:ObjectProperty ;
+    rdfs:label "requires review by" .
+
+ns1:triaged%20by a owl:ObjectProperty ;
+    rdfs:label "triaged by" .
+
+atlas:Acquisition%20finance a atlas:Topic ;
+    rdfs:label "Acquisition finance" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Additional%20card a atlas:Topic ;
+    rdfs:label "Additional card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products .
+
+atlas:Agency%20investment%20deposit a atlas:Topic ;
+    rdfs:label "Agency investment deposit" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20acquisition%20finance a atlas:Topic ;
+    rdfs:label "Alternative acquisition finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20bonus%20deposit a atlas:Topic ;
+    rdfs:label "Alternative bonus deposit" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20business%20deposit a atlas:Topic ;
+    rdfs:label "Alternative business deposit" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20currency%20account a atlas:Topic ;
+    rdfs:label "Alternative currency account" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20current%20account a atlas:Topic ;
+    rdfs:label "Alternative current account" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20debit%20card a atlas:Topic ;
+    rdfs:label "Alternative debit card" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review .
+
+atlas:Alternative%20instalment%20finance a atlas:Topic ;
+    rdfs:label "Alternative instalment finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20merchant%20finance a atlas:Topic ;
+    rdfs:label "Alternative merchant finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20operating%20account a atlas:Topic ;
+    rdfs:label "Alternative operating account" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20project%20finance a atlas:Topic ;
+    rdfs:label "Alternative project finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20real%20estate%20finance a atlas:Topic ;
+    rdfs:label "Alternative real estate finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Alternative%20recurring%20deposit a atlas:Topic ;
+    rdfs:label "Alternative recurring deposit" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20savings%20account a atlas:Topic ;
+    rdfs:label "Alternative savings account" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20stepped%20deposit a atlas:Topic ;
+    rdfs:label "Alternative stepped deposit" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20sustainable%20savings a atlas:Topic ;
+    rdfs:label "Alternative sustainable savings" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Alternative%20working%20capital a atlas:Topic ;
+    rdfs:label "Alternative working capital" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Asset%20backed%20finance a atlas:Topic ;
+    rdfs:label "Asset backed finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Asset%20purchase%20finance a atlas:Topic ;
+    rdfs:label "Asset purchase finance" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review .
+
+atlas:Association%20escrow a atlas:Topic ;
+    rdfs:label "Association escrow" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Bonds%20and%20certificates a atlas:Topic ;
+    rdfs:label "Bonds and certificates" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Investments ;
+    ns1:enquiry%20routed%20to atlas:Wealth%20Services .
+
+atlas:Bonus%20term%20deposit a atlas:Topic ;
+    rdfs:label "Bonus term deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Business%20agency%20deposit a atlas:Topic ;
+    rdfs:label "Business agency deposit" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Business%20credit%20card a atlas:Topic ;
+    rdfs:label "Business credit card" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Business%20debit%20card a atlas:Topic ;
+    rdfs:label "Business debit card" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Business%20instalment%20lending a atlas:Topic ;
+    rdfs:label "Business instalment lending" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Business%20overdraft a atlas:Topic ;
+    rdfs:label "Business overdraft" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Business%20savings%20and%20deposits a atlas:Topic ;
+    rdfs:label "Business savings and deposits" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Card%20balance%20transfer a atlas:Topic ;
+    rdfs:label "Card balance transfer" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products .
+
+atlas:Card%20cash%20facility a atlas:Topic ;
+    rdfs:label "Card cash facility" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products .
+
+atlas:Card%20instalment%20plan a atlas:Topic ;
+    rdfs:label "Card instalment plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Servicing .
+
+atlas:Cheque%20discounting a atlas:Topic ;
+    rdfs:label "Cheque discounting" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Commercial%20escrow a atlas:Topic ;
+    rdfs:label "Commercial escrow" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Commercial%20property%20finance a atlas:Topic ;
+    rdfs:label "Commercial property finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Commodity%20finance a atlas:Topic ;
+    rdfs:label "Commodity finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Commodity%20hedging a atlas:Topic ;
+    rdfs:label "Commodity hedging" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:Consent%20Support a atlas:Team ;
+    rdfs:label "Consent Support" .
+
+atlas:Corporate a atlas:Segment ;
+    rdfs:label "Corporate" .
+
+atlas:Corporate%20advisory a atlas:Topic ;
+    rdfs:label "Corporate advisory" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Corporate%20purchase%20card a atlas:Topic ;
+    rdfs:label "Corporate purchase card" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Cost%20plus%20goods%20finance a atlas:Topic ;
+    rdfs:label "Cost plus goods finance" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Customer%20Communications a atlas:Team ;
+    rdfs:label "Customer Communications" .
+
+atlas:Customer%20Support a atlas:Team ;
+    rdfs:label "Customer Support" .
+
+atlas:Debt%20capital%20markets a atlas:Topic ;
+    rdfs:label "Debt capital markets" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Deposit%20secured%20finance a atlas:Topic ;
+    rdfs:label "Deposit secured finance" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review .
+
+atlas:Digital%20business%20account a atlas:Topic ;
+    rdfs:label "Digital business account" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Digital%20investment%20portfolio a atlas:Topic ;
+    rdfs:label "Digital investment portfolio" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Investments ;
+    ns1:enquiry%20routed%20to atlas:Wealth%20Services .
+
+atlas:Disputes a atlas:Team ;
+    rdfs:label "Disputes" .
+
+atlas:Divisible%20term%20deposit a atlas:Topic ;
+    rdfs:label "Divisible term deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Document%20Operations a atlas:Team ;
+    rdfs:label "Document Operations" .
+
+atlas:Education%20plan a atlas:Topic ;
+    rdfs:label "Education plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Electronic%20banking%20channels a atlas:Topic ;
+    rdfs:label "Electronic banking channels" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Endowment%20plan a atlas:Topic ;
+    rdfs:label "Endowment plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Enhanced%20business%20package a atlas:Topic ;
+    rdfs:label "Enhanced business package" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding .
+
+atlas:Everyday%20payments a atlas:Concept ;
+    rdfs:label "Everyday payments" .
+
+atlas:Export%20services a atlas:Topic ;
+    rdfs:label "Export services" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Fixed%20asset%20finance a atlas:Topic ;
+    rdfs:label "Fixed asset finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Fixed%20income%20services a atlas:Topic ;
+    rdfs:label "Fixed income services" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:Fleet%20finance a atlas:Topic ;
+    rdfs:label "Fleet finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Flexible%20saving a atlas:Concept ;
+    rdfs:label "Flexible saving" .
+
+atlas:Foreign%20currency%20account a atlas:Topic ;
+    rdfs:label "Foreign currency account" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Account%20Opening .
+
+atlas:Foreign%20exchange a atlas:Topic ;
+    rdfs:label "Foreign exchange" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:Goods%20finance a atlas:Topic ;
+    rdfs:label "Goods finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:Identity%20Platform a atlas:Team ;
+    rdfs:label "Identity Platform" .
+
+atlas:Import%20services a atlas:Topic ;
+    rdfs:label "Import services" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Instant%20remittance a atlas:Topic ;
+    rdfs:label "Instant remittance" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Transfers ;
+    ns1:enquiry%20routed%20to atlas:Payments%20Experience .
+
+atlas:Institutional%20coverage a atlas:Topic ;
+    rdfs:label "Institutional coverage" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Institutional%20equities a atlas:Topic ;
+    rdfs:label "Institutional equities" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Insurance%20escrow a atlas:Topic ;
+    rdfs:label "Insurance escrow" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Interest%20rate%20hedging a atlas:Topic ;
+    rdfs:label "Interest rate hedging" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:International%20transfer a atlas:Topic ;
+    rdfs:label "International transfer" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Transfers ;
+    ns1:enquiry%20routed%20to atlas:Payments%20Experience .
+
+atlas:Investment%20certificates a atlas:Topic ;
+    rdfs:label "Investment certificates" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Investment%20funds a atlas:Topic ;
+    rdfs:label "Investment funds" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Investments ;
+    ns1:enquiry%20routed%20to atlas:Wealth%20Services .
+
+atlas:Islamic%20business a atlas:Segment ;
+    rdfs:label "Islamic business" .
+
+atlas:Liquidity%20management a atlas:Topic ;
+    rdfs:label "Liquidity management" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Loan%20refinancing a atlas:Topic ;
+    rdfs:label "Loan refinancing" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review .
+
+atlas:Merchant%20acquiring a atlas:Topic ;
+    rdfs:label "Merchant acquiring" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Merchant%20receipts%20loan a atlas:Topic ;
+    rdfs:label "Merchant receipts loan" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+atlas:New%20product%20request a atlas:Concept ;
+    rdfs:label "New product request" ;
+    ns1:may%20involve atlas:Card%20application%20review ;
+    ns1:requires%20review%20by atlas:Product%20Services .
+
+atlas:Online%20banking a atlas:Topic ;
+    rdfs:label "Online banking" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Digital%20Access .
+
+atlas:Open%20finance%20consent a atlas:Topic ;
+    rdfs:label "Open finance consent" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Consent%20Support .
+
+atlas:Partner%20points a atlas:Concept ;
+    rdfs:label "Partner points" .
+
+atlas:Payables%20management a atlas:Topic ;
+    rdfs:label "Payables management" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Payment%20Operations a atlas:Team ;
+    rdfs:label "Payment Operations" .
+
+atlas:Pension%20plan a atlas:Topic ;
+    rdfs:label "Pension plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Personal%20finance a atlas:Topic ;
+    rdfs:label "Personal finance" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review .
+
+atlas:Precious%20metal%20account a atlas:Topic ;
+    rdfs:label "Precious metal account" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Wealth%20Services .
+
+atlas:Priority%20debit%20card a atlas:Topic ;
+    rdfs:label "Priority debit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Servicing .
+
+atlas:Priority%20relationship a atlas:Topic ;
+    rdfs:label "Priority relationship" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20tiers ;
+    ns1:enquiry%20routed%20to atlas:Relationship%20Services .
+
+atlas:Priority%20stepped%20deposit a atlas:Topic ;
+    rdfs:label "Priority stepped deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Private%20relationship a atlas:Topic ;
+    rdfs:label "Private relationship" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20tiers ;
+    ns1:enquiry%20routed%20to atlas:Relationship%20Services .
+
+atlas:Product%20Services a atlas:Team ;
+    rdfs:label "Product Services" .
+
+atlas:Profit%20rate%20management a atlas:Topic ;
+    rdfs:label "Profit rate management" ;
+    ns1:classified%20under atlas:Islamic%20business%20%2F%20Commercial%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Business%20Review .
+
+atlas:Profit%20sharing%20deposit a atlas:Topic ;
+    rdfs:label "Profit sharing deposit" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Account%20Services .
+
+atlas:Project%20finance a atlas:Topic ;
+    rdfs:label "Project finance" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Public%20sector%20collections a atlas:Topic ;
+    rdfs:label "Public sector collections" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Real%20estate%20development%20escrow a atlas:Topic ;
+    rdfs:label "Real estate development escrow" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Receivables%20finance a atlas:Topic ;
+    rdfs:label "Receivables finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Receivables%20management a atlas:Topic ;
+    rdfs:label "Receivables management" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Transaction%20Services .
+
+atlas:Recurring%20deposit a atlas:Topic ;
+    rdfs:label "Recurring deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Recurring%20payment a atlas:Topic ;
+    rdfs:label "Recurring payment" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Transfers ;
+    ns1:enquiry%20routed%20to atlas:Payments%20Experience .
+
+atlas:Regular%20premium%20plan a atlas:Topic ;
+    rdfs:label "Regular premium plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Reminder a atlas:Concept ;
+    rdfs:label "Reminder" ;
+    ns1:checked%20by atlas:Customer%20Communications ;
+    ns1:refers%20to atlas:Document%20requirement .
+
+atlas:Repayment%20support a atlas:Topic ;
+    rdfs:label "Repayment support" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Customer%20Support .
+
+atlas:Reversal a atlas:Concept ;
+    rdfs:label "Reversal" ;
+    ns1:matched%20by atlas:Account%20Operations ;
+    ns1:offsets atlas:Debit%20posting .
+
+atlas:Securities%20dealing a atlas:Topic ;
+    rdfs:label "Securities dealing" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Investments ;
+    ns1:enquiry%20routed%20to atlas:Wealth%20Services .
+
+atlas:Selected%20categories a atlas:Concept ;
+    rdfs:label "Selected categories" .
+
+atlas:Short%20term%20loan a atlas:Topic ;
+    rdfs:label "Short term loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review .
+
+atlas:Single%20premium%20plan a atlas:Topic ;
+    rdfs:label "Single premium plan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Special%20programme%20loan a atlas:Topic ;
+    rdfs:label "Special programme loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review .
+
+atlas:Specialist%20review a atlas:Concept ;
+    rdfs:label "Specialist review" .
+
+atlas:Stepped%20deposit a atlas:Topic ;
+    rdfs:label "Stepped deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Supply%20chain%20finance a atlas:Topic ;
+    rdfs:label "Supply chain finance" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Sustainable%20savings a atlas:Topic ;
+    rdfs:label "Sustainable savings" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services .
+
+atlas:Syndicated%20lending a atlas:Topic ;
+    rdfs:label "Syndicated lending" ;
+    ns1:classified%20under atlas:Corporate%20%2F%20Institutional%20services ;
+    ns1:enquiry%20routed%20to atlas:Institutional%20Coverage .
+
+atlas:Telephone%20banking a atlas:Topic ;
+    rdfs:label "Telephone banking" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Contact%20Centre .
+
+atlas:Term%20life%20cover a atlas:Topic ;
+    rdfs:label "Term life cover" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Trade%20guarantee a atlas:Topic ;
+    rdfs:label "Trade guarantee" ;
+    ns1:classified%20under atlas:Business%20%2F%20Trade%20services ;
+    ns1:enquiry%20routed%20to atlas:Trade%20Services .
+
+atlas:Travel%20cover a atlas:Topic ;
+    rdfs:label "Travel cover" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Protection ;
+    ns1:enquiry%20routed%20to atlas:Protection%20Services .
+
+atlas:Travel%20privileges a atlas:Concept ;
+    rdfs:label "Travel privileges" .
+
+atlas:Treasury%20deposits a atlas:Topic ;
+    rdfs:label "Treasury deposits" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:Treasury%20investments a atlas:Topic ;
+    rdfs:label "Treasury investments" ;
+    ns1:classified%20under atlas:Business%20%2F%20Treasury ;
+    ns1:enquiry%20routed%20to atlas:Treasury%20Desk .
+
+atlas:Working%20capital%20loan a atlas:Topic ;
+    rdfs:label "Working capital loan" ;
+    ns1:classified%20under atlas:Business%20%2F%20Commercial%20lending ;
+    ns1:enquiry%20routed%20to atlas:Commercial%20Credit .
+
+ns1:handled%20by a owl:ObjectProperty ;
+    rdfs:label "handled by" .
+
+ns1:matched%20by a owl:ObjectProperty ;
+    rdfs:label "matched by" .
+
+ns1:may%20be a owl:ObjectProperty ;
+    rdfs:label "may be" .
+
+ns1:may%20be%20linked%20to a owl:ObjectProperty ;
+    rdfs:label "may be linked to" .
+
+ns1:may%20generate a owl:ObjectProperty ;
+    rdfs:label "may generate" .
+
+ns1:may%20have a owl:ObjectProperty ;
+    rdfs:label "may have" .
+
+ns1:owned%20by a owl:ObjectProperty ;
+    rdfs:label "owned by" .
+
+ns1:supports a owl:ObjectProperty ;
+    rdfs:label "supports" .
+
+ns1:verified%20by a owl:ObjectProperty ;
+    rdfs:label "verified by" .
+
+atlas:Adult%20holder%20review a atlas:Concept ;
+    rdfs:label "Adult holder review" ;
+    ns1:checked%20by atlas:Account%20Opening .
+
+atlas:Alternative%20card%20review a atlas:Concept ;
+    rdfs:label "Alternative card review" ;
+    ns1:checked%20by atlas:Alternative%20Finance%20Review .
+
+atlas:Alternative%20cashback%20card a atlas:Topic ;
+    rdfs:label "Alternative cashback card" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review ;
+    ns1:requires atlas:Alternative%20card%20review .
+
+atlas:Alternative%20contract%20review a atlas:Concept ;
+    rdfs:label "Alternative contract review" ;
+    ns1:checked%20by atlas:Alternative%20Finance%20Review .
+
+atlas:Business%20operating%20account a atlas:Topic ;
+    rdfs:label "Business operating account" ;
+    ns1:classified%20under atlas:Business%20%2F%20Operating%20accounts ;
+    ns1:enquiry%20routed%20to atlas:Business%20Onboarding ;
+    ns1:may%20use atlas:Payroll%20file%20service .
+
+atlas:Cash%20machine%20service a atlas:Topic ;
+    rdfs:label "Cash machine service" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Contact%20Centre ;
+    ns1:may%20involve atlas:Withdrawal%20complaint .
+
+atlas:Cash%20reconciliation a atlas:Concept ;
+    rdfs:label "Cash reconciliation" ;
+    ns1:prepared%20by atlas:ATM%20Operations .
+
+atlas:Customer%20relationship a atlas:Concept ;
+    rdfs:label "Customer relationship" ;
+    ns1:may%20be atlas:Existing%20to%20bank,
+        atlas:New%20to%20bank ;
+    ns1:verified%20by atlas:Relationship%20Services .
+
+atlas:Deposit%20backed%20loan a atlas:Topic ;
+    rdfs:label "Deposit backed loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review ;
+    ns1:requires atlas:Security%20review .
+
+atlas:Device%20confirmation a atlas:Concept ;
+    rdfs:label "Device confirmation" ;
+    ns1:uses atlas:Mobile%20Proof .
+
+atlas:Dispense%20record a atlas:Concept ;
+    rdfs:label "Dispense record" ;
+    ns1:checked%20by atlas:ATM%20Operations .
+
+atlas:Fixed%20term%20deposit a atlas:Topic ;
+    rdfs:label "Fixed term deposit" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Deposits ;
+    ns1:enquiry%20routed%20to atlas:Deposit%20Services ;
+    ns1:requires atlas:Maturity%20review .
+
+atlas:Flexible%20rewards%20credit%20card a atlas:Topic ;
+    rdfs:label "Flexible rewards credit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products ;
+    ns1:focuses%20on atlas:Selected%20categories .
+
+atlas:Guardian%20authority a atlas:Concept ;
+    rdfs:label "Guardian authority" ;
+    ns1:checked%20by atlas:Guardianship%20Review .
+
+atlas:Home%20finance a atlas:Topic ;
+    rdfs:label "Home finance" ;
+    ns1:classified%20under atlas:Islamic%20retail%20%2F%20Cards%20and%20finance ;
+    ns1:enquiry%20routed%20to atlas:Alternative%20Finance%20Review ;
+    ns1:requires atlas:Alternative%20contract%20review .
+
+atlas:Home%20loan a atlas:Topic ;
+    rdfs:label "Home loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Mortgage%20Review ;
+    ns1:may%20involve atlas:Mortgage%20application .
+
+atlas:Loan%20top%20up a atlas:Topic ;
+    rdfs:label "Loan top up" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review ;
+    ns1:requires atlas:Personal%20credit%20review .
+
+atlas:Mandate%20review a atlas:Concept ;
+    rdfs:label "Mandate review" ;
+    ns1:checked%20by atlas:Guardianship%20Review .
+
+atlas:Maturity%20review a atlas:Concept ;
+    rdfs:label "Maturity review" ;
+    ns1:checked%20by atlas:Deposit%20Services .
+
+atlas:Mobile%20banking a atlas:Topic ;
+    rdfs:label "Mobile banking" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Service%20channels ;
+    ns1:enquiry%20routed%20to atlas:Digital%20Access ;
+    ns1:may%20require atlas:New%20device%20registration .
+
+atlas:Mortgage%20document%20query a atlas:Concept ;
+    rdfs:label "Mortgage document query" ;
+    ns1:coordinated%20by atlas:Relationship%20Manager .
+
+atlas:Onboarding%20review a atlas:Concept ;
+    rdfs:label "Onboarding review" ;
+    ns1:handled%20by atlas:Account%20Opening .
+
+atlas:Partner%20points%20credit%20card a atlas:Topic ;
+    rdfs:label "Partner points credit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products ;
+    ns1:focuses%20on atlas:Partner%20points .
+
+atlas:Payee%20confirmation a atlas:Concept ;
+    rdfs:label "Payee confirmation" ;
+    ns1:uses atlas:Mobile%20Proof .
+
+atlas:Personal%20loan a atlas:Topic ;
+    rdfs:label "Personal loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review ;
+    ns1:requires atlas:Personal%20credit%20review .
+
+atlas:Posted%20purchase a atlas:Concept ;
+    rdfs:label "Posted purchase" ;
+    ns1:checked%20by atlas:Card%20Servicing .
+
+atlas:Profile%20review a atlas:Concept ;
+    rdfs:label "Profile review" ;
+    ns1:handled%20by atlas:Relationship%20Services .
+
+atlas:Qualifying%20category a atlas:Concept ;
+    rdfs:label "Qualifying category" ;
+    ns1:checked%20by atlas:Rewards%20Operations .
+
+atlas:Recognised%20payroll a atlas:Concept ;
+    rdfs:label "Recognised payroll" ;
+    ns1:verified%20by atlas:Payroll%20Operations .
+
+atlas:Salary%20advance a atlas:Topic ;
+    rdfs:label "Salary advance" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:distinct%20from atlas:Payroll%20credit ;
+    ns1:enquiry%20routed%20to atlas:Lending%20Review .
+
+atlas:Security%20review a atlas:Concept ;
+    rdfs:label "Security review" ;
+    ns1:assessed%20by atlas:Lending%20Review .
+
+atlas:Submitted%20transfer a atlas:Concept ;
+    rdfs:label "Submitted transfer" ;
+    ns1:reviewed%20by atlas:Payment%20Operations .
+
+atlas:Targeted%20invitation a atlas:Concept ;
+    rdfs:label "Targeted invitation" ;
+    ns1:reviewed%20by atlas:Campaign%20Review .
+
+atlas:Travel%20credit%20card a atlas:Topic ;
+    rdfs:label "Travel credit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products ;
+    ns1:focuses%20on atlas:Travel%20privileges .
+
+atlas:Vehicle%20loan a atlas:Topic ;
+    rdfs:label "Vehicle loan" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Borrowing ;
+    ns1:enquiry%20routed%20to atlas:Vehicle%20Finance ;
+    ns1:requires atlas:Vehicle%20purchase%20review .
+
+atlas:Vehicle%20purchase%20review a atlas:Concept ;
+    rdfs:label "Vehicle purchase review" ;
+    ns1:assessed%20by atlas:Vehicle%20Finance .
+
+atlas:Verified%20offer%20window a atlas:Concept ;
+    rdfs:label "Verified offer window" ;
+    ns1:checked%20by atlas:Campaign%20Review .
+
+ns1:focuses%20on a owl:ObjectProperty ;
+    rdfs:label "focuses on" .
+
+ns1:may%20involve a owl:ObjectProperty ;
+    rdfs:label "may involve" .
+
+atlas:ATM%20Operations a atlas:Team ;
+    rdfs:label "ATM Operations" .
+
+atlas:Account%20Operations a atlas:Team ;
+    rdfs:label "Account Operations" .
+
+atlas:Add%20a%20payee a atlas:Concept ;
+    rdfs:label "Add a payee" ;
+    ns1:coordinated%20by atlas:Payments%20Experience ;
+    ns1:requires atlas:Payee%20confirmation .
+
+atlas:Domestic%20transfer a atlas:Topic ;
+    rdfs:label "Domestic transfer" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Transfers ;
+    ns1:enquiry%20routed%20to atlas:Payments%20Experience ;
+    ns1:may%20become atlas:Submitted%20transfer ;
+    ns1:may%20require atlas:Add%20a%20payee .
+
+atlas:Existing%20to%20bank a atlas:Concept ;
+    rdfs:label "Existing to bank" ;
+    ns1:may%20receive atlas:Targeted%20invitation ;
+    ns1:requires atlas:Profile%20review .
+
+atlas:File%20submission a atlas:Concept ;
+    rdfs:label "File submission" ;
+    ns1:matched%20by atlas:Document%20Operations ;
+    ns1:may%20satisfy atlas:Document%20requirement .
+
+atlas:Islamic%20retail a atlas:Segment ;
+    rdfs:label "Islamic retail" .
+
+atlas:Minor%20savings a atlas:Topic ;
+    rdfs:label "Minor savings" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Guardianship%20Review ;
+    ns1:may%20transition%20through atlas:Mandate%20review ;
+    ns1:requires atlas:Guardian%20authority .
+
+atlas:Mortgage%20Review a atlas:Team ;
+    rdfs:label "Mortgage Review" .
+
+atlas:Mortgage%20application a atlas:Concept ;
+    rdfs:label "Mortgage application" ;
+    ns1:contains atlas:Document%20requirement ;
+    ns1:may%20generate atlas:Mortgage%20document%20query .
+
+atlas:New%20device%20registration a atlas:Concept ;
+    rdfs:label "New device registration" ;
+    ns1:coordinated%20by atlas:Digital%20Access ;
+    ns1:requires atlas:Device%20confirmation .
+
+atlas:Rewards%20Operations a atlas:Team ;
+    rdfs:label "Rewards Operations" .
+
+atlas:Savings%20account a atlas:Topic ;
+    rdfs:label "Savings account" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Account%20Opening ;
+    ns1:may%20follow atlas:Adult%20holder%20review ;
+    ns1:supports atlas:Flexible%20saving .
+
+atlas:Service%20Coordinator a atlas:Team ;
+    rdfs:label "Service Coordinator" .
+
+atlas:Vehicle%20Finance a atlas:Team ;
+    rdfs:label "Vehicle Finance" .
+
+ns1:may%20require a owl:ObjectProperty ;
+    rdfs:label "may require" .
+
+ns1:uses a owl:ObjectProperty ;
+    rdfs:label "uses" .
+
+atlas:Card%20application%20review a atlas:Concept ;
+    rdfs:label "Card application review" ;
+    ns1:assessed%20by atlas:Card%20Products .
+
+atlas:Cashback%20credit%20card a atlas:Topic ;
+    rdfs:label "Cashback credit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Products ;
+    ns1:may%20earn atlas:Purchase%20cashback ;
+    ns1:may%20require atlas:Card%20activation ;
+    ns1:requires atlas:Card%20application%20review .
+
+atlas:Debit%20posting a atlas:Concept ;
+    rdfs:label "Debit posting" ;
+    ns1:checked%20by atlas:Account%20Operations .
+
+atlas:New%20to%20bank a atlas:Concept ;
+    rdfs:label "New to bank" ;
+    ns1:requires atlas:Onboarding%20review .
+
+atlas:Payroll%20file%20service a atlas:Topic ;
+    rdfs:label "Payroll file service" ;
+    ns1:classified%20under atlas:Business%20%2F%20Cash%20management ;
+    ns1:enquiry%20routed%20to atlas:Payroll%20Operations ;
+    ns1:may%20generate atlas:Payroll%20credit .
+
+atlas:Personal%20%2F%20Service%20tiers a atlas:ProductFamily ;
+    rdfs:label "Personal / Service tiers" ;
+    ns1:serves atlas:Personal .
+
+atlas:Purchase%20cashback a atlas:Concept ;
+    rdfs:label "Purchase cashback" ;
+    ns1:checked%20by atlas:Rewards%20Operations ;
+    ns1:requires atlas:Posted%20purchase,
+        atlas:Qualifying%20category .
+
+atlas:Relationship%20Manager a atlas:Team ;
+    rdfs:label "Relationship Manager" ;
+    ns1:may%20request atlas:Specialist%20review .
+
+atlas:Salary%20account a atlas:Topic ;
+    rdfs:label "Salary account" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Payroll%20Operations ;
+    ns1:may%20be%20linked%20to atlas:Joining%20offer ;
+    ns1:requires%20check%20of atlas:Payroll%20credit ;
+    ns1:uses atlas:Current%20account .
+
+atlas:Segment a owl:Class .
+
+atlas:Withdrawal%20complaint a atlas:Concept ;
+    rdfs:label "Withdrawal complaint" ;
+    ns1:concerns atlas:Withdrawal%20attempt ;
+    ns1:coordinated%20by atlas:Contact%20Centre ;
+    ns1:may%20require%20review%20by atlas:Disputes .
+
+ns1:assessed%20by a owl:ObjectProperty ;
+    rdfs:label "assessed by" .
+
+ns1:coordinated%20by a owl:ObjectProperty ;
+    rdfs:label "coordinated by" .
+
+atlas:Card%20activation a atlas:Concept ;
+    rdfs:label "Card activation" ;
+    ns1:owned%20by atlas:Card%20Servicing ;
+    ns1:uses atlas:Mobile%20Proof .
+
+atlas:Contact%20Centre a atlas:Team ;
+    rdfs:label "Contact Centre" .
+
+atlas:Current%20account a atlas:Topic ;
+    rdfs:label "Current account" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Accounts ;
+    ns1:enquiry%20routed%20to atlas:Account%20Opening ;
+    ns1:may%20be%20linked%20to atlas:Debit%20card ;
+    ns1:supports atlas:Everyday%20payments .
+
+atlas:Debit%20card a atlas:Topic ;
+    rdfs:label "Debit card" ;
+    ns1:classified%20under atlas:Personal%20%2F%20Cards ;
+    ns1:enquiry%20routed%20to atlas:Card%20Servicing ;
+    ns1:may%20be%20used%20for atlas:Withdrawal%20attempt ;
+    ns1:may%20require atlas:Card%20activation .
+
+atlas:Guardianship%20Review a atlas:Team ;
+    rdfs:label "Guardianship Review" .
+
+atlas:Joining%20offer a atlas:Concept ;
+    rdfs:label "Joining offer" ;
+    ns1:requires atlas:New%20to%20bank,
+        atlas:Recognised%20payroll,
+        atlas:Verified%20offer%20window ;
+    ns1:reviewed%20by atlas:Campaign%20Review .
+
+atlas:Personal%20credit%20review a atlas:Concept ;
+    rdfs:label "Personal credit review" ;
+    ns1:assessed%20by atlas:Lending%20Review ;
+    ns1:may%20consider atlas:Payroll%20credit .
+
+atlas:Withdrawal%20attempt a atlas:Concept ;
+    rdfs:label "Withdrawal attempt" ;
+    ns1:may%20have atlas:Debit%20posting,
+        atlas:Dispense%20record .
+
+ns1:reviewed%20by a owl:ObjectProperty ;
+    rdfs:label "reviewed by" .
+
+atlas:Document%20requirement a atlas:Concept ;
+    rdfs:label "Document requirement" ;
+    ns1:assessed%20by atlas:Mortgage%20Review .
+
+atlas:Mobile%20Proof a atlas:Concept ;
+    rdfs:label "Mobile Proof" ;
+    ns1:owned%20by atlas:Identity%20Platform .
+
+atlas:Campaign%20Review a atlas:Team ;
+    rdfs:label "Campaign Review" .
+
+atlas:Digital%20Access a atlas:Team ;
+    rdfs:label "Digital Access" .
+
+atlas:Payroll%20Operations a atlas:Team ;
+    rdfs:label "Payroll Operations" .
+
+atlas:Relationship%20Services a atlas:Team ;
+    rdfs:label "Relationship Services" .
+
+atlas:Payroll%20credit a atlas:Concept ;
+    rdfs:label "Payroll credit" ;
+    ns1:checked%20by atlas:Payroll%20Operations .
+
+atlas:Personal%20%2F%20Investments a atlas:ProductFamily ;
+    rdfs:label "Personal / Investments" ;
+    ns1:serves atlas:Personal .
+
+atlas:Personal%20%2F%20Transfers a atlas:ProductFamily ;
+    rdfs:label "Personal / Transfers" ;
+    ns1:serves atlas:Personal .
+
+atlas:Account%20Opening a atlas:Team ;
+    rdfs:label "Account Opening" .
+
+atlas:Business a atlas:Segment ;
+    rdfs:label "Business" .
+
+atlas:Card%20Servicing a atlas:Team ;
+    rdfs:label "Card Servicing" .
+
+atlas:Payments%20Experience a atlas:Team ;
+    rdfs:label "Payments Experience" .
+
+atlas:Wealth%20Services a atlas:Team ;
+    rdfs:label "Wealth Services" .
+
+atlas:Trade%20Services a atlas:Team ;
+    rdfs:label "Trade Services" .
+
+atlas:Treasury%20Desk a atlas:Team ;
+    rdfs:label "Treasury Desk" .
+
+atlas:Business%20%2F%20Trade%20services a atlas:ProductFamily ;
+    rdfs:label "Business / Trade services" ;
+    ns1:serves atlas:Business .
+
+atlas:Business%20%2F%20Treasury a atlas:ProductFamily ;
+    rdfs:label "Business / Treasury" ;
+    ns1:serves atlas:Business .
+
+atlas:Islamic%20retail%20%2F%20Cards%20and%20finance a atlas:ProductFamily ;
+    rdfs:label "Islamic retail / Cards and finance" ;
+    ns1:serves atlas:Islamic%20retail .
+
+atlas:Personal%20%2F%20Accounts a atlas:ProductFamily ;
+    rdfs:label "Personal / Accounts" ;
+    ns1:serves atlas:Personal .
+
+atlas:Personal%20%2F%20Service%20channels a atlas:ProductFamily ;
+    rdfs:label "Personal / Service channels" ;
+    ns1:serves atlas:Personal .
+
+atlas:Business%20Onboarding a atlas:Team ;
+    rdfs:label "Business Onboarding" .
+
+atlas:Protection%20Services a atlas:Team ;
+    rdfs:label "Protection Services" .
+
+atlas:Transaction%20Services a atlas:Team ;
+    rdfs:label "Transaction Services" .
+
+ns1:checked%20by a owl:ObjectProperty ;
+    rdfs:label "checked by" .
+
+atlas:Business%20%2F%20Operating%20accounts a atlas:ProductFamily ;
+    rdfs:label "Business / Operating accounts" ;
+    ns1:serves atlas:Business .
+
+atlas:Personal%20%2F%20Deposits a atlas:ProductFamily ;
+    rdfs:label "Personal / Deposits" ;
+    ns1:serves atlas:Personal .
+
+atlas:Personal%20%2F%20Protection a atlas:ProductFamily ;
+    rdfs:label "Personal / Protection" ;
+    ns1:serves atlas:Personal .
+
+atlas:Alternative%20Finance%20Review a atlas:Team ;
+    rdfs:label "Alternative Finance Review" .
+
+atlas:Card%20Products a atlas:Team ;
+    rdfs:label "Card Products" .
+
+atlas:Deposit%20Services a atlas:Team ;
+    rdfs:label "Deposit Services" .
+
+atlas:Business%20%2F%20Cash%20management a atlas:ProductFamily ;
+    rdfs:label "Business / Cash management" ;
+    ns1:serves atlas:Business .
+
+atlas:Alternative%20Account%20Services a atlas:Team ;
+    rdfs:label "Alternative Account Services" .
+
+atlas:Commercial%20Credit a atlas:Team ;
+    rdfs:label "Commercial Credit" .
+
+atlas:Lending%20Review a atlas:Team ;
+    rdfs:label "Lending Review" .
+
+atlas:Personal a atlas:Segment ;
+    rdfs:label "Personal" .
+
+atlas:ProductFamily a owl:Class .
+
+ns1:requires a owl:ObjectProperty ;
+    rdfs:label "requires" .
+
+ns1:serves a owl:ObjectProperty ;
+    rdfs:label "serves" ;
+    rdfs:subPropertyOf skos:broader .
+
+atlas:Business%20%2F%20Commercial%20lending a atlas:ProductFamily ;
+    rdfs:label "Business / Commercial lending" ;
+    ns1:serves atlas:Business .
+
+atlas:Islamic%20retail%20%2F%20Accounts%20and%20deposits a atlas:ProductFamily ;
+    rdfs:label "Islamic retail / Accounts and deposits" ;
+    ns1:serves atlas:Islamic%20retail .
+
+atlas:Personal%20%2F%20Borrowing a atlas:ProductFamily ;
+    rdfs:label "Personal / Borrowing" ;
+    ns1:serves atlas:Personal .
+
+atlas:Personal%20%2F%20Cards a atlas:ProductFamily ;
+    rdfs:label "Personal / Cards" ;
+    ns1:serves atlas:Personal .
+
+atlas:Institutional%20Coverage a atlas:Team ;
+    rdfs:label "Institutional Coverage" .
+
+atlas:Corporate%20%2F%20Institutional%20services a atlas:ProductFamily ;
+    rdfs:label "Corporate / Institutional services" ;
+    ns1:serves atlas:Corporate .
+
+atlas:Alternative%20Business%20Review a atlas:Team ;
+    rdfs:label "Alternative Business Review" .
+
+atlas:Islamic%20business%20%2F%20Commercial%20finance a atlas:ProductFamily ;
+    rdfs:label "Islamic business / Commercial finance" ;
+    ns1:serves atlas:Islamic%20business .
+
+atlas:Team a owl:Class .
+
+atlas:Concept a owl:Class .
+
+atlas:Topic a owl:Class .
+
+ns1:classified%20under a owl:ObjectProperty ;
+    rdfs:label "classified under" ;
+    rdfs:subPropertyOf skos:broader .
+
+ns1:enquiry%20routed%20to a owl:ObjectProperty ;
+    rdfs:label "enquiry routed to" .

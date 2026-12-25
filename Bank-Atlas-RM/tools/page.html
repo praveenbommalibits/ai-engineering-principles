@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ATLAS ONE · Enterprise Banking Intelligence Platform</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#19324e;background:#f2f5f8;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:#102741;color:white;border-top:4px solid #2eb4a0}.wrap,main{max-width:1230px;margin:auto;width:94%}.wrap,.row,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}.wrap{padding:17px 0}.logo{display:flex;gap:12px;align-items:center}.logo b{white-space:nowrap;font-size:21px;letter-spacing:-.5px}.logo svg{width:40px;height:40px}.logo span{border-left:1px solid #5a6f84;color:#ccdaeb;padding-left:13px}.demo{color:#a9ebdf;font-size:13px}
+nav{justify-content:flex-start;padding:14px 0;border-bottom:1px solid #d1dde7}button,select,input{font:inherit;font-size:14px;border-radius:9px;color:#24456a;background:white;border:1px solid #c9d7e3;padding:8px 13px;min-width:0;max-width:100%}button{font-weight:600;cursor:pointer;text-align:left}button:hover{background:#eaf2fa}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e49c35;outline-offset:2px}nav button{background:transparent;border-color:transparent}button[aria-pressed=true],.primary{background:#204771;color:white;border-color:#204771}.primary:hover{background:#163a62}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,3vw,37px);letter-spacing:-1px;line-height:1.2;margin:24px 0 8px}h2{font-size:21px;letter-spacing:-.5px;line-height:1.26;margin-bottom:9px}h3{font-size:16px;margin:13px 0 6px}p{margin:6px 0 12px}.sub,.muted,small{color:#50667e}.sub{margin-bottom:20px}.sub,small{font-size:14px}
+.grid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:17px;align-items:start}aside,.box{border-radius:15px;background:white;border:1px solid #dce4eb;padding:19px;min-width:0;box-shadow:0 4px 18px #0b2d4d04}
+aside{padding:12px}aside button{display:block;width:100%;border-color:transparent;padding:12px 10px;margin:3px 0;line-height:1.38}aside button span{display:block;font-size:12px;font-weight:400;margin-top:5px;opacity:.86}aside .tag{padding:6px 10px}.tag{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1.1px;color:#4c6686}
+.steps,.chips{display:flex;flex-wrap:wrap;gap:6px}.steps button,.chips button,.copy{font-size:13px;padding:6px 10px}
+.ask{background:#eef1fd;color:#253d74;padding:14px 16px;border-radius:12px;margin:14px 0}.ask p,.draft p{margin-bottom:0}
+.answer{font-weight:550;font-size:16px;margin:13px 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:13px;align-items:start}
+.list button{width:100%;margin:0 0 7px;padding:10px 12px;color:#1b3656;font-weight:450}
+.list button[aria-pressed=true]{background:#f0f9f6;color:#133b39;border:1px solid #53a698;box-shadow:inset 3px 0 #198577}
+.list b{color:#20436c}.list span{font-size:12px;color:#126759;font-weight:650}.list p{font-size:13px;margin:4px 0 0}
+.graph{background:#f7f9fc;border:1px solid #d8e3ee;padding:13px;border-radius:12px;min-width:0}
+.art{border-radius:10px;background:#fff;margin-top:10px;padding:5px}.art svg{width:100%;height:auto;display:block;margin:auto;max-height:260px}.art text{font-family:Arial,sans-serif}
+details{margin-top:10px}summary{cursor:pointer;color:#264c74;font-weight:600;font-size:13px}.edge{padding:9px 0;font-size:13px;border-bottom:1px solid #dae3ee}.edge:last-child{border:0}.edge em{color:#475f77;font-style:normal;display:block;margin-top:3px}
+.edge strong{color:#314ca1}.out{color:#844810;background:#fff1d8;border-radius:8px;padding:8px;font-size:13px;margin:8px 0}
+.draft{margin:14px 0;padding:14px;background:#e7f7f0;border-left:4px solid #148471;color:#174f45;border-radius:9px}.draft .tag{color:#175a4d}
+footer{font-size:13px;color:#51687f;padding:20px 0 35px}a{color:#265a95}#area:focus{outline:0}.pill{background:#e7edf4;padding:5px 10px;font-size:12px;border-radius:16px;color:#2a5273;font-weight:600}
+.find{display:grid;grid-template-columns:1.5fr 1fr;gap:10px;margin:0 0 12px}.scroll{max-height:570px;overflow:auto;margin-top:8px}.catalogue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;align-items:start}.rule label{display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:5px}.rule select{max-width:52%}
+.skill{border-top:1px solid #dbe5ee;padding:14px 0}.skill h3{margin-top:0}.field{background:#f2f6fb;padding:12px;border-radius:10px;max-height:210px;overflow:auto;white-space:pre-wrap;margin:9px 0 17px;font-size:14px}.setup{max-width:910px}.setup li{margin:6px 0}
+@media(max-width:1020px){.grid{grid-template-columns:216px minmax(0,1fr)}.split{grid-template-columns:1fr}aside button{font-size:13px}}
+@media(max-width:710px){.grid,.catalogue{grid-template-columns:minmax(0,1fr)}aside{display:flex;overflow:auto;padding:8px;scrollbar-width:thin}aside button{min-width:180px}aside .tag{display:none}.wrap{padding:11px 0}.logo span{font-size:12px;line-height:1.3}.logo{gap:8px}.logo svg{flex-shrink:0;width:32px}.logo b{font-size:18px}nav{gap:3px;padding:10px 0}nav button{padding:7px 9px;font-size:13px}.box{padding:13px}.scroll{max-height:200px}.find{grid-template-columns:1fr}h1{margin-top:17px}.demo{font-size:12px}.rule select{width:50%}.graph{padding:10px}.art svg{max-height:320px}}
+</style></head>
+<body><header><div class="wrap"><div class="logo"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 9L31 19 9 31 8 9M8 9L19 20 9 31M19 20L31 19" stroke="#6ad9c1" stroke-width="2"/><g fill="#69d5bf"><circle cx="8" cy="9" r="4"/><circle cx="31" cy="19" r="5"/><circle cx="9" cy="31" r="4"/></g><circle cx="19" cy="20" r="3" fill="white"/></svg><b>ATLAS ONE</b><span>Enterprise Banking Intelligence Platform</span></div><div class="demo">Relationship Manager pilot · Fictional data</div></div></header>
+<main><nav><button data-mode="0">RM conversations</button><button data-mode="1">Explore products</button><button data-mode="2">Check an offer</button><button data-mode="3">Eight skills</button><button data-mode="4">Set up in Copilot</button><button data-mode="5">Bank-wide vision</button></nav><div id="area" tabindex="-1"></div><footer><strong>One Bank. Connected Knowledge. Collective Intelligence.</strong><br>All roles, conditions and handoffs are simulated. These examples cannot confirm policy, eligibility or a transaction. Only an employee can review and act.</footer></main>
+<script>
+const data=__DATA__;
+let mode=0,ci=0,step=0,selected=0,topic='A03',lookup='',segment='',texts=[];
+const $=id=>document.getElementById(id),products=Object.values(data.products);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function button(attr,i,label,state=false,cls=''){return `<button class="${cls}" data-${attr}="${i}" aria-pressed="${state}">${label}</button>`}
+function copy(value,label='Copy'){const i=texts.push(value)-1;return `<button class="copy" data-copy="${i}">${label}</button>`}
+function heading(a,b){return `<h1>${a}</h1><p class="sub">${b}</p>`}
+function link(id){const [a,b,c,n]=data.edges[id];return `<div class="edge">${esc(a)} <strong>— ${esc(b)} [${id}] →</strong> ${esc(c)}<em>${esc(n)}</em></div>`}
+function graph(row){
+ const [label,owner,check,ids]=row;
+ const chosen=ids.split(' '),active=chosen.filter(x=>!x.startsWith('!')),hidden=chosen.filter(x=>x.startsWith('!'));
+ return `<div class="row"><span class="tag">Relationship map</span><b>${label}</b></div><div class="art">${data.graphs[ids]}</div>${hidden.map(x=>'<div class="out">Excluded ['+x.slice(1)+'] · '+esc(data.edges[x.slice(1)][3])+'</div>').join('')}<details><summary>Read ${active.length} active link${active.length===1?'':'s'} and scope</summary>${active.map(link).join('')}</details>`;
+}
+function conversation(){
+ const c=data.stories[ci],t=c.turns[step];
+ return heading('One customer. Several questions.','You are the employee. Choose a call, then select an issue to see why it goes to that team. These are prepared examples. In Copilot, ask in your own words.')+
+ `<div class="grid"><aside><div class="tag">Practice calls</div>${data.stories.map((v,i)=>button('case',i,v.title+'<span>'+v.sub+'</span>',ci===i)).join('')}</aside><div class="box">
+ <div class="row"><div class="steps">${c.turns.map((t,i)=>button('step',i,(i+1)+' · '+(['First question','New evidence','Follow-up'][i]),step===i)).join('')}</div><span class="pill">${c.role}</span></div>
+ <div class="ask"><div class="row"><b>Employee → ATLAS ONE</b>${copy(t.q,'Copy question')}</div><p>${t.q}</p></div>
+ <div class="tag">Simulation · Sample reply</div><p class="answer">${t.answer}</p>
+ <div class="split"><div class="list" id="issues">${t.rows.map(([a,b,c],i)=>button('row',i,`<div class="row"><b>${a}</b><span>${b}</span></div><p>${c}</p>`,selected===i)).join('')}</div><div class="graph" aria-live="polite" id="graph">${graph(t.rows[selected])}</div></div>
+ <div class="draft"><span class="tag">Customer draft · Human review</span><p>${t.draft}</p></div>
+ <div class="row">${button('product',c.topic,'Explore '+data.products[c.topic].name.toLowerCase())}${step<c.turns.length-1?button('step',step+1,'Show next interaction →',false,'primary'):button('step',0,'Start again')}</div></div></div>`;
+}
+const aliases={child:'minor',kid:'minor',junior:'minor',wages:'salary',auto:'vehicle',checking:'current',atm:'cash machine',mortgage:'home loan',handset:'mobile',cards:'card',loans:'loan'};
+function catalogue(){
+ return heading('Explore the product map',products.length+' generic product and service topics. Use this for discovery and referrals. Named brands, real prices and approval rules are excluded.')+
+ `<div class="find"><input type="search" id="look" aria-label="Search for a product or service" placeholder="Try salary, cashback, child, mortgage or trade" value="${esc(lookup)}"><select id="seg" aria-label="Segment"><option value="">All segments</option>${[...new Set(products.map(p=>p.segment))].map(s=>'<option '+(s===segment?'selected':'')+'>'+s+'</option>').join('')}</select></div><div class="catalogue"><div class="box"><div class="tag" id="count"></div><div class="list scroll" id="results"></div></div><div class="box" id="record" aria-live="polite"></div></div>`
+}
+function filter(choose=false){
+ const words=lookup.toLowerCase().replace('cash back','cashback').trim().split(/\s+/).map(x=>aliases[x]||x);
+ const found=products.filter(p=>(!segment||p.segment===segment)&&words.every(w=>Object.values(p).join(' ').toLowerCase().includes(w)));
+ if(choose||!found.find(p=>p.id===topic))topic=found[0]?.id||'';
+ $('count').textContent=found.length+' topics found';
+ $('results').innerHTML=found.map(p=>button('record',p.id,p.id+' · '+p.name+'<p>'+p.segment+' / '+p.family+'</p>',p.id===topic)).join('');
+ const p=data.products[topic];
+ if(!p){$('record').innerHTML='<h2>No verified match</h2>Try a broader category. Never invent a product or owner.';return}
+ const neighbours=Object.keys(data.edges).filter(id=>!id.includes('.')&&[data.edges[id][0],data.edges[id][2]].includes(p.name));
+ const sample=data.stories.findIndex(c=>c.topic===topic);
+ $('record').innerHTML=`<div class="tag">${p.id} · ${p.segment}</div><h2>${p.name}</h2><p>${p.goal}</p><div class="draft"><b>First product desk · ${p.owner}</b><p>${p.ask}</p></div><div class="tag">Family and routing</div>${link(p.id+'.T')}${link(p.id+'.O')}${neighbours.length?'<h3>Connected relationships</h3>'+neighbours.map(link).join(''):'<p class="muted">Discovery and referral only. Ask the specialist for current terms.</p>'}<div class="row">${sample>=0?button('case',sample,'Open example call'):''}${copy('I am the RM. Help me explain the purpose of '+p.name+' ('+p.id+'). Which fact should I check first, and who owns it? Show the relationship map.','Copy RM question')}</div>`;
+}
+function offer(){
+ return heading('What changes if one fact changes?','Change the fictional inputs. The joining offer and the ordinary cashback screen are independent. This local illustration does not run Copilot.')+
+ `<div class="catalogue"><div class="box rule"><h2>Fictional inputs</h2>${['Relationship at offer date','Recognised payroll','Offer window verified','Purchase posted','Category qualifies'].map((s,i)=>'<label>'+s+'<select id="f'+i+'">'+(i?['Yes','No','Unknown','Conflict']:['ETB','NTB','Unknown','Conflict']).map(x=>'<option>'+x+'</option>').join('')+'</select></label>').join('')}<hr><small>ETB means existing to bank. NTB means new to bank. A first salary transfer does not by itself change relationship status.</small></div><div class="box" id="outcomes" aria-live="polite"></div></div>`
+}
+function calculate(){
+ const [r,p,w,x,y]=Array.from({length:5},(_,i)=>$('f'+i).value);
+ const result=v=>v.includes('Conflict')?'Conflict':v.some(x=>['No','ETB'].includes(x))?'Excluded':v.includes('Unknown')?'Unverified':'Supported for review';
+ const card=(title,v,ids,owner)=>`<h2>${title}</h2><div class="${result(v).startsWith('Supported')?'draft':'out'}"><b>${result(v)}</b> · ${owner}</div>${ids.map((id,i)=>'<div class="edge"><strong>'+id+'</strong> · '+data.edges[id][2]+' · '+v[i]+'</div>').join('')}`;
+ texts=[];
+ $('outcomes').innerHTML=card('Salary joining offer',[r,p,w],['Y06','Y07','Y08'],'Campaign Review')+'<br>'+card('Ordinary purchase cashback',[x,y],['C21','C22'],'Rewards Operations')+'<p>No approval, payout or entitlement follows. Other invitations have their own terms.</p>'+copy(`Run two evidence checks separately. Relationship at offer date = ${r}. Recognised payroll = ${p}. Offer window verified = ${w}. Separate ordinary cashback purchase posted = ${x}. Category qualifies = ${y}. Which conditions are supported? Show the graph for each.`,'Copy this test for Copilot')
+}
+const skills=[
+['split-enquiry','Separate independent questions and holders.','Which issues can we resolve in parallel?'],
+['product-finder','Find up to four generic matches from the catalogue.','Find the account routes for an adult and a child.'],
+['evidence-check','Test six narrowly defined claims with explicit inputs.','Does an ETB client with verified payroll meet the NTB condition?'],
+['ontology-map','Draw registered links and explain missing evidence.','Draw Y02 and Y03. Mark payroll verification open.'],
+['case-to-test','Turn a changed condition into two proposed regression tests.','Create paired tests changing only customer relationship status.'],
+['compare-options','Compare purposes and review paths.','Compare cashback and travel cards without quoting terms.'],
+['dependency-impact','Identify potential shared dependencies.','Which other checks use Mobile Proof? Is an outage proven?'],
+['rm-handoff','Prepare an internal briefing for human review.','Draft a handoff with one question for each specialist.']];
+function packages(){
+ return heading('Eight skills, one employee conversation','Attach the individual ZIPs from the skills folder. Start with the first five. The other three add specialist tasks.')+
+ '<div class="box stack">'+skills.map(([n,a,q],i)=>`<div class="skill"><div class="row"><span class="pill">${i<5?'Core':'Extension'} · ${i+1}</span>${copy(q,'Copy test')}</div><h3>${n}.zip</h3><p>${a}</p><small>${q}</small></div>`).join('')+'</div>'
+}
+function setup(){
+ const field=(title,s)=>'<div class="row"><b>'+title+'</b>'+copy(s)+'</div><div class="field">'+esc(s)+'</div>';
+ return heading('Create a private test agent','Use the extracted RM kit. Keep the previous working agent available.')+
+ '<div class="box setup"><h2>1. Configure</h2><p>Open Microsoft 365 Copilot with your approved work account. Choose Agents &amp; Skills → New agent → Configure. Copy the three fields below.</p>'+field('Name','ATLAS ONE')+field('Description','Enterprise Banking Intelligence Platform · Relationship Manager pilot. Separate customer questions, check evidence, map relationships and draft one reply for human review. Use fictional details only.')+field('Instructions · '+data.instructions.length+' characters',data.instructions)+
+ '<h2>2. Knowledge</h2><p>Upload only <b>02-RM-Register.txt</b>. It includes the previous 29 links. Keep web search and unrelated sources off. Enable Only use specified sources if available. This is the only Knowledge file for this build.</p><h2>3. Skills</h2><p>Expand Skills → Add. Upload the individual ZIPs from skills one by one. Review files first. Enable Create documents, charts, and code if available and permitted. If restricted, remove unavailable skill references and use the text map and manual review.</p><h2>4. Starter prompts</h2>'+data.starters.map(([n,q])=>field(n,q)).join('')+
+ '<h2>5. Test privately</h2>'+field('Register check','Show Y06, C21, H02, D03, M04 and W07 with exact direction and scope. What can each link never establish?')+'<p>Compare the answer with the register. Start a fresh chat. Try the mixed enquiry, correct one fact and verify that unrelated branches stay unchanged. Use the README test plan before Create or Update. Only share with authorised reviewers.</p></div>';
+}
+function vision(){
+ return heading('One Bank. Connected Knowledge. Collective Intelligence.', 'ATLAS ONE starts with the relationship manager. The longer-term goal is one place for employees to ask a question, with each department responsible for its own knowledge.')+
+ '<div class="catalogue"><section class="box"><div class="tag">Available in this simulation</div><h2>One fact, two departments</h2><p>A customer has moved their salary. Can the RM promise a loan?</p>'+
+ link('Y02')+link('Y03')+link('L28')+link('L21')+
+ '<div class="draft">Payroll Operations can verify a salary credit. Lending Review can consider it. Verifying a credit never approves a loan.</div>'+
+ button('case',0,'Try the mixed enquiry →',false,'primary')+'</section>'+
+ '<section class="box"><div class="tag">Proposed expansion · No live access</div><h2>What each department contributes</h2>'+
+ '<div class="edge"><strong>Approved knowledge</strong><p>Product teams maintain guidance with an owner, effective date, audience and review date.</p></div>'+
+ '<div class="edge"><strong>Shared ontology</strong><p>Operations links each service to the evidence it needs and the team that checks it. Other teams can reuse the same definitions.</p></div>'+
+ '<div class="edge"><strong>Reusable skills</strong><p>Technology tests a change against earlier cases. For example, a new joining offer should leave ordinary purchase cashback unchanged.</p></div>'+
+ '<div class="edge"><strong>Access and review</strong><p>Check employee permissions before retrieving information. Flag expired or conflicting guidance for the owner. Keep decisions with authorised staff.</p></div>'+
+ button('mode',3,'Explore the eight pilot skills →')+'</section></div>'
+}
+function render(move=true){
+ texts=[];
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.mode)===mode));
+ $('area').innerHTML=[conversation,catalogue,offer,packages,setup,vision][mode]();
+ if(mode===1){filter();$('look').oninput=e=>{lookup=e.target.value;filter(true)};$('seg').onchange=e=>{segment=e.target.value;filter(true)};$('results').querySelector('[aria-pressed="true"]')?.scrollIntoView({block:'nearest'})}
+ if(mode===2){calculate();document.querySelectorAll('select').forEach(s=>s.onchange=calculate)}
+ if(move){window.scrollTo(0,0);$('area').focus({preventScroll:true})}
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const a=b.dataset;
+ if(a.copy!==undefined){
+  let ok=false;const text=texts[+a.copy],old=b.textContent;
+  try{await navigator.clipboard.writeText(text);ok=true}catch{const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.top=0;document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch{}t.remove()}
+  if(!ok){const t=document.createElement('textarea');t.readOnly=true;t.value=text;b.after(t);t.select()}
+  b.textContent=ok?'Copied':'Select text';setTimeout(()=>b.textContent=old,1300);return
+ }
+ if('row' in a){selected=+a.row;document.querySelectorAll('[data-row]').forEach(r=>r.setAttribute('aria-pressed',r===b));$('graph').innerHTML=graph(data.stories[ci].turns[step].rows[selected]);if(innerWidth<1021)$('graph').scrollIntoView({block:'nearest'});return}
+ if('record' in a){topic=a.record;const pos=$('results').scrollTop;texts=[];filter();$('results').scrollTop=pos;if(innerWidth<=710)$('record').scrollIntoView({block:'start'});return}
+ if('mode' in a)mode=+a.mode;
+ if('case' in a){ci=+a.case;mode=0;step=selected=0}
+ if('step' in a){step=+a.step;selected=0}
+ if('product' in a){topic=a.product;mode=1;lookup=segment=''}
+ render()
+});
+render(false);
+</script></body></html>

@@ -1,0 +1,148 @@
+# Record groups are @segment|family|specialist|first check. Rows are ID|generic topic|purpose. Optional check and owner override the family defaults.
+@Personal|Accounts|Account Opening|Confirm holder type, purpose and onboarding status.
+A01|Current account|Day-to-day payments and incoming credits|Is the request about opening an account or recognising payroll?
+A02|Savings account|Flexible saving with access to funds|Who will own and operate the account?
+A03|Salary account|A current account used to receive pay|Has the employer payroll credit actually been recognised?|Payroll Operations
+A04|Minor savings|A guardian-led enquiry for a young holder|Has authority been verified for this specific holder and action?|Guardianship Review
+A05|Foreign currency account|Hold balances in another currency|Which currency and intended transaction type need review?
+A06|Precious metal account|Metal-denominated holdings enquiry|Clarify holding versus conversion. Refer for risk review.|Wealth Services
+@Personal|Deposits|Deposit Services|Check term, access before maturity and treatment on early exit.
+DP01|Sustainable savings|Sustainability-linked savings enquiry|Verify current product mandate before any sustainability claim.
+DP02|Fixed term deposit|Place a balance for a defined term
+DP03|Stepped deposit|Review a return structure with stages
+DP04|Priority stepped deposit|A staged deposit associated with a service tier|Verify tier and term independently.
+DP05|Recurring deposit|Regular instalments toward a savings goal|Check deposit schedule and missed instalment treatment.
+DP06|Bonus term deposit|Saving with a conditional bonus|Verify which conditions apply before quoting a bonus.
+DP07|Divisible term deposit|Access individual deposit units|Check unit and early-withdrawal rules.
+@Personal|Cards|Card Products|Distinguish a new application, an active card and a servicing issue.
+C01|Cashback credit card|Everyday spend with category-based rewards|Is this a new application, an ongoing reward or a joining incentive?
+C02|Travel credit card|Travel privileges and premium services|Check the relevant trip, benefit conditions and access requirements.
+C03|Flexible rewards credit card|A choice of reward categories|Which benefit and selection period are relevant?
+C04|Partner points credit card|Earn points in a partner loyalty programme|Verify correct loyalty linkage and posting period.
+C05|Debit card|Spend from a linked account or withdraw cash|Is the issue activation, access, a purchase or a withdrawal?|Card Servicing
+C06|Priority debit card|Tier-linked debit services|Confirm account, tier and card status.|Card Servicing
+C07|Additional card|Another holder on an existing facility|Verify holder authority and product scope.
+C08|Card instalment plan|Convert a qualifying purchase to instalments|Is the original purchase posted and what terms were offered?|Card Servicing
+C09|Card balance transfer|Review transfer of an existing card balance|Distinguish the facility enquiry from a payment transfer.
+C10|Card cash facility|A card-linked funding enquiry|Check the specific facility and disclosures before quoting costs.
+@Personal|Borrowing|Lending Review|Clarify borrowing purpose, application stage and the applicable review route.
+L01|Personal loan|General personal borrowing enquiry|Clarify new borrowing, refinancing or a top-up. Income evidence alone cannot decide a loan.
+L02|Short term loan|A shorter borrowing horizon|Verify purpose, term and applicable review route.
+L03|Deposit backed loan|Borrowing secured against a deposit|Verify deposit ownership, restrictions and security review.
+L04|Special programme loan|A designated lending programme|Refer to the authorised programme reviewer for scope.
+L05|Vehicle loan|New or used vehicle finance|Identify purchase type and application stage.|Vehicle Finance
+L06|Home loan|Property purchase or mortgage application|Is this a new enquiry or a document request on an existing application?|Mortgage Review
+L07|Loan refinancing|Transfer or replace borrowing|Check which facility is being refinanced.
+L08|Loan top up|Additional funds on an existing loan|An existing loan is not approval for extra borrowing.
+L09|Salary advance|Short-term access related to earned pay|Separate a borrowing request from a missing salary credit.
+@Personal|Transfers|Payments Experience|Check destination, first blocked step and whether Send was attempted.
+T01|Domestic transfer|Local account payment
+T02|Instant remittance|Fast cross-border payment enquiry
+T03|International transfer|Cross-border bank transfer
+T04|Recurring payment|Scheduled payment or standing instruction|Check schedule versus a particular submitted payment.
+@Personal|Investments|Wealth Services|Refer for suitability and risk review. Do not recommend an investment.
+I01|Digital investment portfolio|Managed portfolio enquiry
+I02|Securities dealing|Trading service enquiry
+I03|Investment funds|Pooled investment enquiry
+I04|Bonds and certificates|Fixed income or certificate enquiry
+@Personal|Protection|Protection Services|Clarify policy type, provider, coverage question and whether a claim is involved.
+P01|Travel cover|Travel-related protection
+P02|Regular premium plan|Longer term protection with recurring contributions
+P03|Single premium plan|Protection with one contribution
+P04|Term life cover|Protection for a specified period
+P05|Education plan|Longer term education funding
+P06|Pension plan|Retirement provision enquiry
+P07|Endowment plan|Maturity-linked protection enquiry
+@Personal|Service tiers|Relationship Services|Check current tier and approved criteria. Tier is distinct from ETB status.
+R01|Priority relationship|Enhanced service tier enquiry
+R02|Private relationship|Specialist relationship management enquiry
+@Personal|Service channels|Digital Access|Identify the exact channel and first incomplete step.
+U01|Mobile banking|Phone registration and digital access
+U02|Online banking|Browser banking access
+U03|Telephone banking|Remote servicing and support|Identify the service request without collecting authentication data.|Contact Centre
+U04|Cash machine service|Withdrawal and dispensing complaints|Separate machine evidence from ledger evidence.|Contact Centre
+U05|Open finance consent|Data sharing and consent enquiry|Check the scope and status through the approved process.|Consent Support
+U06|Repayment support|Difficulty meeting obligations|Route sensitively for human support without suggesting a new loan.|Customer Support
+@Islamic retail|Accounts and deposits|Alternative Account Services|Confirm the selected structure and its own terms. Never transfer conventional terms.
+IA01|Alternative current account|Day-to-day account enquiry
+IA02|Alternative currency account|Foreign currency holding
+IA03|Alternative savings account|Flexible saving
+IA04|Alternative sustainable savings|Sustainability-oriented enquiry
+IA05|Profit sharing deposit|A deposit with a profit-sharing structure
+IA06|Agency investment deposit|A deposit with an agency structure
+IA07|Alternative recurring deposit|Scheduled saving
+IA08|Alternative bonus deposit|Conditional deposit benefit
+IA09|Alternative stepped deposit|Staged deposit structure
+@Islamic retail|Cards and finance|Alternative Finance Review|Identify the specific contractual structure and route to its own reviewer.
+IC01|Alternative cashback card|Category rewards enquiry under a distinct card structure
+IC02|Alternative debit card|Linked account spending
+IL01|Personal finance|Personal funding enquiry
+IL02|Asset purchase finance|Vehicle purchase enquiry
+IL03|Deposit secured finance|Funding against an eligible deposit
+IL04|Home finance|Property finance enquiry
+@Business|Operating accounts|Business Onboarding|Check entity type, signatory authority and transactional needs.
+B01|Business operating account|Core company banking
+B02|Enhanced business package|Higher-service company account
+B03|Digital business account|Digital onboarding for a business
+B04|Business savings and deposits|Business surplus balances
+B05|Business agency deposit|Company agency investment deposit
+B06|Business credit card|Company expense facility
+B07|Business debit card|Spending from company funds
+@Business|Commercial lending|Commercial Credit|Clarify the funding purpose, business structure and existing facilities.
+B08|Business instalment lending|Scheduled business borrowing
+B09|Goods finance|Inventory procurement
+B10|Merchant receipts loan|Borrowing linked to merchant turnover
+B11|Fixed asset finance|Equipment or fixed asset purchase
+B12|Fleet finance|Multiple business vehicles
+B13|Commercial property finance|Operating premises enquiry
+B14|Working capital loan|Operating cycle funding
+B15|Cheque discounting|Liquidity against eligible instruments
+B16|Business overdraft|Short-term account liquidity
+@Business|Cash management|Transaction Services|Clarify payment type, entity authority and the process stage.
+B17|Payables management|Supplier payment processing
+B18|Receivables management|Collection and reconciliation
+B19|Liquidity management|Company cash positioning
+B20|Public sector collections|Government payment and collection services
+B21|Commercial escrow|Controlled commercial settlement
+B22|Insurance escrow|Segregated insurance-related settlement
+B23|Payroll file service|Employer batch salary payments|Separate employer file acceptance from an individual salary posting.|Payroll Operations
+B24|Merchant acquiring|Point of sale and electronic commerce acceptance
+@Business|Trade services|Trade Services|Identify trade instrument and document stage. Make no undertaking.
+B25|Trade guarantee|Guarantee issuance or servicing
+B26|Commodity finance|Funding commodity transactions
+B27|Import services|Trade instruments for purchases
+B28|Export services|Export collections and instruments
+B29|Receivables finance|Funding against invoices
+B30|Supply chain finance|Buyer and supplier funding programme
+@Business|Treasury|Treasury Desk|Refer for specialist scope and risk review. No pricing or transaction advice.
+B31|Foreign exchange|Corporate currency needs
+B32|Treasury deposits|Place surplus liquidity
+B33|Interest rate hedging|Interest exposure review
+B34|Commodity hedging|Commodity exposure review
+B35|Fixed income services|Bond and certificate access
+B36|Treasury investments|Investment service enquiry
+@Corporate|Institutional services|Institutional Coverage|Identify institutional mandate and authorised contact. Refer to a specialist.
+K01|Syndicated lending|Multi-lender facility
+K02|Debt capital markets|Debt issuance services
+K03|Institutional coverage|Financial institution services
+K04|Corporate purchase card|Procurement expense controls
+K05|Electronic banking channels|Corporate access and reporting
+K06|Institutional equities|Institutional investment services
+K07|Corporate advisory|Funding strategy enquiry
+K08|Project finance|Project-based facilities
+K09|Acquisition finance|Acquisition funding
+K10|Real estate development escrow|Controlled development receipts
+K11|Association escrow|Community association balances
+@Islamic business|Commercial finance|Alternative Business Review|Verify the entity mandate and precise structure with the designated specialist.
+IB01|Alternative operating account|Company operating balances
+IB02|Alternative business deposit|Company savings and investment deposits
+IB03|Alternative instalment finance|Business instalment funding
+IB04|Alternative merchant finance|Funding against merchant receipts
+IB05|Alternative project finance|Project facility enquiry
+IB06|Alternative real estate finance|Property facility enquiry
+IB07|Alternative acquisition finance|Purchase of a business
+IB08|Asset backed finance|Asset-secured borrowing enquiry
+IB09|Cost plus goods finance|Financing a goods purchase
+IB10|Alternative working capital|Operating cycle finance
+IB11|Profit rate management|Profit rate exposure review
+IB12|Investment certificates|Certificate issuance or investment enquiry

@@ -1,0 +1,5 @@
+---
+name: rm-handoff
+description: "Draft a cross-department referral, manager briefing or shift handover for an RM using the fictional case already in chat."
+---
+Write an internal brief for human review. Keep separate the customer goal, reported statements, supplied observations, unresolved gaps and withdrawn conclusions. For each live issue name one specialist and one exact question referencing the relevant row. Keep the RM as coordinator for mixed enquiries. Preserve W01 as the contact centre role in a withdrawal complaint. Escalate genuinely conflicting ownership under R16. For a referral-only request omit customer text. Otherwise add a separate short draft without internal IDs, team names, invented commitments or case numbers. Do not send, open, change, approve or promise anything. For a customer-only request return just the labelled draft. Use fictional data only.

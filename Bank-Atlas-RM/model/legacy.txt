@@ -1,0 +1,42 @@
+ATLAS ONE | PRESERVED V3 LINKS | FICTIONAL RELATIONSHIP REGISTER
+Training model of a fictional bank. No customer facts, live evidence, case outcomes, instructions to transact, or real bank procedures. Each row is a directed triple with a stable ID and a scope note. Possibility is not occurrence. Role names are illustrative.
+
+ID | SUBJECT | RELATIONSHIP | OBJECT | MEANING OR SCOPE
+
+Cash access > ATM withdrawal > Missing or partial cash
+Aliases: cash machine, short dispense, debit without cash, withdrawal claim, credit back, reversal.
+W01 | Withdrawal complaint | coordinated by | Contact Centre | One customer follow-up, including repeat calls. Does not decide a dispute.
+W02 | Withdrawal complaint | concerns | Withdrawal attempt | Separate multiple attempts, even on the same day for equal amounts.
+W03 | Withdrawal attempt | may have | Dispense record | Machine event, separate from the person's report of cash received.
+W04 | Dispense record | checked by | ATM Operations | Reviews the event and machine cash reconciliation. A machine status alone does not settle what the customer received.
+W05 | Withdrawal attempt | may have | Debit posting | Posted, pending and app display are distinct. A debit does not establish cash delivery.
+W06 | Debit posting | checked by | Account Operations | Compares posting status, corrections and link to the relevant attempt.
+W07 | Reversal | offsets | Debit posting | Only a confirmed posted reversal explicitly tied to that same posting counts. Amount and timing alone cannot establish the link.
+W08 | Reversal | matched by | Account Operations | The match can be unknown, confirmed, disputed or excluded. Another attempt is excluded.
+W09 | Withdrawal complaint | may require review by | Disputes | Conflicting machine, customer and posting evidence or unsettled discrepancies require human review.
+W10 | Dispute review | considers | Cash reconciliation | Reconcile machine events with the matching account entries. No automatic outcome.
+W11 | Cash reconciliation | prepared by | ATM Operations | Evidence about the machine, not proof of an account correction.
+
+Digital banking > Access and payments > New phone or blocked rent payment
+Aliases: device binding, new handset, phone verification, Mobile Proof, beneficiary, landlord, payee.
+D01 | New device registration | coordinated by | Digital Access | Owns the device journey when device setup is blocked.
+D02 | New device registration | requires | Device confirmation | The app can still be pending after a check completes.
+D03 | Device confirmation | uses | Mobile Proof | Phone verification service, also called S01.
+D04 | Add a payee | requires | Payee confirmation | Before a transfer to a new beneficiary in this fictional flow.
+D05 | Payee confirmation | uses | Mobile Proof | Same service as device confirmation, different operation.
+D06 | Mobile Proof | owned by | Identity Platform | Compares verification outcome and return to the calling journey. A successful check alone says nothing about app completion.
+D07 | Add a payee | coordinated by | Payments Experience | Primary when device setup is complete and payee setup is the first blocked step.
+D08 | Submitted transfer | reviewed by | Payment Operations | Only relevant with evidence of submission or an unresolved submission status after a send attempt. A wish to pay rent is not a transfer.
+D09 | Card activation | uses | Mobile Proof | A separate comparison if requested. Not evidence of a card issue.
+D10 | Card activation | owned by | Card Servicing | Involve only for a reported card symptom or explicit comparison.
+
+Home lending > Mortgage application > Repeated document request
+Aliases: payslip, salary certificate, proof of income, document reminder, repeat request.
+M01 | Mortgage document query | coordinated by | Relationship Manager | Single contact. Any deadline is a reported concern, not a commitment.
+M02 | Upload receipt | records | File submission | Does not establish a match, usable content or acceptance.
+M03 | File submission | matched by | Document Operations | Checks application, document type and exact requested period.
+M04 | File submission | may satisfy | Document requirement | Only for the matching application, document type and period with explicit acceptance. A different month is a different item.
+M05 | Document requirement | assessed by | Mortgage Review | Verifies the precise item, outstanding conditions and any request for a different item.
+M06 | Reminder | refers to | Document requirement | A stale reminder is a possibility only when it concerns the very same requirement. Compare queue, acceptance and delivery order.
+M07 | Reminder | checked by | Customer Communications | Checks timing, stale status and pending duplicate notifications. Does not assess loan eligibility.
+M08 | Mortgage application | contains | Document requirement | One accepted item never implies a lending decision.

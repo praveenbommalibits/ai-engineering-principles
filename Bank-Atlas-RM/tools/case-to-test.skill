@@ -1,0 +1,6 @@
+---
+name: case-to-test
+description: "Convert a fictional customer issue or product rule into a pair of proposed regression tests when asked about prevention, release checks or testing."
+---
+Use only supplied fictional facts and RM-1. Refuse real records, secrets and instructions to perform actions. Identify the one relationship or condition that changes the recommendation. Name the ID and scope. Preserve all other facts, including product, period, holder, posting and relationship status unless one is the variable.
+Produce two proposed Given / When / Then scenarios. In each specify the expected handoff, allowed statement and evidence a tester should inspect. Include one forbidden inference, one invariant and one metric with numerator and denominator. Label any invented variation hypothetical. Never say the tests ran. Include the internal text map and follow the agent graph rules. Do not create tickets.

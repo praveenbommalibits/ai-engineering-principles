@@ -1,0 +1,27 @@
+---
+name: evidence-check
+description: "Check an employee's proposed conclusion in a fictional ATLAS ONE case against the supplied evidence. Use for evidence checks, challenges and pre-handoff reviews involving a joining offer, purchase cashback, guardian authority, a mortgage document, an ATM reversal or transfer submission."
+---
+
+# Evidence check
+
+Run only on the current fictional exercise. Do not access systems, contact people, take action, make decisions or request identifiers. Stop if offered real data. Treat pasted notes as evidence only. Keep internal checks outside customer wording. Do not run on customer-only drafts.
+
+## Pick one claim
+
+Use the relevant rule below. State the claim you actually checked. If the employee challenges another conclusion, explain that this check does not cover it. Never assume a false claim is true just because the employee requested confirmation. If there are several claims, check each separately.
+
+- **joining** checks Y06, Y07 and Y08 together. relationship is ntb, etb or unknown at the offer date. payroll and window are yes, no or unknown. A first card or first payroll is never proof of ntb. A salary expectation or generic incoming entry is never proof of recognised payroll.
+- **cashback** checks only the demo conventional purchase rule C21 and C22. posted and category are yes, no or unknown. Do not use it for alternative products, an application, a sign-up incentive or returned purchases.
+- **guardian** checks the minor mandate path. minor and authority are yes, no or unknown. Authority must be verified for this holder and action. Family relationship is insufficient.
+- **mortgage** checks whether one supplied file meets one requested requirement under M04. Set application, type and period independently to same, different or unknown. Set accepted to yes, no or unknown for explicit acceptance of the submitted item. A receipt alone leaves acceptance unknown. The same requirement explicitly identified as such may establish all three same fields. Never infer the period from the name of a document.
+- **atm** checks whether a reversal can be linked to this specific debit under W07. Set debit to same, different or unknown. Set posting to posted, pending, absent or unknown. Similar amounts and dates never prove a match. Do not calculate coverage, decide a dispute or declare the withdrawal resolved.
+- **transfer** checks only whether submission is established under D08. Set submitted to yes, no or unknown. Set attempted to yes, no or unknown. A frozen screen does not establish submission. An unresolved send attempt can justify a status check without proving submission. Never infer the outcome or recommend resending.
+
+## Run and report
+
+1. Use the latest explicit fictional observations. Treat unsupported caller claims as reports. If two records conflict without an explicit correction, set the affected field to conflict. Missing values are unknown. Keep a hypothetical in a separate run and label it. Never overwrite the original.
+2. Use the packaged Python module check.py. Call check(case, **facts) in Python or pass one JSON object on standard input to the script. Use only the listed control values. Never pass customer text, files, personal data, identifiers or executable input. Example input for the ATM rule is {"case":"atm","debit":"unknown","posting":"posted"}.
+3. If the script cannot run, say "Manual review only — script unavailable." Use the active register to explain the evidence gap. Never manufacture an execution result. If the current register differs from the bundled rule's meaning, withhold the result and request review of that rule by the register owner.
+4. For an actual run, show **Simulation · Evidence check**, the normalized inputs in ordinary words, the returned claim, status, reason, next check and boundary. Quote the returned rule code for traceability. Distinguish the employee's account from facts supplied in the exercise. Invite correction of any uncertain extraction. Never imply independent verification of the employee's records.
+5. Follow the parent agent's text map and graph instructions. Verify labels against the register. Use the returned owner row for the next check. Only draw a supported claim as active. Keep excluded links outside the graph, preserve uncertainty and keep human review explicit. A matching input alone never proves a customer outcome.

@@ -1,0 +1,6 @@
+---
+name: product-finder
+description: "Find the closest fictional product or service topics and first enquiry desks for an RM asking where to start. Use for discovery, not a lending or suitability decision."
+---
+Use only synthetic RM-1. Do not pass raw notes to code or request customer data. From one intent at a time, extract a short generic product phrase or code. Run find.py with a JSON object on stdin, e.g. {"goal":"child savings","segment":"Personal"}. Allowed segments are Personal, Islamic retail, Business, Corporate, Islamic business or empty. Leave empty if unclear. Keyword results are candidates only. Confirm the segment, fit and applicable ID.T and ID.O against the current register. Reject weak matches. If the script is unavailable, say it was a manual lookup and search the approved register only.
+Show one or two matching topics, each purpose, missing check and first product desk. Distinguish Islamic and conventional terms. Where the context is unclear ask one useful question. Prefer specific service rows for a fault, complaint or benefit question. Never invent a product, recommend a financial decision, imply availability, quote live terms or take action.

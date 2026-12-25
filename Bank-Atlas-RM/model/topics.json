@@ -1,0 +1,1163 @@
+{
+ "A01": {
+  "id": "A01",
+  "name": "Current account",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Account Opening",
+  "goal": "Day-to-day payments and incoming credits",
+  "ask": "Is the request about opening an account or recognising payroll?"
+ },
+ "A02": {
+  "id": "A02",
+  "name": "Savings account",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Account Opening",
+  "goal": "Flexible saving with access to funds",
+  "ask": "Who will own and operate the account?"
+ },
+ "A03": {
+  "id": "A03",
+  "name": "Salary account",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Payroll Operations",
+  "goal": "A current account used to receive pay",
+  "ask": "Has the employer payroll credit actually been recognised?"
+ },
+ "A04": {
+  "id": "A04",
+  "name": "Minor savings",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Guardianship Review",
+  "goal": "A guardian-led enquiry for a young holder",
+  "ask": "Has authority been verified for this specific holder and action?"
+ },
+ "A05": {
+  "id": "A05",
+  "name": "Foreign currency account",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Account Opening",
+  "goal": "Hold balances in another currency",
+  "ask": "Which currency and intended transaction type need review?"
+ },
+ "A06": {
+  "id": "A06",
+  "name": "Precious metal account",
+  "segment": "Personal",
+  "family": "Accounts",
+  "owner": "Wealth Services",
+  "goal": "Metal-denominated holdings enquiry",
+  "ask": "Clarify holding versus conversion. Refer for risk review."
+ },
+ "DP01": {
+  "id": "DP01",
+  "name": "Sustainable savings",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Sustainability-linked savings enquiry",
+  "ask": "Verify current product mandate before any sustainability claim."
+ },
+ "DP02": {
+  "id": "DP02",
+  "name": "Fixed term deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Place a balance for a defined term",
+  "ask": "Check term, access before maturity and treatment on early exit."
+ },
+ "DP03": {
+  "id": "DP03",
+  "name": "Stepped deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Review a return structure with stages",
+  "ask": "Check term, access before maturity and treatment on early exit."
+ },
+ "DP04": {
+  "id": "DP04",
+  "name": "Priority stepped deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "A staged deposit associated with a service tier",
+  "ask": "Verify tier and term independently."
+ },
+ "DP05": {
+  "id": "DP05",
+  "name": "Recurring deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Regular instalments toward a savings goal",
+  "ask": "Check deposit schedule and missed instalment treatment."
+ },
+ "DP06": {
+  "id": "DP06",
+  "name": "Bonus term deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Saving with a conditional bonus",
+  "ask": "Verify which conditions apply before quoting a bonus."
+ },
+ "DP07": {
+  "id": "DP07",
+  "name": "Divisible term deposit",
+  "segment": "Personal",
+  "family": "Deposits",
+  "owner": "Deposit Services",
+  "goal": "Access individual deposit units",
+  "ask": "Check unit and early-withdrawal rules."
+ },
+ "C01": {
+  "id": "C01",
+  "name": "Cashback credit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "Everyday spend with category-based rewards",
+  "ask": "Is this a new application, an ongoing reward or a joining incentive?"
+ },
+ "C02": {
+  "id": "C02",
+  "name": "Travel credit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "Travel privileges and premium services",
+  "ask": "Check the relevant trip, benefit conditions and access requirements."
+ },
+ "C03": {
+  "id": "C03",
+  "name": "Flexible rewards credit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "A choice of reward categories",
+  "ask": "Which benefit and selection period are relevant?"
+ },
+ "C04": {
+  "id": "C04",
+  "name": "Partner points credit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "Earn points in a partner loyalty programme",
+  "ask": "Verify correct loyalty linkage and posting period."
+ },
+ "C05": {
+  "id": "C05",
+  "name": "Debit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Servicing",
+  "goal": "Spend from a linked account or withdraw cash",
+  "ask": "Is the issue activation, access, a purchase or a withdrawal?"
+ },
+ "C06": {
+  "id": "C06",
+  "name": "Priority debit card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Servicing",
+  "goal": "Tier-linked debit services",
+  "ask": "Confirm account, tier and card status."
+ },
+ "C07": {
+  "id": "C07",
+  "name": "Additional card",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "Another holder on an existing facility",
+  "ask": "Verify holder authority and product scope."
+ },
+ "C08": {
+  "id": "C08",
+  "name": "Card instalment plan",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Servicing",
+  "goal": "Convert a qualifying purchase to instalments",
+  "ask": "Is the original purchase posted and what terms were offered?"
+ },
+ "C09": {
+  "id": "C09",
+  "name": "Card balance transfer",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "Review transfer of an existing card balance",
+  "ask": "Distinguish the facility enquiry from a payment transfer."
+ },
+ "C10": {
+  "id": "C10",
+  "name": "Card cash facility",
+  "segment": "Personal",
+  "family": "Cards",
+  "owner": "Card Products",
+  "goal": "A card-linked funding enquiry",
+  "ask": "Check the specific facility and disclosures before quoting costs."
+ },
+ "L01": {
+  "id": "L01",
+  "name": "Personal loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "General personal borrowing enquiry",
+  "ask": "Clarify new borrowing, refinancing or a top-up. Income evidence alone cannot decide a loan."
+ },
+ "L02": {
+  "id": "L02",
+  "name": "Short term loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "A shorter borrowing horizon",
+  "ask": "Verify purpose, term and applicable review route."
+ },
+ "L03": {
+  "id": "L03",
+  "name": "Deposit backed loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "Borrowing secured against a deposit",
+  "ask": "Verify deposit ownership, restrictions and security review."
+ },
+ "L04": {
+  "id": "L04",
+  "name": "Special programme loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "A designated lending programme",
+  "ask": "Refer to the authorised programme reviewer for scope."
+ },
+ "L05": {
+  "id": "L05",
+  "name": "Vehicle loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Vehicle Finance",
+  "goal": "New or used vehicle finance",
+  "ask": "Identify purchase type and application stage."
+ },
+ "L06": {
+  "id": "L06",
+  "name": "Home loan",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Mortgage Review",
+  "goal": "Property purchase or mortgage application",
+  "ask": "Is this a new enquiry or a document request on an existing application?"
+ },
+ "L07": {
+  "id": "L07",
+  "name": "Loan refinancing",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "Transfer or replace borrowing",
+  "ask": "Check which facility is being refinanced."
+ },
+ "L08": {
+  "id": "L08",
+  "name": "Loan top up",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "Additional funds on an existing loan",
+  "ask": "An existing loan is not approval for extra borrowing."
+ },
+ "L09": {
+  "id": "L09",
+  "name": "Salary advance",
+  "segment": "Personal",
+  "family": "Borrowing",
+  "owner": "Lending Review",
+  "goal": "Short-term access related to earned pay",
+  "ask": "Separate a borrowing request from a missing salary credit."
+ },
+ "T01": {
+  "id": "T01",
+  "name": "Domestic transfer",
+  "segment": "Personal",
+  "family": "Transfers",
+  "owner": "Payments Experience",
+  "goal": "Local account payment",
+  "ask": "Check destination, first blocked step and whether Send was attempted."
+ },
+ "T02": {
+  "id": "T02",
+  "name": "Instant remittance",
+  "segment": "Personal",
+  "family": "Transfers",
+  "owner": "Payments Experience",
+  "goal": "Fast cross-border payment enquiry",
+  "ask": "Check destination, first blocked step and whether Send was attempted."
+ },
+ "T03": {
+  "id": "T03",
+  "name": "International transfer",
+  "segment": "Personal",
+  "family": "Transfers",
+  "owner": "Payments Experience",
+  "goal": "Cross-border bank transfer",
+  "ask": "Check destination, first blocked step and whether Send was attempted."
+ },
+ "T04": {
+  "id": "T04",
+  "name": "Recurring payment",
+  "segment": "Personal",
+  "family": "Transfers",
+  "owner": "Payments Experience",
+  "goal": "Scheduled payment or standing instruction",
+  "ask": "Check schedule versus a particular submitted payment."
+ },
+ "I01": {
+  "id": "I01",
+  "name": "Digital investment portfolio",
+  "segment": "Personal",
+  "family": "Investments",
+  "owner": "Wealth Services",
+  "goal": "Managed portfolio enquiry",
+  "ask": "Refer for suitability and risk review. Do not recommend an investment."
+ },
+ "I02": {
+  "id": "I02",
+  "name": "Securities dealing",
+  "segment": "Personal",
+  "family": "Investments",
+  "owner": "Wealth Services",
+  "goal": "Trading service enquiry",
+  "ask": "Refer for suitability and risk review. Do not recommend an investment."
+ },
+ "I03": {
+  "id": "I03",
+  "name": "Investment funds",
+  "segment": "Personal",
+  "family": "Investments",
+  "owner": "Wealth Services",
+  "goal": "Pooled investment enquiry",
+  "ask": "Refer for suitability and risk review. Do not recommend an investment."
+ },
+ "I04": {
+  "id": "I04",
+  "name": "Bonds and certificates",
+  "segment": "Personal",
+  "family": "Investments",
+  "owner": "Wealth Services",
+  "goal": "Fixed income or certificate enquiry",
+  "ask": "Refer for suitability and risk review. Do not recommend an investment."
+ },
+ "P01": {
+  "id": "P01",
+  "name": "Travel cover",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Travel-related protection",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P02": {
+  "id": "P02",
+  "name": "Regular premium plan",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Longer term protection with recurring contributions",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P03": {
+  "id": "P03",
+  "name": "Single premium plan",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Protection with one contribution",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P04": {
+  "id": "P04",
+  "name": "Term life cover",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Protection for a specified period",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P05": {
+  "id": "P05",
+  "name": "Education plan",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Longer term education funding",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P06": {
+  "id": "P06",
+  "name": "Pension plan",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Retirement provision enquiry",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "P07": {
+  "id": "P07",
+  "name": "Endowment plan",
+  "segment": "Personal",
+  "family": "Protection",
+  "owner": "Protection Services",
+  "goal": "Maturity-linked protection enquiry",
+  "ask": "Clarify policy type, provider, coverage question and whether a claim is involved."
+ },
+ "R01": {
+  "id": "R01",
+  "name": "Priority relationship",
+  "segment": "Personal",
+  "family": "Service tiers",
+  "owner": "Relationship Services",
+  "goal": "Enhanced service tier enquiry",
+  "ask": "Check current tier and approved criteria. Tier is distinct from ETB status."
+ },
+ "R02": {
+  "id": "R02",
+  "name": "Private relationship",
+  "segment": "Personal",
+  "family": "Service tiers",
+  "owner": "Relationship Services",
+  "goal": "Specialist relationship management enquiry",
+  "ask": "Check current tier and approved criteria. Tier is distinct from ETB status."
+ },
+ "U01": {
+  "id": "U01",
+  "name": "Mobile banking",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Digital Access",
+  "goal": "Phone registration and digital access",
+  "ask": "Identify the exact channel and first incomplete step."
+ },
+ "U02": {
+  "id": "U02",
+  "name": "Online banking",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Digital Access",
+  "goal": "Browser banking access",
+  "ask": "Identify the exact channel and first incomplete step."
+ },
+ "U03": {
+  "id": "U03",
+  "name": "Telephone banking",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Contact Centre",
+  "goal": "Remote servicing and support",
+  "ask": "Identify the service request without collecting authentication data."
+ },
+ "U04": {
+  "id": "U04",
+  "name": "Cash machine service",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Contact Centre",
+  "goal": "Withdrawal and dispensing complaints",
+  "ask": "Separate machine evidence from ledger evidence."
+ },
+ "U05": {
+  "id": "U05",
+  "name": "Open finance consent",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Consent Support",
+  "goal": "Data sharing and consent enquiry",
+  "ask": "Check the scope and status through the approved process."
+ },
+ "U06": {
+  "id": "U06",
+  "name": "Repayment support",
+  "segment": "Personal",
+  "family": "Service channels",
+  "owner": "Customer Support",
+  "goal": "Difficulty meeting obligations",
+  "ask": "Route sensitively for human support without suggesting a new loan."
+ },
+ "IA01": {
+  "id": "IA01",
+  "name": "Alternative current account",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Day-to-day account enquiry",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA02": {
+  "id": "IA02",
+  "name": "Alternative currency account",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Foreign currency holding",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA03": {
+  "id": "IA03",
+  "name": "Alternative savings account",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Flexible saving",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA04": {
+  "id": "IA04",
+  "name": "Alternative sustainable savings",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Sustainability-oriented enquiry",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA05": {
+  "id": "IA05",
+  "name": "Profit sharing deposit",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "A deposit with a profit-sharing structure",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA06": {
+  "id": "IA06",
+  "name": "Agency investment deposit",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "A deposit with an agency structure",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA07": {
+  "id": "IA07",
+  "name": "Alternative recurring deposit",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Scheduled saving",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA08": {
+  "id": "IA08",
+  "name": "Alternative bonus deposit",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Conditional deposit benefit",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IA09": {
+  "id": "IA09",
+  "name": "Alternative stepped deposit",
+  "segment": "Islamic retail",
+  "family": "Accounts and deposits",
+  "owner": "Alternative Account Services",
+  "goal": "Staged deposit structure",
+  "ask": "Confirm the selected structure and its own terms. Never transfer conventional terms."
+ },
+ "IC01": {
+  "id": "IC01",
+  "name": "Alternative cashback card",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Category rewards enquiry under a distinct card structure",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "IC02": {
+  "id": "IC02",
+  "name": "Alternative debit card",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Linked account spending",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "IL01": {
+  "id": "IL01",
+  "name": "Personal finance",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Personal funding enquiry",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "IL02": {
+  "id": "IL02",
+  "name": "Asset purchase finance",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Vehicle purchase enquiry",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "IL03": {
+  "id": "IL03",
+  "name": "Deposit secured finance",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Funding against an eligible deposit",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "IL04": {
+  "id": "IL04",
+  "name": "Home finance",
+  "segment": "Islamic retail",
+  "family": "Cards and finance",
+  "owner": "Alternative Finance Review",
+  "goal": "Property finance enquiry",
+  "ask": "Identify the specific contractual structure and route to its own reviewer."
+ },
+ "B01": {
+  "id": "B01",
+  "name": "Business operating account",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Core company banking",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B02": {
+  "id": "B02",
+  "name": "Enhanced business package",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Higher-service company account",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B03": {
+  "id": "B03",
+  "name": "Digital business account",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Digital onboarding for a business",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B04": {
+  "id": "B04",
+  "name": "Business savings and deposits",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Business surplus balances",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B05": {
+  "id": "B05",
+  "name": "Business agency deposit",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Company agency investment deposit",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B06": {
+  "id": "B06",
+  "name": "Business credit card",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Company expense facility",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B07": {
+  "id": "B07",
+  "name": "Business debit card",
+  "segment": "Business",
+  "family": "Operating accounts",
+  "owner": "Business Onboarding",
+  "goal": "Spending from company funds",
+  "ask": "Check entity type, signatory authority and transactional needs."
+ },
+ "B08": {
+  "id": "B08",
+  "name": "Business instalment lending",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Scheduled business borrowing",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B09": {
+  "id": "B09",
+  "name": "Goods finance",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Inventory procurement",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B10": {
+  "id": "B10",
+  "name": "Merchant receipts loan",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Borrowing linked to merchant turnover",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B11": {
+  "id": "B11",
+  "name": "Fixed asset finance",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Equipment or fixed asset purchase",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B12": {
+  "id": "B12",
+  "name": "Fleet finance",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Multiple business vehicles",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B13": {
+  "id": "B13",
+  "name": "Commercial property finance",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Operating premises enquiry",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B14": {
+  "id": "B14",
+  "name": "Working capital loan",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Operating cycle funding",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B15": {
+  "id": "B15",
+  "name": "Cheque discounting",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Liquidity against eligible instruments",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B16": {
+  "id": "B16",
+  "name": "Business overdraft",
+  "segment": "Business",
+  "family": "Commercial lending",
+  "owner": "Commercial Credit",
+  "goal": "Short-term account liquidity",
+  "ask": "Clarify the funding purpose, business structure and existing facilities."
+ },
+ "B17": {
+  "id": "B17",
+  "name": "Payables management",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Supplier payment processing",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B18": {
+  "id": "B18",
+  "name": "Receivables management",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Collection and reconciliation",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B19": {
+  "id": "B19",
+  "name": "Liquidity management",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Company cash positioning",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B20": {
+  "id": "B20",
+  "name": "Public sector collections",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Government payment and collection services",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B21": {
+  "id": "B21",
+  "name": "Commercial escrow",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Controlled commercial settlement",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B22": {
+  "id": "B22",
+  "name": "Insurance escrow",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Segregated insurance-related settlement",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B23": {
+  "id": "B23",
+  "name": "Payroll file service",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Payroll Operations",
+  "goal": "Employer batch salary payments",
+  "ask": "Separate employer file acceptance from an individual salary posting."
+ },
+ "B24": {
+  "id": "B24",
+  "name": "Merchant acquiring",
+  "segment": "Business",
+  "family": "Cash management",
+  "owner": "Transaction Services",
+  "goal": "Point of sale and electronic commerce acceptance",
+  "ask": "Clarify payment type, entity authority and the process stage."
+ },
+ "B25": {
+  "id": "B25",
+  "name": "Trade guarantee",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Guarantee issuance or servicing",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B26": {
+  "id": "B26",
+  "name": "Commodity finance",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Funding commodity transactions",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B27": {
+  "id": "B27",
+  "name": "Import services",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Trade instruments for purchases",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B28": {
+  "id": "B28",
+  "name": "Export services",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Export collections and instruments",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B29": {
+  "id": "B29",
+  "name": "Receivables finance",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Funding against invoices",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B30": {
+  "id": "B30",
+  "name": "Supply chain finance",
+  "segment": "Business",
+  "family": "Trade services",
+  "owner": "Trade Services",
+  "goal": "Buyer and supplier funding programme",
+  "ask": "Identify trade instrument and document stage. Make no undertaking."
+ },
+ "B31": {
+  "id": "B31",
+  "name": "Foreign exchange",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Corporate currency needs",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "B32": {
+  "id": "B32",
+  "name": "Treasury deposits",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Place surplus liquidity",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "B33": {
+  "id": "B33",
+  "name": "Interest rate hedging",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Interest exposure review",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "B34": {
+  "id": "B34",
+  "name": "Commodity hedging",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Commodity exposure review",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "B35": {
+  "id": "B35",
+  "name": "Fixed income services",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Bond and certificate access",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "B36": {
+  "id": "B36",
+  "name": "Treasury investments",
+  "segment": "Business",
+  "family": "Treasury",
+  "owner": "Treasury Desk",
+  "goal": "Investment service enquiry",
+  "ask": "Refer for specialist scope and risk review. No pricing or transaction advice."
+ },
+ "K01": {
+  "id": "K01",
+  "name": "Syndicated lending",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Multi-lender facility",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K02": {
+  "id": "K02",
+  "name": "Debt capital markets",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Debt issuance services",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K03": {
+  "id": "K03",
+  "name": "Institutional coverage",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Financial institution services",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K04": {
+  "id": "K04",
+  "name": "Corporate purchase card",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Procurement expense controls",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K05": {
+  "id": "K05",
+  "name": "Electronic banking channels",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Corporate access and reporting",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K06": {
+  "id": "K06",
+  "name": "Institutional equities",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Institutional investment services",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K07": {
+  "id": "K07",
+  "name": "Corporate advisory",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Funding strategy enquiry",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K08": {
+  "id": "K08",
+  "name": "Project finance",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Project-based facilities",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K09": {
+  "id": "K09",
+  "name": "Acquisition finance",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Acquisition funding",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K10": {
+  "id": "K10",
+  "name": "Real estate development escrow",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Controlled development receipts",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "K11": {
+  "id": "K11",
+  "name": "Association escrow",
+  "segment": "Corporate",
+  "family": "Institutional services",
+  "owner": "Institutional Coverage",
+  "goal": "Community association balances",
+  "ask": "Identify institutional mandate and authorised contact. Refer to a specialist."
+ },
+ "IB01": {
+  "id": "IB01",
+  "name": "Alternative operating account",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Company operating balances",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB02": {
+  "id": "IB02",
+  "name": "Alternative business deposit",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Company savings and investment deposits",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB03": {
+  "id": "IB03",
+  "name": "Alternative instalment finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Business instalment funding",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB04": {
+  "id": "IB04",
+  "name": "Alternative merchant finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Funding against merchant receipts",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB05": {
+  "id": "IB05",
+  "name": "Alternative project finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Project facility enquiry",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB06": {
+  "id": "IB06",
+  "name": "Alternative real estate finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Property facility enquiry",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB07": {
+  "id": "IB07",
+  "name": "Alternative acquisition finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Purchase of a business",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB08": {
+  "id": "IB08",
+  "name": "Asset backed finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Asset-secured borrowing enquiry",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB09": {
+  "id": "IB09",
+  "name": "Cost plus goods finance",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Financing a goods purchase",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB10": {
+  "id": "IB10",
+  "name": "Alternative working capital",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Operating cycle finance",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB11": {
+  "id": "IB11",
+  "name": "Profit rate management",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Profit rate exposure review",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ },
+ "IB12": {
+  "id": "IB12",
+  "name": "Investment certificates",
+  "segment": "Islamic business",
+  "family": "Commercial finance",
+  "owner": "Alternative Business Review",
+  "goal": "Certificate issuance or investment enquiry",
+  "ask": "Verify the entity mandate and precise structure with the designated specialist."
+ }
+}

@@ -1,0 +1,5 @@
+---
+name: dependency-impact
+description: "Trace a shared service or evidence dependency and explain which other journeys might warrant checks when an RM or engineer asks about impact."
+---
+Use the verified register and fictional observations only. Start at the service or evidence node. Identify directly connected consumers, then at most one extra hop per consumer. Preserve arrow direction as stored. List observed symptoms separately from potential exposure. For each additional journey give a reason to check and one disconfirming observation. Identify the technical owner and separate the first blocked journey owner. For a shared phone verification service consider D03, D05, D06 and D09 only when requested. For payroll compare Y02, Y04 and L28 without turning income into a lending decision. Never assert a live outage, root cause or affected customer count. No actions or external calls.
